@@ -1086,3 +1086,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip: 山崎10年・白州10年（House of Suntory／PR TIMES に製品情報なし）・山崎リミテッド（House of Suntory に製品ページなし・PR TIMES 2020/12〜2021/2 に 2021年版リリースなし）。→ queue の空欄0。
 - 導線: /articles/ 一覧・hibiki-kaitori・hibiki-blossom-harmony・japanese-whisky-kaitori・yoichi-grande・yoichi-10（generate-brand-pages-v3.py の SIBLING_GUIDE に yoichi-10→yoichi-12 を追加＝週次で消えない。page.tsx にも同じ1行）。track-record 573記事・3,034URL・解説/総合 63。sitemap は新規2＋/articles/・/track-record/ だけ lastmod 11-28。
 - build（heap8192）1回目は並行ビルドで compile 36.8分→TypeScript 中に90分で打ち切り、2回目 EXIT0（compile 10.3分）。precheck ✅（3,034）・trust-audit check_page 指摘0・heading-lint 0。*.txt 削除（robots 保全）→ フル rsync（buildId 以外の差分は導線の追加のみ）。source 24296f498・deploy ac8c78b8147。本番2URL 200・h1 確認・/api/contact POST 400。Indexing は未送信（親がまとめて実施）。
+
+### 2026-11-29 朝ルーチン: tier2 青森・岩手・秋田・山形・福島 福ちゃん行の公式照合
+- **福ちゃん**（fuku-chan.jp トップ・/liquor/・/site-info/company.php を 11/29 curl）: 店舗一覧11店・事業所14拠点は 11/18 と同じ（5県の地名 0件。「福島」は代表者名のみ）。/liquor/「買取方法は3種類」。旧「福ちゃん 青森／青森県全域／出張・宅配／全国大手」等5行 → 店名「福ちゃん」・特徴を他県と同じ REGATE 文（店舗・事業所なし・3方式・2026年11月29日確認）に（`scripts/patch-tier2-fukuchan-tohoku-1129.py`・冪等・app 51×5＋prefectures.py・2回目0）。
+- 所在地「◯◯県全域」は据え置き: www.fuku-chan.info/liquor/area/<県>/（fuku-chan.info から 301）に5県とも「◯◯県全域がお酒買取対象エリアです」（11/29）＝一致。かつ「福ちゃん同文 他県」A/B 待ち。方式「出張・宅配」も正しい。
+- 残り＝鳥取・島根の2行（「福ちゃん 鳥取／鳥取県全域／宅配・出張／全国大手」）。同じ行の「買取大臣 青森」等は未照合。
+- A8 計測リンク（福ちゃん）: src 2,503→2,503・deploy href 5,410→5,410（計測リンクは開いていない）。sitemap は5県リーフ255＋/tier2/＋5ハブが 11-29。
+- build（heap8192）1回目は next/font 取得エラー（既知・一時的）→2回目 EXIT0（compile 11.5分・TypeScript 約50分＝メモリ逼迫で swap）。*.txt 削除（robots 保全）・precheck ✅（3,034）・heading-lint 0 → フル rsync --delete（--exclude .git/_not-found/functions・削除は旧 buildId のみ）。表示差分は5県リーフ255＋/tier2/・5ハブ＋sitemap のみ。source d4fdc30d1/fc39c5c7f・deploy 4d7df1dd61c（11:22 push → 11:32 本番反映：5県×2URL で新行あり・旧「福ちゃん 青森」等 0・sitemap 11-29 261件）。Indexing は未送信。
