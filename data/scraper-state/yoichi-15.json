@@ -1,11 +1,11 @@
 {
   "slug": "yoichi-15",
   "label": "余市15年",
-  "fetched_at": "2026-11-20T09:00:57",
+  "fetched_at": "2026-11-27T09:00:55",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E4%BD%99%E5%B8%8215%E5%B9%B4",
-  "avg": 65391,
+  "avg": 65190,
   "max": 310860,
   "min": null,
-  "count": 109,
+  "count": 110,
   "ok": true
 }

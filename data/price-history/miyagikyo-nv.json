@@ -4,13 +4,20 @@
   "source": "yahoo_auctions_closed_search_180d",
   "methodology": "median of individual lot final-prices, IQR outlier removal",
   "query_used": "宮城峡 ノンエイジ 700ml",
-  "history": [],
+  "history": [
+    {
+      "date": "2026-11-30",
+      "median_jpy": 5500,
+      "sample_n": 258,
+      "raw_n": 300
+    }
+  ],
   "latest": {
-    "date": "2026-11-23",
-    "median_jpy": 5700,
-    "sample_n": 2,
-    "raw_n": 2,
-    "insufficient": true
+    "date": "2026-11-30",
+    "median_jpy": 5500,
+    "sample_n": 258,
+    "raw_n": 300,
+    "insufficient": false
   },
   "note": "週次自動更新で履歴を蓄積中。詳細は /methodology/ を参照。"
 }

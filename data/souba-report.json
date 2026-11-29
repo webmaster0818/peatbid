@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "base_date": "2026-05-25",
-  "weeks": 27,
-  "n_brands": 35,
+  "weeks": 22,
+  "n_brands": 36,
   "excluded": {
     "data_quality": [
       "bowmore-blackbowmore"
@@ -15,12 +15,12 @@
       "ichirosu-card",
       "karuizawa-30",
       "macallan-fine-rare",
-      "miyagikyo-12",
-      "miyagikyo-nv",
       "yamazaki-55",
       "yoichi-nv"
     ],
-    "short_history": [],
+    "short_history": [
+      "miyagikyo-nv"
+    ],
     "series_jump": [
       "talisker-25"
     ],
@@ -30,293 +30,243 @@
       "yamazaki-25"
     ],
     "no_data": [],
-    "total": 16
+    "total": 15
   },
   "index": {
     "series": [
       {
         "date": "2026-05-25",
         "value": 100.0,
-        "n": 35
+        "n": 36
       },
       {
         "date": "2026-06-01",
         "value": 100.07,
-        "n": 35
+        "n": 36
       },
       {
         "date": "2026-06-08",
-        "value": 100.24,
-        "n": 35
+        "value": 100.23,
+        "n": 36
       },
       {
         "date": "2026-06-15",
         "value": 100.29,
-        "n": 35
-      },
-      {
-        "date": "2026-06-22",
-        "value": 100.86,
-        "n": 35
-      },
-      {
-        "date": "2026-06-29",
-        "value": 101.61,
-        "n": 35
+        "n": 36
       },
       {
         "date": "2026-07-06",
-        "value": 101.89,
-        "n": 35
+        "value": 101.85,
+        "n": 36
       },
       {
         "date": "2026-07-13",
-        "value": 102.51,
-        "n": 35
+        "value": 102.47,
+        "n": 36
       },
       {
         "date": "2026-07-20",
-        "value": 102.88,
-        "n": 35
+        "value": 102.83,
+        "n": 36
       },
       {
         "date": "2026-07-27",
-        "value": 102.88,
-        "n": 35
+        "value": 102.83,
+        "n": 36
       },
       {
         "date": "2026-08-03",
-        "value": 102.95,
-        "n": 35
+        "value": 102.89,
+        "n": 36
       },
       {
         "date": "2026-08-10",
-        "value": 103.0,
-        "n": 35
+        "value": 102.96,
+        "n": 36
       },
       {
         "date": "2026-08-17",
-        "value": 103.03,
-        "n": 35
+        "value": 102.99,
+        "n": 36
       },
       {
         "date": "2026-08-24",
-        "value": 102.9,
-        "n": 35
+        "value": 102.86,
+        "n": 36
       },
       {
         "date": "2026-08-31",
-        "value": 102.24,
-        "n": 35
+        "value": 102.22,
+        "n": 36
       },
       {
         "date": "2026-09-07",
-        "value": 102.38,
-        "n": 35
+        "value": 102.39,
+        "n": 36
       },
       {
         "date": "2026-09-14",
-        "value": 102.19,
-        "n": 35
+        "value": 102.23,
+        "n": 36
       },
       {
         "date": "2026-09-21",
-        "value": 101.84,
-        "n": 35
+        "value": 101.9,
+        "n": 36
       },
       {
         "date": "2026-09-28",
-        "value": 101.5,
-        "n": 35
+        "value": 101.57,
+        "n": 36
       },
       {
         "date": "2026-10-05",
-        "value": 101.91,
-        "n": 35
+        "value": 102.01,
+        "n": 36
       },
       {
         "date": "2026-10-12",
-        "value": 101.66,
-        "n": 35
+        "value": 101.72,
+        "n": 36
       },
       {
         "date": "2026-10-19",
-        "value": 101.39,
-        "n": 35
+        "value": 101.46,
+        "n": 36
       },
       {
         "date": "2026-10-26",
         "value": 101.74,
-        "n": 35
+        "n": 36
       },
       {
-        "date": "2026-11-02",
-        "value": 101.69,
-        "n": 35
-      },
-      {
-        "date": "2026-11-09",
-        "value": 101.2,
-        "n": 35
-      },
-      {
-        "date": "2026-11-16",
-        "value": 101.18,
-        "n": 35
-      },
-      {
-        "date": "2026-11-23",
-        "value": 100.17,
-        "n": 35
+        "date": "2026-11-30",
+        "value": 100.7,
+        "n": 36
       }
     ],
-    "latest": 100.17,
-    "change_1w_pct": -1.0,
-    "change_4w_pct": -1.54
+    "latest": 100.7,
+    "change_1w_pct": -1.02,
+    "change_4w_pct": -1.28
   },
   "categories": {
     "japanese-whisky": {
       "label": "ジャパニーズ",
-      "n": 21,
+      "n": 22,
       "series": [
         {
           "date": "2026-05-25",
           "value": 100.0,
-          "n": 21
+          "n": 22
         },
         {
           "date": "2026-06-01",
           "value": 100.03,
-          "n": 21
+          "n": 22
         },
         {
           "date": "2026-06-08",
-          "value": 100.54,
-          "n": 21
+          "value": 100.52,
+          "n": 22
         },
         {
           "date": "2026-06-15",
-          "value": 99.89,
-          "n": 21
-        },
-        {
-          "date": "2026-06-22",
-          "value": 100.35,
-          "n": 21
-        },
-        {
-          "date": "2026-06-29",
-          "value": 100.14,
-          "n": 21
+          "value": 99.9,
+          "n": 22
         },
         {
           "date": "2026-07-06",
-          "value": 100.01,
-          "n": 21
+          "value": 100.03,
+          "n": 22
         },
         {
           "date": "2026-07-13",
-          "value": 100.51,
-          "n": 21
+          "value": 100.54,
+          "n": 22
         },
         {
           "date": "2026-07-20",
-          "value": 100.85,
-          "n": 21
+          "value": 100.87,
+          "n": 22
         },
         {
           "date": "2026-07-27",
-          "value": 100.47,
-          "n": 21
+          "value": 100.5,
+          "n": 22
         },
         {
           "date": "2026-08-03",
-          "value": 100.31,
-          "n": 21
+          "value": 100.33,
+          "n": 22
         },
         {
           "date": "2026-08-10",
-          "value": 100.12,
-          "n": 21
+          "value": 100.18,
+          "n": 22
         },
         {
           "date": "2026-08-17",
-          "value": 99.95,
-          "n": 21
+          "value": 100.02,
+          "n": 22
         },
         {
           "date": "2026-08-24",
-          "value": 100.26,
-          "n": 21
+          "value": 100.31,
+          "n": 22
         },
         {
           "date": "2026-08-31",
-          "value": 99.54,
-          "n": 21
+          "value": 99.63,
+          "n": 22
         },
         {
           "date": "2026-09-07",
-          "value": 99.71,
-          "n": 21
+          "value": 99.85,
+          "n": 22
         },
         {
           "date": "2026-09-14",
-          "value": 99.38,
-          "n": 21
+          "value": 99.58,
+          "n": 22
         },
         {
           "date": "2026-09-21",
-          "value": 99.26,
-          "n": 21
+          "value": 99.47,
+          "n": 22
         },
         {
           "date": "2026-09-28",
-          "value": 99.26,
-          "n": 21
+          "value": 99.47,
+          "n": 22
         },
         {
           "date": "2026-10-05",
-          "value": 99.12,
-          "n": 21
+          "value": 99.41,
+          "n": 22
         },
         {
           "date": "2026-10-12",
-          "value": 98.64,
-          "n": 21
+          "value": 98.88,
+          "n": 22
         },
         {
           "date": "2026-10-19",
-          "value": 98.57,
-          "n": 21
+          "value": 98.82,
+          "n": 22
         },
         {
           "date": "2026-10-26",
-          "value": 99.12,
-          "n": 21
+          "value": 99.25,
+          "n": 22
         },
         {
-          "date": "2026-11-02",
-          "value": 99.14,
-          "n": 21
-        },
-        {
-          "date": "2026-11-09",
-          "value": 98.45,
-          "n": 21
-        },
-        {
-          "date": "2026-11-16",
-          "value": 98.14,
-          "n": 21
-        },
-        {
-          "date": "2026-11-23",
-          "value": 97.74,
-          "n": 21
+          "date": "2026-11-30",
+          "value": 98.26,
+          "n": 22
         }
       ],
-      "latest": 97.74,
-      "change_1w_pct": -0.41
+      "latest": 98.26,
+      "change_1w_pct": -1.0
     },
     "scotch-whisky": {
       "label": "スコッチ",
@@ -340,16 +290,6 @@
         {
           "date": "2026-06-15",
           "value": 100.9,
-          "n": 14
-        },
-        {
-          "date": "2026-06-22",
-          "value": 101.63,
-          "n": 14
-        },
-        {
-          "date": "2026-06-29",
-          "value": 103.81,
           "n": 14
         },
         {
@@ -438,135 +378,120 @@
           "n": 14
         },
         {
-          "date": "2026-11-02",
-          "value": 105.51,
-          "n": 14
-        },
-        {
-          "date": "2026-11-09",
-          "value": 105.32,
-          "n": 14
-        },
-        {
-          "date": "2026-11-16",
-          "value": 105.76,
-          "n": 14
-        },
-        {
-          "date": "2026-11-23",
-          "value": 103.8,
+          "date": "2026-11-30",
+          "value": 104.52,
           "n": 14
         }
       ],
-      "latest": 103.8,
-      "change_1w_pct": -1.85
+      "latest": 104.52,
+      "change_1w_pct": -1.08
     }
   },
   "movers": {
     "up": [
       {
+        "slug": "macallan-30",
+        "name": "マッカラン30年",
+        "category": "scotch-whisky",
+        "median": 375994,
+        "prev_median": 350543,
+        "diff_jpy": 25451,
+        "change_pct": 7.26,
+        "sample_n": 60
+      },
+      {
         "slug": "mars-komagatake",
         "name": "マルス駒ヶ岳",
         "category": "japanese-whisky",
-        "median": 7973,
-        "prev_median": 7387,
-        "diff_jpy": 586,
-        "change_pct": 7.93,
-        "sample_n": 282
-      },
-      {
-        "slug": "springbank-21",
-        "name": "スプリングバンク21年",
-        "category": "scotch-whisky",
-        "median": 100000,
-        "prev_median": 98000,
-        "diff_jpy": 2000,
-        "change_pct": 2.04,
-        "sample_n": 50
+        "median": 8000,
+        "prev_median": 7500,
+        "diff_jpy": 500,
+        "change_pct": 6.67,
+        "sample_n": 278
       },
       {
         "slug": "karuizawa-12",
         "name": "軽井沢12年",
         "category": "japanese-whisky",
-        "median": 81895,
-        "prev_median": 80700,
-        "diff_jpy": 1195,
-        "change_pct": 1.48,
-        "sample_n": 88
+        "median": 80700,
+        "prev_median": 76975,
+        "diff_jpy": 3725,
+        "change_pct": 4.84,
+        "sample_n": 92
       },
       {
-        "slug": "laphroaig-25",
-        "name": "ラフロイグ25年",
+        "slug": "macallan-18",
+        "name": "マッカラン18年",
         "category": "scotch-whisky",
-        "median": 67100,
-        "prev_median": 66550,
-        "diff_jpy": 550,
-        "change_pct": 0.83,
-        "sample_n": 50
+        "median": 49800,
+        "prev_median": 47809,
+        "diff_jpy": 1991,
+        "change_pct": 4.16,
+        "sample_n": 252
       },
       {
-        "slug": "yamazaki-nv",
-        "name": "山崎ノンエイジ",
+        "slug": "hibiki-nv",
+        "name": "響ジャパニーズハーモニー",
         "category": "japanese-whisky",
-        "median": 10175,
-        "prev_median": 10121,
-        "diff_jpy": 54,
-        "change_pct": 0.53,
-        "sample_n": 272
+        "median": 10725,
+        "prev_median": 10450,
+        "diff_jpy": 275,
+        "change_pct": 2.63,
+        "sample_n": 290
       }
     ],
     "down": [
       {
+        "slug": "ichirosu-mwr",
+        "name": "イチローズモルト MWR",
+        "category": "japanese-whisky",
+        "median": 6880,
+        "prev_median": 7700,
+        "diff_jpy": -820,
+        "change_pct": -10.65,
+        "sample_n": 282
+      },
+      {
+        "slug": "macallan-12",
+        "name": "マッカラン12年",
+        "category": "scotch-whisky",
+        "median": 9075,
+        "prev_median": 10000,
+        "diff_jpy": -925,
+        "change_pct": -9.25,
+        "sample_n": 284
+      },
+      {
         "slug": "yoichi-10",
         "name": "余市10年",
         "category": "japanese-whisky",
-        "median": 23593,
-        "prev_median": 25991,
-        "diff_jpy": -2398,
-        "change_pct": -9.23,
-        "sample_n": 238
-      },
-      {
-        "slug": "bowmore-25",
-        "name": "ボウモア25年",
-        "category": "scotch-whisky",
-        "median": 60830,
-        "prev_median": 66000,
-        "diff_jpy": -5170,
-        "change_pct": -7.83,
-        "sample_n": 44
-      },
-      {
-        "slug": "macallan-25",
-        "name": "マッカラン25年",
-        "category": "scotch-whisky",
-        "median": 200000,
-        "prev_median": 216000,
-        "diff_jpy": -16000,
-        "change_pct": -7.41,
-        "sample_n": 170
-      },
-      {
-        "slug": "macallan-30",
-        "name": "マッカラン30年",
-        "category": "scotch-whisky",
-        "median": 361350,
-        "prev_median": 379944,
-        "diff_jpy": -18594,
-        "change_pct": -4.89,
-        "sample_n": 50
+        "median": 25150,
+        "prev_median": 27250,
+        "diff_jpy": -2100,
+        "change_pct": -7.71,
+        "sample_n": 240
       },
       {
         "slug": "yoichi-20",
         "name": "余市20年",
         "category": "japanese-whisky",
         "median": 231000,
-        "prev_median": 240900,
-        "diff_jpy": -9900,
-        "change_pct": -4.11,
+        "prev_median": 248722,
+        "diff_jpy": -17722,
+        "change_pct": -7.13,
         "sample_n": 68
+      },
+      {
+        "slug": "ichirosu-double-distilleries",
+        "name": "イチローズモルト ダブルディスティラリーズ",
+        "category": "japanese-whisky",
+        "median": 7258,
+        "prev_median": 7700,
+        "diff_jpy": -442,
+        "change_pct": -5.74,
+        "sample_n": 260
       }
     ]
   },
-  "methodology": "Yahoo!オークション過去180日落札データの週次中央値（IQR法で外れ値除去）をもとに、基準週（2026-05-25）=100とした各銘柄の変化率の等ウェイト平均。採用35銘柄（サンプル不足n<20・データ品質除外・履歴2週未満・系列不連続・基準週データ無しの銘柄を除外）。PeatBid編集部の独自集計。"
+  "methodology": "Yahoo!オークション過去180日落札データの週次中央値（IQR法で外れ値除去）をもとに、基準週（2026-05-25）=100とした各銘柄の変化率の等ウェイト平均。採用36銘柄（サンプル不足n<20・データ品質除外・履歴2週未満・系列不連続・基準週データ無しの銘柄を除外）。PeatBid編集部の独自集計。"
 }

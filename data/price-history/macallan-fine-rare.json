@@ -121,10 +121,10 @@
     }
   ],
   "latest": {
-    "date": "2026-11-23",
-    "median_jpy": 900000,
-    "sample_n": 6,
-    "raw_n": 6,
+    "date": "2026-11-30",
+    "median_jpy": 1045000,
+    "sample_n": 8,
+    "raw_n": 8,
     "insufficient": true
   },
   "note": "週次自動更新で履歴を蓄積中。詳細は /methodology/ を参照。"

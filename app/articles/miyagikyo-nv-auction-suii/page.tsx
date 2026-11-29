@@ -6,7 +6,7 @@ import priceData from "@/data/price-history/miyagikyo-nv.json";
 
 export const metadata: Metadata = {
   title: '宮城峡ノンエイジのオークション相場推移と買取価格【2026年11月最新】ヤフオク落札データ',
-  description: '宮城峡ノンエイジは、ヤフオクの落札件数が集計の基準に満たない等の理由で、中央値と推移を掲載していません。集計の方法と海外オークションの扱いをご説明します。',
+  description: '宮城峡ノンエイジのヤフオク落札価格の推移を、毎週月曜に集計した中央値で掲載しています。集計の対象はヤフオクの過去180日の落札結果で、海外オークションの結果は含みません。',
 };
 
 function FaqSchema() {
@@ -37,7 +37,7 @@ export default function MiyagikyoNvAuctionSuiiPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">宮城峡ノンエイジのオークション相場推移</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-11-23 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-11-30 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
 
           <MarketPriceCard data={priceData as Parameters<typeof MarketPriceCard>[0]["data"]} />
 
@@ -45,7 +45,7 @@ export default function MiyagikyoNvAuctionSuiiPage() {
           <div className="bg-cream/30 border border-warm-border rounded-xl p-4 mb-6 not-prose">
             <p className="text-xs text-amber-dark font-bold tracking-wider mb-2">対象銘柄</p>
             <p className="font-display text-xl font-semibold text-ink">宮城峡ノンエイジ</p>
-            <p className="text-xs text-warm-gray mt-1">ジャパニーズウイスキー / 宮城峡蒸溜所 / ノンエイジ / 希少度 コモン / 市場相場 市場相場データ集計中</p>
+            <p className="text-xs text-warm-gray mt-1">ジャパニーズウイスキー / 宮城峡蒸溜所 / ノンエイジ / 希少度 コモン / 市場相場 5,500円</p>
             <p className="text-xs text-warm-gray mt-2">→ <Link href="/articles/miyagikyo-nv-kaitori/" className="text-amber-dark underline">宮城峡ノンエイジの買取相場ガイド</Link></p>
           </div>
 
@@ -61,11 +61,17 @@ export default function MiyagikyoNvAuctionSuiiPage() {
             </ol>
           </div>
 
-          <p>宮城峡ノンエイジは、ヤフオクの落札結果から集計できる件数が基準に満たない等の理由で、中央値と推移を掲載していません。実際の金額は、複数の業者の査定でご確認ください。</p>
+          <p>宮城峡ノンエイジの相場の動きを、ヤフオクの落札結果から毎週集計した中央値で掲載します。個人間取引の落札価格であり、買取店の査定額とは異なります。</p>
 
           <div className="bg-cream/40 border-l-4 border-amber rounded-r-xl p-4 my-6 not-prose">
             <p className="text-xs text-amber-dark font-bold tracking-wider mb-1">この銘柄の市場データ</p>
-            <p className="text-sm text-ink leading-relaxed">宮城峡ノンエイジは二次流通の落札データが十分ではないため、本記事の金額は同じ価格帯の銘柄を参考にした一般的な目安です。最新の実勢は各買取業者の査定でご確認ください。</p>
+            <p className="text-sm text-ink leading-relaxed">直近180日のYahoo!オークションでは宮城峡ノンエイジの落札が約258件確認でき、落札額の中央値は5,500円でした。取引が活発で、換金しやすい銘柄で、本記事の査定目安はこの実勢中央値を基準に算出しています。</p>
+          </div>
+
+          <div className="bg-white border border-warm-border rounded-xl p-5 my-6 not-prose">
+            <p className="text-sm font-bold text-ink mb-2">宮城峡ノンエイジの買取相場推移（ヤフオク落札中央値）</p>
+            <p className="font-display text-2xl font-semibold text-amber-dark mb-2">5,500円<span className="text-xs text-warm-gray font-normal ml-2">現在のヤフオク落札中央値（n=258件）</span></p>
+            <p className="text-xs text-warm-gray leading-relaxed">週次推移のグラフは、集計期間が短いため表示していません（毎週月曜の更新でデータが揃い次第、表示します）。出典: ヤフオク実落札データ（過去180日・IQR外れ値除去後の中央値）。買取額を保証するものではありません。</p>
           </div>
 
 
@@ -75,10 +81,10 @@ export default function MiyagikyoNvAuctionSuiiPage() {
           </div>
 
           <h2 id="section-0">1. 宮城峡ノンエイジの市場ポジションとデータ分析</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p><strong>宮城峡ノンエイジ</strong>はジャパニーズウイスキー（宮城峡蒸溜所）のノンエイジ（NV）、度数45%、希少度は標準的な流通量に分類される銘柄です。</p><p>本銘柄は二次流通の落札サンプルが少ないため、実勢中央値は掲載していません。相場が定まりにくいため、複数の業者の査定で実際の金額をご確認ください。</p><p>ジャパニーズウイスキーは世界的な評価の高まりにより需要が強く、特に終売・長期熟成の銘柄は中長期で価格が上昇しやすい傾向があります。一方で、短期的には為替やオークションの結果により変動するため、売却の時期の判断が重要です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p><strong>宮城峡ノンエイジ</strong>はジャパニーズウイスキー（宮城峡蒸溜所）のノンエイジ（NV）、度数45%、希少度は標準的な流通量に分類される銘柄です。</p><p>直近180日の実勢中央値は<strong>5,500円</strong>（流通サンプル258件、当サイトの集計）。価格帯としては<strong>実用帯</strong>にあたり、取引が多く、状態が良ければ売却しやすい価格帯です。</p><p>流通量は<strong>潤沢</strong>の水準です。流通量が多く相場が安定しているため、付属品・状態の差が査定額に直接影響します。</p><p>ジャパニーズウイスキーは世界的な評価の高まりにより需要が強く、特に終売・長期熟成の銘柄は中長期で価格が上昇しやすい傾向があります。一方で、短期的には為替やオークションの結果により変動するため、売却の時期の判断が重要です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
 
           <h2 id="section-1">2. 週次の落札中央値の推移</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p>宮城峡ノンエイジは、落札件数が基準（20件）に満たない、または別の商品の混入を除き切れないため、中央値と推移を掲載していません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p>宮城峡ノンエイジは、集計を始めてからの期間が短いため、推移を掲載していません。毎週月曜の更新でデータが揃い次第、掲載します。</p>` }} />
 
           <h2 id="section-2">3. 落札中央値の集計方法</h2>
           <div dangerouslySetInnerHTML={{ __html: `<p>集計の手順は、以下のとおりです（<a href="/methodology/">算出方法</a>）。</p><ol><li>銘柄ごとに定めた検索語で、700mlボトルの落札結果を取得します</li><li>第1・第3四分位から四分位範囲の1.5倍を超えて離れた値を、外れ値として除外します</li><li>残った落札価格の中央値と件数を算出します</li><li>件数が20件未満の場合は、データ不足として中央値を掲載しません</li></ol>` }} />
@@ -129,7 +135,7 @@ export default function MiyagikyoNvAuctionSuiiPage() {
             <Link href="/articles/miyagikyo-nv-kaitori/" className="block bg-white border border-warm-border rounded-xl p-4 hover:shadow-md transition-shadow"><span className="text-xs text-amber-dark font-bold">銘柄ガイド</span><p className="text-sm font-bold mt-1">宮城峡ノンエイジの買取相場ガイド</p></Link>
           </div>
 
-          <p className="text-xs text-warm-gray mt-8">※本記事の市場相場は Yahoo Auctions 過去180日落札データの中央値（取得日 2026-11-23）です。業者の買取査定額は各社の在庫状況・キャンペーンにより変動するため、最新の査定額は各業者のページでご確認ください。PRリンクを含みます。</p>
+          <p className="text-xs text-warm-gray mt-8">※本記事の市場相場は Yahoo Auctions 過去180日落札データの中央値（取得日 2026-11-30）です。業者の買取査定額は各社の在庫状況・キャンペーンにより変動するため、最新の査定額は各業者のページでご確認ください。PRリンクを含みます。</p>
         </article>
       </div>
     </>
