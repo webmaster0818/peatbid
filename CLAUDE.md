@@ -1093,3 +1093,8 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 残り＝鳥取・島根の2行（「福ちゃん 鳥取／鳥取県全域／宅配・出張／全国大手」）。同じ行の「買取大臣 青森」等は未照合。
 - A8 計測リンク（福ちゃん）: src 2,503→2,503・deploy href 5,410→5,410（計測リンクは開いていない）。sitemap は5県リーフ255＋/tier2/＋5ハブが 11-29。
 - build（heap8192）1回目は next/font 取得エラー（既知・一時的）→2回目 EXIT0（compile 11.5分・TypeScript 約50分＝メモリ逼迫で swap）。*.txt 削除（robots 保全）・precheck ✅（3,034）・heading-lint 0 → フル rsync --delete（--exclude .git/_not-found/functions・削除は旧 buildId のみ）。表示差分は5県リーフ255＋/tier2/・5ハブ＋sitemap のみ。source d4fdc30d1/fc39c5c7f・deploy 4d7df1dd61c（11:22 push → 11:32 本番反映：5県×2URL で新行あり・旧「福ちゃん 青森」等 0・sitemap 11-29 261件）。Indexing は未送信。
+
+### 2026-11-30 朝ルーチン: ヒカカク酒口コミの本番確認／tier2 鳥取・島根 福ちゃん行（未デプロイ）
+- 8557fdc2e（ヒカカク酒口コミ 54,784点・754社・PP4条 指定査定）は週次 deploy a423b66f22f に含まれ本番反映済み（?cb= で 54,784 4・754社 4・指定査定 2。「54,517点・752社」2件は脚注の履歴表記）。Indexing 1本 200（枠 55/55 で使い切り）。
+- 福ちゃん（fuku-chan.jp トップ・/liquor/・company.php・fuku-chan.info/liquor/area/tottori|shimane/ を 11/30 curl）: 店舗11・事業所14は 11/29 と同じで鳥取・島根なし、3方式、エリアページ「◯◯県全域がお酒買取対象エリアです」。`scripts/patch-tier2-fukuchan-sanin-1130.py`（冪等・app 51×2＋prefectures.py・2回目0・方式「宅配・出張」と所在地は据え置き）→ source 1fa4fc29d push。sitemap は週次で既に 11-30。
+- ⚠️ build（heap8192）は EXIT 1：compile 15.3分・TypeScript 79.6分の後、静的生成で 60秒超タイムアウトが88件→ /tier2/saitama/yoichi-nv-kaitori で打ち切り（メモリ逼迫。共有ロックは40分ルールで途中に他ビルドに外されていた）。**鳥取・島根の新行は未デプロイ**。次回ビルド時に一緒に出る。
