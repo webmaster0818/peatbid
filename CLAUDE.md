@@ -1111,3 +1111,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - ウリドキ RT 12400: 本文でウリドキの査定記録を引いている12記事に限り、最初の引用（表・段落・リスト）の直後に PR 表記つきの1行（`data-pr="uridoki"`）。
 - 🚨 生成器は生URLのまま → `python3 scripts/apply-rentracks-buysell-uridoki-20261202.py`（冪等）を再生成後に必ず実行。weekly-yahoo-update.sh の [4.5/7] の後に組み込み済み。
 - skip: 福ちゃん RT 15560（TEL・11/27 判断どおり A8 Web 査定を維持）・ヒカカク RT 14142／felmat 11751（11/27 終了指示）。
+
+### 2026-12-02 kw-expansion（liquorjoy queue・初の「定価」型）20時の回: 新規3記事 ✅本番反映済み
+- 新規（手書き page.tsx＋data.json・11/28 と同じ型。「定価＝公式の参考/希望小売価格と発表日」×「ヤフオク落札中央値（n<20 は範囲のみ）」の差）: taketsuru-17-teika（アサヒ news/2015/0513＝竹鶴17年 5,170→7,000円 税別・2015/9/1 出荷分〜、2011/0719・2012/0910 ノンチル・2014/0513 WWA ラベル・2020/0116・2023/1219。販売終了のリリースは見つからず＝終売時期は書かない）／miyagikyo-10-teika（アサヒ news/2025/0909_2＝国内参考小売 12,000円税抜・13,200円税込・国内9,000本、2025/1006 発売延期→2026/2/3 から順次発売の追記、2015/0615_3 で旧10年は 2015/8 末販売終了）／old-parr-teika（PR TIMES：MHD 2024/12・2025/10・2026/4＝12年ギフトセット 6,100円税別・シルバー セット 3,650円税別、ディアジオ ジャパン 2026/9＝12年 絵巻物 6,700円税別。通常品単体の価格はリリースに無い＝書かない）。
+- ヤフオク 12/2 取得・タイトル目視（/tmp/pb1202/y）。中央値: 竹鶴17年 700ml 30,553(114)／宮城峡10年 700ml 新旧合算 22,000(71)・シングルカスク 86,900(30)／オールドパー12年 40% 1,790(38)・43% 1,755(30)・シルバー 1,760(23)。n<20 は範囲のみ（竹鶴17年 180ml・宮城峡10年「旧」「新ラベル」・陶器・特級/ティンキャップ）。
+- skip（queue に理由）: サントリー銘柄（suntory.co.jp 403・PR TIMES に価格リリースなし）・themacallan 403・イチローズ（公式ドメインなし）・アードベッグ10年（MHJ に価格なし・ardbegjp 429）・JD（ブラウンフォーマンのリリースに価格なし）・富士山麓（キリンの改定リリースに金額なし）・タリスカー25年/ラガヴーリン/グレンリベット/グレンフィディック21年/桜尾/津貫（公式で定番品の価格なし）・厚岸/ワイルドターキー（既存ページに希望小売価格あり＝重複）ほか。→ queue の空欄0。
+- 導線: /articles/ に「定価（希望小売価格）と落札相場」セクション新設・taketsuru-kaitori・japanese-whisky-kaitori・white-horse-kaitori・新規3本の相互リンク。track-record 576記事・3,037URL・解説/総合 66。sitemap は新規3＋/articles/・/track-record/ だけ lastmod 12-02。
+- build（heap8192）EXIT0（約4分・compile 43秒）・*.txt 削除（robots 保全）・precheck ✅（3,037）・trust-audit check_page 指摘0・heading-lint 0 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。トップの計測 href 6→6。deploy 9b07b04f522（20:23 push → 20:24 本番反映：3URL 200・h1・/articles/ 定価リンク・sitemap teika 3・/api/contact 400・robots Sitemap 行）。Indexing は未送信（親）。
