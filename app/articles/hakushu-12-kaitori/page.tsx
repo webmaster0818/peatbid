@@ -56,7 +56,7 @@ export default function Hakushu12KaitoriPage() {
 
           <section aria-labelledby="quick-price" className="bg-white border-2 border-amber/40 rounded-xl p-5 mb-8 not-prose">
             <h2 id="quick-price" className="text-lg font-bold text-ink mb-2">白州12年の店舗別の買取価格（2026年11月18日確認）</h2>
-            <p className="text-sm text-ink mb-3"><strong>白州12年（現行のシングルモルト・700ml・未開封）の買取価格は、5店の掲示で 18,000〜20,000円</strong> です（2026年11月18日に5店の掲載ページを確認・11月8日から金額の変更なし）。<strong>箱なしでも 18,800〜20,000円</strong> で、箱の有無で価格を分けない店（大黒屋・ストックラボ）もあります。ラベルが「ピュアモルト」の旧ボトルは別の価格で 30,000〜40,000円 です。<strong>同じボトルでも店によって査定額に差があり</strong>、一括査定サービス「ウリドキ」で公開されている2026年8〜10月の白州12年の査定5件では、最高額が 19,500〜20,700円 だった一方、同じ依頼の中で 9,000〜11,000円 を付けた店もありました（5件中4件）。店ごとの出典リンクは <a href="#store-prices" className="text-amber-dark underline hover:text-burgundy">4-2. 買取店の掲示価格</a>、ラベル・シールの確認方法は <a href="#edition-check" className="text-amber-dark underline hover:text-burgundy">9-2. エディションの確認方法</a> にあります。年数表記のない白州は <Link href="/articles/hakushu-nv-kaitori/" className="text-amber-dark underline hover:text-burgundy">白州ノンエイジの買取価格</Link>、全グレードは <Link href="/articles/hakushu-kaitori/" className="text-amber-dark underline hover:text-burgundy">白州の全グレード一覧</Link> へ。</p>
+            <p className="text-sm text-ink mb-3"><strong>白州12年（現行のシングルモルト・700ml・未開封）の買取価格は、5店の掲示で 18,000〜20,000円</strong> です（2026年11月18日に5店の掲載ページを確認・11月8日から金額の変更なし）。<strong>箱なしでも 18,800〜20,000円</strong> で、箱の有無で価格を分けない店（大黒屋・ストックラボ）もあります。ラベルが「ピュアモルト」の旧ボトルは別の価格で 30,000〜40,000円 です。<strong>同じボトルでも店によって査定額に差があり</strong>、一括査定サービス「ウリドキ」で公開されている2026年8〜10月の白州12年の査定5件では、最高額が 19,500〜20,700円 だった一方、同じ依頼の中で 9,000〜11,000円 を付けた店もありました（5件中4件）。店ごとの出典リンクは <a href="#store-prices" className="text-amber-dark underline hover:text-burgundy">4-2. 買取店の掲示価格</a>、ラベル・シールの確認方法は <a href="#edition-check" className="text-amber-dark underline hover:text-burgundy">9-2. エディションの確認方法</a> にあります。年数表記のない白州は <Link href="/articles/hakushu-nv-kaitori/" className="text-amber-dark underline hover:text-burgundy">白州ノンエイジの買取価格</Link>、全グレードは <Link href="/articles/hakushu-kaitori/" className="text-amber-dark underline hover:text-burgundy">白州の全グレード一覧</Link> へ。</p><p className="text-xs text-warm-gray mt-2 mb-4" data-pr="uridoki"><span className="inline-block border border-warm-border rounded px-1 mr-1">PR</span>複数の買取店の査定額を比べたい方は、一括査定サービスの<img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.5221.12400&dna=145873" width={1} height={1} alt="" style={{ border: "none" }} /><a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.5221.12400&dna=145873" rel="nofollow noopener sponsored" target="_blank" className="text-amber-dark underline">ウリドキ</a>から依頼できます（査定額は店・ボトルの状態により異なります）。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
                 <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">店舗</th><th className="py-2 pr-3 text-right">買取価格（700ml・現行・掲示）</th><th className="py-2">箱なし・シールの条件・店舗側の更新日</th></tr></thead>
@@ -162,7 +162,7 @@ export default function Hakushu12KaitoriPage() {
 
           <ul>
             <li><a href="https://linxas.shop/whiskey/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">LINXAS</a> — 銘柄別の買取参考価格を公開している専門店です</li>
-            <li><a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">バイセル</a> — 東証グロース上場企業が運営し、出張・店頭・宅配の3つの方式に対応しています</li>
+            <li><a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="text-amber-dark underline hover:text-burgundy">バイセル</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} /> — 東証グロース上場企業が運営し、出張・店頭・宅配の3つの方式に対応しています</li>
             <li><a href="https://fuku-chan.jp/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">福ちゃん</a> — 株式会社REGATEが運営する買取専門店で、お酒の査定にも対応しています</li>
           </ul>
 
@@ -386,7 +386,7 @@ export default function Hakushu12KaitoriPage() {
             <p className="text-sm font-bold mt-3 mb-2 text-ink">主な強み</p>
             <ul className="text-sm text-warm-gray list-disc list-inside"><li>東証グロース上場企業が運営</li><li>出張・店頭・宅配の3つの方式に対応</li><li>テレビCMを放映している大手</li></ul>
             <div dangerouslySetInnerHTML={{ __html: `<p>おすすめの方: <strong>大手の業者に依頼したい方</strong></p>` }} className="mt-2 text-sm" />
-            <a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="amber-cta inline-block mt-3 px-5 py-2 rounded-lg text-sm">バイセルの無料査定を申し込む →</a>
+            <a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="amber-cta inline-block mt-3 px-5 py-2 rounded-lg text-sm">バイセルの無料査定を申し込む →</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} />
           </div>
           <div className="bg-white border border-warm-border rounded-xl p-5 mb-4">
             <div className="flex items-baseline justify-between mb-2">
@@ -420,7 +420,7 @@ export default function Hakushu12KaitoriPage() {
             <p className="text-sm text-warm-gray text-center mb-4">複数の業者の査定額を比較できます。査定料・キャンセル料は無料です。</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <a href="https://hikakaku.com" target="_blank" rel="noopener noreferrer nofollow" className="amber-cta block text-center text-sm py-3 rounded-lg">ヒカカク！で一括査定</a>
-              <a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="block bg-peat text-cream text-center text-sm font-bold py-3 rounded-lg hover:bg-peat-light transition-colors">バイセルで売却</a>
+              <a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="block bg-peat text-cream text-center text-sm font-bold py-3 rounded-lg hover:bg-peat-light transition-colors">バイセルで売却</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} />
               <a href="https://www.licasta.com/" target="_blank" rel="noopener noreferrer nofollow" className="block bg-cream border border-amber text-amber-dark text-center text-sm font-bold py-3 rounded-lg hover:bg-gold-bg transition-colors">リカスタで宅配買取</a>
             </div>
           </div>

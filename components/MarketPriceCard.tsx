@@ -33,7 +33,8 @@ type Props = {
 
 const DEALER_LINKS: { name: string; href: string; pixel?: string }[] = [
   { name: "LINXAS", href: "https://linxas.shop/whiskey/" },
-  { name: "バイセル", href: "https://buysell-kaitori.com/liquor/japanese-whisky/" },
+  // 2026-12-02 レントラックス バイセル 3067。提供コードのまま
+  { name: "バイセル", href: "https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268", pixel: "https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" },
   // 2026-11-27 A8 承認（お酒【福ちゃん】s00000014709010・サイト011）。提供コードのまま
   { name: "福ちゃん", href: "https://px.a8.net/svt/ejp?a8mat=4BGV64+87B8JM+35HU+1NO9YQ", pixel: "https://www14.a8.net/0.gif?a8mat=4BGV64+87B8JM+35HU+1NO9YQ" },
 ];

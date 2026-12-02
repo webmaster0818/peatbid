@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const services = [
+const services: { name: string; method: string; description: string; target: string; url: string; pixel?: string }[] = [
   {
     name: "ヒカカク！",
     method: "一括査定",
@@ -14,7 +14,9 @@ const services = [
     method: "出張/店頭/宅配",
     description: "東証グロース上場の買取大手で、お酒・ウイスキーの買取に対応しています",
     target: "出張買取を利用したい方",
-    url: "https://buysell-kaitori.com/liquor/japanese-whisky/",
+    // 2026-12-02 レントラックス バイセル 3067（提供コードの href と 1×1 のまま）
+    url: "https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268",
+    pixel: "https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268",
   },
   {
     name: "リカスタ",
@@ -197,7 +199,7 @@ export default function Home() {
                 key={s.name}
                 href={s.url}
                 target="_blank"
-                rel="noopener noreferrer nofollow"
+                rel={s.pixel ? "nofollow noopener sponsored" : "noopener noreferrer nofollow"}
                 className="block bg-white border border-warm-border hover:border-amber rounded-xl p-6 transition-colors shadow-sm hover:shadow-md"
               >
                 <div className="flex items-baseline justify-between mb-2">
@@ -213,6 +215,7 @@ export default function Home() {
                 </p>
                 <p className="text-xs text-warm-gray">おすすめの方: {s.target}</p>
                 <p className="text-xs text-burgundy mt-3">PR ・ 公式サイトへ →</p>
+                {s.pixel && <img src={s.pixel} width={1} height={1} alt="" style={{ border: "none" }} />}
               </a>
             ))}
           </div>

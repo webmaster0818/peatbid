@@ -149,7 +149,7 @@ export default function FaqPage() {
           <p className="text-sm text-warm-gray text-center mb-4">売却を検討される場合は、複数の業者の無料査定を比較することをおすすめします。</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <a href="https://hikakaku.com" target="_blank" rel="noopener noreferrer nofollow" className="amber-cta block text-center text-sm py-3 rounded-lg">一括査定を申し込む（ヒカカク！）</a>
-            <a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="block bg-peat text-cream text-center text-sm font-bold py-3 rounded-lg hover:bg-peat-light transition-colors">大手の買取業者に依頼する（バイセル）</a>
+            <a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="block bg-peat text-cream text-center text-sm font-bold py-3 rounded-lg hover:bg-peat-light transition-colors">大手の買取業者に依頼する（バイセル）</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} />
             
             <a href="https://www.licasta.com/" target="_blank" rel="noopener noreferrer nofollow" className="block bg-cream border border-amber text-amber-dark text-center text-sm font-bold py-3 rounded-lg hover:bg-gold-bg transition-colors">宅配買取を申し込む（リカスタ）</a>
           </div>

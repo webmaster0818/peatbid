@@ -64,7 +64,7 @@ export default function BowmoreBlackbowmoreKaitoriPage() {
                 <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル・状態</th><th className="py-2 pr-3 text-right">買取価格（店舗の掲示）</th><th className="py-2">店舗・確認日</th></tr></thead>
                 <tbody><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">42年（2007年瓶詰め・箱あり）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">〜1,500,000円</td><td className="py-2 text-xs text-warm-gray">LINXAS 参考買取価格（価格更新日 2026-01-26・11月25日確認）。ヒカカク！の最高買取相場は 450,000円。大黒屋は価格表に42年を掲載し「お問い合わせ」（価格表 2026-11-24 更新）</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">1964年蒸溜（29〜31年の3作）の買取実績</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">993,000〜1,050,000円</td><td className="py-2 text-xs text-warm-gray">ストックラボ 1,050,000円（新宿本社・日付記載なし）・ウイスキー王国 993,000円（未開封・箱付き・買取日「8月19日」）。11月25日確認</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">30年（セカンドエディション）の上限の目安</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">〜900,000円</td><td className="py-2 text-xs text-warm-gray">買取センター.com の最高買取価格（記載日なし・11月25日確認）</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">空き箱（42年の木箱のみ・中身なし）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">20,000円</td><td className="py-2 text-xs text-warm-gray">ウリドキの査定記録（査定士1人・2019年10月23日）。中身のない木箱だけでも値が付いた記録です</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">海外オークションの落札額（30年）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">7,000ポンド</td><td className="py-2 text-xs text-warm-gray">Whisky.Auction 2025年4月22日終了（液面 Middle shoulder・使用感ありと記載）</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">海外オークションの落札額（50年・DB5）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">47,580ドル／81,000ポンド</td><td className="py-2 text-xs text-warm-gray">50年: Whisky Auctioneer 2026年10月5日終了（Whisky Advocate 2026-10-16）／DB5: 2021年初め（Australian Whisky Auctions）</td></tr></tbody>
               </table>
-            </div>
+            </div><p className="text-xs text-warm-gray mt-2 mb-4" data-pr="uridoki"><span className="inline-block border border-warm-border rounded px-1 mr-1">PR</span>複数の買取店の査定額を比べたい方は、一括査定サービスの<img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.5221.12400&dna=145873" width={1} height={1} alt="" style={{ border: "none" }} /><a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.5221.12400&dna=145873" rel="nofollow noopener sponsored" target="_blank" className="text-amber-dark underline">ウリドキ</a>から依頼できます（査定額は店・ボトルの状態により異なります）。</p>
             <p className="text-[12px] text-warm-gray leading-relaxed mt-3">掲示価格・実績は各店の参考額で、実際の買取額は液面の高さ・ラベルや木箱の状態・付属品で変わります。海外オークションの金額は落札額であり、日本の買取店がその額で買い取るという意味ではありません。ヤフオクの落札データは過去180日で20件未満のため、落札中央値は出していません。</p>
           </section>
 
@@ -149,7 +149,7 @@ export default function BowmoreBlackbowmoreKaitoriPage() {
 
           <ul>
             <li><a href="https://linxas.shop/whiskey/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">LINXAS</a> — 銘柄別の買取参考価格を公開している専門店です</li>
-            <li><a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">バイセル</a> — 東証グロース上場企業が運営し、出張・店頭・宅配の3つの方式に対応しています</li>
+            <li><a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="text-amber-dark underline hover:text-burgundy">バイセル</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} /> — 東証グロース上場企業が運営し、出張・店頭・宅配の3つの方式に対応しています</li>
             <li><a href="https://fuku-chan.jp/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">福ちゃん</a> — 株式会社REGATEが運営する買取専門店で、お酒の査定にも対応しています</li>
           </ul>
 
@@ -369,7 +369,7 @@ export default function BowmoreBlackbowmoreKaitoriPage() {
             <p className="text-sm font-bold mt-3 mb-2 text-ink">主な強み</p>
             <ul className="text-sm text-warm-gray list-disc list-inside"><li>東証グロース上場企業が運営</li><li>出張・店頭・宅配の3つの方式に対応</li><li>テレビCMを放映している大手</li></ul>
             <div dangerouslySetInnerHTML={{ __html: `<p>おすすめの方: <strong>大手の業者に依頼したい方</strong></p>` }} className="mt-2 text-sm" />
-            <a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="amber-cta inline-block mt-3 px-5 py-2 rounded-lg text-sm">バイセルの無料査定を申し込む →</a>
+            <a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="amber-cta inline-block mt-3 px-5 py-2 rounded-lg text-sm">バイセルの無料査定を申し込む →</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} />
           </div>
           <div className="bg-white border border-warm-border rounded-xl p-5 mb-4">
             <div className="flex items-baseline justify-between mb-2">
@@ -403,7 +403,7 @@ export default function BowmoreBlackbowmoreKaitoriPage() {
             <p className="text-sm text-warm-gray text-center mb-4">複数の業者の査定額を比較できます。査定料・キャンセル料は無料です。</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <a href="https://hikakaku.com" target="_blank" rel="noopener noreferrer nofollow" className="amber-cta block text-center text-sm py-3 rounded-lg">ヒカカク！で一括査定</a>
-              <a href="https://buysell-kaitori.com/liquor/japanese-whisky/" target="_blank" rel="noopener noreferrer nofollow" className="block bg-peat text-cream text-center text-sm font-bold py-3 rounded-lg hover:bg-peat-light transition-colors">バイセルで売却</a>
+              <a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="block bg-peat text-cream text-center text-sm font-bold py-3 rounded-lg hover:bg-peat-light transition-colors">バイセルで売却</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} />
               <a href="https://www.licasta.com/" target="_blank" rel="noopener noreferrer nofollow" className="block bg-cream border border-amber text-amber-dark text-center text-sm font-bold py-3 rounded-lg hover:bg-gold-bg transition-colors">リカスタで宅配買取</a>
             </div>
           </div>

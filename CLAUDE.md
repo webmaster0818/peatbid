@@ -1105,3 +1105,9 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - `scripts/patch-tier2-ibaraki-otakaraya-ina-1201.py`（冪等・2回目「変更なし」）→ gen-tier2-area ibaraki → national-link パッチ（変更前に再生成差分0を確認）。sitemap は /tier2/・/tier2/ibaraki/ が 12-01。
 - build（heap8192）EXIT0（compile 27.1分・TypeScript 約75分・静的生成 4.5分）・*.txt 削除（robots 保全）・precheck ✅（3,034）・heading-lint 0 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。buildId を除いた HTML の差分は tier2/ibaraki/index.html のみ。ASP（deploy HTML の計測 href）5,312→5,312。source daaea5a42/d67a68806・deploy 84b675f94ca（12:16 push → 12:22 本番反映：87店 10・88店 0・おたからや11店 0・旧いな店の行 0（残る「いな店」2＝外した理由の注記）・sitemap ibaraki 12-01・/api/contact 400・robots Sitemap 行）。Indexing は 429 → sitemap 再送信 成功。
 - 報告のみ: not_liquor の「2026年12月1日オープン予定の50号水戸赤塚店（開店前のため一覧に含めていません）」は開店日を迎えた（店舗ページ otakaraya-shop.jp/50-mitoakatsuka/ は 12/1 に 200・県の加盟店一覧にも掲載。品目は未再確認）＝追加するかは判断待ち。
+
+### 2026-12-02 レントラックス バイセル・ウリドキの計測リンク設置（PLACE-BRIEF 12/2・MediaXAI 指示①）
+- バイセル RT 3067: `buysell-kaitori.com/liquor/japanese-whisky/` への送客リンク 3,073本（app）＋トップ「おすすめ買取業者3選」＋MarketPriceCard を RT コードの href に差し替え、直後に p.gifx（1×1）。rel=nofollow noopener sponsored。出典・個別ページ（/column/・/area/ 等）は対象外。
+- ウリドキ RT 12400: 本文でウリドキの査定記録を引いている12記事に限り、最初の引用（表・段落・リスト）の直後に PR 表記つきの1行（`data-pr="uridoki"`）。
+- 🚨 生成器は生URLのまま → `python3 scripts/apply-rentracks-buysell-uridoki-20261202.py`（冪等）を再生成後に必ず実行。weekly-yahoo-update.sh の [4.5/7] の後に組み込み済み。
+- skip: 福ちゃん RT 15560（TEL・11/27 判断どおり A8 Web 査定を維持）・ヒカカク RT 14142／felmat 11751（11/27 終了指示）。
