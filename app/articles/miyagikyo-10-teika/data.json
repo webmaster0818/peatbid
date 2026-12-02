@@ -1,0 +1,105 @@
+{
+ "slug": "miyagikyo-10-teika",
+ "official": {
+  "asahi_2025_0909": "https://www.asahibeer.co.jp/news/2025/0909_2.html",
+  "asahi_2025_1006": "https://www.asahibeer.co.jp/news/2025/1006.html",
+  "asahi_2015_0615": "https://www.asahibeer.co.jp/news/2015/0615_3.html",
+  "asahi_2011_0719": "https://www.asahibeer.co.jp/news/2011/0719.html",
+  "checked_at": "2026-12-02"
+ },
+ "yahoo": {
+  "10-700": {
+   "label": "シングルモルト宮城峡10年（700ml・45%・新旧ラベル合算）",
+   "query": "宮城峡 10年／宮城峡10年／シングルモルト宮城峡 10年",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-12-02",
+   "raw_n": 184,
+   "title_filtered_n": 75,
+   "filtered_n": 71,
+   "median": 22000,
+   "q1": 20130,
+   "q3": 23540,
+   "min": 18000,
+   "max": 30000,
+   "insufficient": false,
+   "regex": {
+    "require": "宮城峡\\s*(?:シングルモルト\\s*)?10\\s*年|宮城峡\\s*１０\\s*年|MIYAGIKYO\\s*10",
+    "exclude": "余市|12\\s*年|15\\s*年|竹鶴|山崎|コーヒー|BARREL|シングルカスク|カスク|原酒|蒸溜所限定|蒸留所限定|5[5-9]\\s*[%％]|6[0-2]\\s*[%％度]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "10-700-old": {
+   "label": "うち出品タイトルに「旧」とある宮城峡10年",
+   "query": "同上",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-07-03",
+   "end_date_to": "2026-11-17",
+   "raw_n": 184,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 23648,
+   "max": 33000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*旧).*(?:宮城峡\\s*(?:シングルモルト\\s*)?10\\s*年|宮城峡\\s*１０\\s*年|MIYAGIKYO\\s*10)",
+    "exclude": "余市|12\\s*年|15\\s*年|竹鶴|山崎|コーヒー|BARREL|シングルカスク|カスク|原酒|蒸溜所限定|蒸留所限定|5[5-9]\\s*[%％]|6[0-2]\\s*[%％度]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "10-700-new": {
+   "label": "うち出品タイトルに「新ラベル」「新ボトル」とある宮城峡10年",
+   "query": "同上",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-09-10",
+   "end_date_to": "2026-11-29",
+   "raw_n": 184,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 19690,
+   "max": 20900,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:新ラベル|新ボトル)).*(?:宮城峡\\s*(?:シングルモルト\\s*)?10\\s*年|宮城峡\\s*１０\\s*年|MIYAGIKYO\\s*10)",
+    "exclude": "余市|12\\s*年|15\\s*年|竹鶴|山崎|コーヒー|BARREL|シングルカスク|カスク|原酒|蒸溜所限定|蒸留所限定|5[5-9]\\s*[%％]|6[0-2]\\s*[%％度]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "10-cask": {
+   "label": "シングルカスクモルト宮城峡10年（蒸溜年・度数がボトルごとに異なる）",
+   "query": "同上",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-06-07",
+   "end_date_to": "2026-11-26",
+   "raw_n": 184,
+   "title_filtered_n": 30,
+   "filtered_n": 30,
+   "median": 86900,
+   "q1": 80000,
+   "q3": 92405,
+   "min": 68000,
+   "max": 111000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:シングルカスク|SINGLE\\s*CASK)).*(?:宮城峡\\s*(?:シングルモルト\\s*)?10\\s*年|宮城峡\\s*１０\\s*年|MIYAGIKYO\\s*10)",
+    "exclude": "余市|12\\s*年|15\\s*年|竹鶴|山崎|コーヒー|BARREL",
+    "ml": [
+     700,
+     750
+    ]
+   }
+  }
+ }
+}

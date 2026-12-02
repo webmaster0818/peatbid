@@ -1,0 +1,59 @@
+{
+ "slug": "taketsuru-17-teika",
+ "official": {
+  "asahi_2015_price": "https://www.asahibeer.co.jp/news/2015/0513.html",
+  "asahi_2012_nonchill": "https://www.asahibeer.co.jp/news/2012/0910.html",
+  "asahi_2014_wwa": "https://www.asahibeer.co.jp/news/2014/0513.html",
+  "asahi_2020_renewal": "https://www.asahibeer.co.jp/news/2020/0116.html",
+  "asahi_2023_price": "https://www.asahibeer.co.jp/news/2023/1219.html",
+  "checked_at": "2026-12-02"
+ },
+ "yahoo": {
+  "17-700": {
+   "label": "竹鶴17年ピュアモルト（700ml・43%）",
+   "query": "竹鶴 17年／竹鶴17年／竹鶴 17年 ピュアモルト",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-10-07",
+   "end_date_to": "2026-12-01",
+   "raw_n": 163,
+   "title_filtered_n": 117,
+   "filtered_n": 114,
+   "median": 30553,
+   "q1": 29150,
+   "q3": 32560,
+   "min": 24500,
+   "max": 36300,
+   "insufficient": false,
+   "regex": {
+    "require": "竹鶴\\s*17\\s*年|竹鶴\\s*PURE\\s*MALT\\s*17|鶴\\s*17年",
+    "exclude": "21\\s*年|25\\s*年|12\\s*年|ノンチル|46\\s*[%％]|WWA|受賞|記念|バランタイン|山崎|響|白州",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "17-180": {
+   "label": "竹鶴17年ピュアモルト ベビーボトル（180ml）",
+   "query": "同上",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-10-26",
+   "end_date_to": "2026-12-01",
+   "raw_n": 163,
+   "title_filtered_n": 5,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8415,
+   "max": 9678,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*180\\s*ml).*17\\s*年",
+    "exclude": "21\\s*年|25\\s*年|12\\s*年",
+    "ml": [
+     180
+    ]
+   }
+  }
+ }
+}

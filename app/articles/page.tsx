@@ -145,6 +145,21 @@ export default function ArticlesIndexPage() {
           </div>
         </section>
 
+        <section className="mb-10">
+          <h2 className="font-display text-xl font-semibold text-ink mb-4 pb-2 border-b border-warm-border">定価（希望小売価格）と落札相場</h2>
+          <div className="flex flex-wrap gap-2">
+            {[
+              { name: "竹鶴17年", slug: "taketsuru-17-teika" },
+              { name: "宮城峡10年", slug: "miyagikyo-10-teika" },
+              { name: "オールドパー", slug: "old-parr-teika" },
+            ].map((b) => (
+              <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
+                {b.name}の定価
+              </Link>
+            ))}
+          </div>
+        </section>
+
         <div className="space-y-10">
           {CAT_ORDER.map((cat) => {
             const list = grouped[cat];

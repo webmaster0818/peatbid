@@ -393,6 +393,7 @@ export default function TaketsuruKaitoriPage() {
             <li><Link href="/articles/taketsuru-21-kaitori/" className="text-amber-dark hover:underline font-bold">竹鶴21年の買取相場</Link></li>
             <li><Link href="/articles/taketsuru-25-kaitori/" className="text-amber-dark hover:underline">竹鶴25年の買取相場</Link></li>
             <li><Link href="/articles/taketsuru-17-kaitori/" className="text-amber-dark hover:underline">竹鶴17年の買取相場</Link></li>
+            <li><Link href="/articles/taketsuru-17-teika/" className="text-amber-dark hover:underline">竹鶴17年の定価（2015年の参考小売価格）と落札相場</Link></li>
             <li><Link href="/articles/taketsuru-pure-nisemono-mikata/" className="text-amber-dark hover:underline">竹鶴ピュアモルトの偽物の見分け方</Link></li>
             <li><Link href="/souba-ranking/" className="text-amber-dark hover:underline">ウイスキー買取相場ランキング（毎週更新）</Link></li>
           </ul>

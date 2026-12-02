@@ -1,0 +1,128 @@
+{
+ "slug": "old-parr-teika",
+ "official": {
+  "mhd_2024_12": "https://prtimes.jp/main/html/rd/p/000000015.000107649.html",
+  "mhd_2025_10": "https://prtimes.jp/main/html/rd/p/000000028.000107649.html",
+  "mhd_2026_04": "https://prtimes.jp/main/html/rd/p/000000034.000107649.html",
+  "diageo_2026_09": "https://prtimes.jp/main/html/rd/p/000000107.000077535.html",
+  "checked_at": "2026-12-02"
+ },
+ "yahoo": {
+  "12-40": {
+   "label": "オールドパー12年（750ml・40%）",
+   "query": "オールドパー 12年／オールドパー12年／オールドパー／Old Parr 12／オールドパー 12年 40%／Grand Old Parr 12年 40／オールドパー シルバー",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-06-08",
+   "end_date_to": "2026-11-30",
+   "raw_n": 474,
+   "title_filtered_n": 39,
+   "filtered_n": 38,
+   "median": 1790,
+   "q1": 1500,
+   "q3": 2198,
+   "min": 1000,
+   "max": 2750,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:オールド\\s*・?\\s*パー|OLD\\s*PARR|Old\\s*Parr))(?=.*(?:12\\s*年|12\\s*Y)).*40\\s*(?:[%％度])",
+    "exclude": "18\\s*年|18\\s*[yY]|15\\s*年|シルバー|SILVER|スーペリア|スペリオール|クラシック|エクストラ|EXTRA|ナポレオン|ブランデー|ジョニー|シーバス|グレンリベット|バランタイン|Ballantine|1000\\s*ml|1L|1リットル|500周年|陶器|ティンキャップ|ティンキャプ|特級|43\\s*[%％度]",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "12-43": {
+   "label": "オールドパー12年 デラックス（750ml・43%・陶器ボトル以外）",
+   "query": "オールドパー 12年／オールドパー12年／オールドパー／Old Parr 12／オールドパー 12年 40%／Grand Old Parr 12年 40／オールドパー シルバー",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-11-22",
+   "end_date_to": "2026-12-02",
+   "raw_n": 474,
+   "title_filtered_n": 33,
+   "filtered_n": 30,
+   "median": 1755,
+   "q1": 1540,
+   "q3": 2088,
+   "min": 1300,
+   "max": 2365,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:オールド\\s*・?\\s*パー|OLD\\s*PARR|Old\\s*Parr))(?=.*(?:12\\s*年|12\\s*Y)).*43\\s*(?:[%％度])",
+    "exclude": "18\\s*年|18\\s*[yY]|15\\s*年|シルバー|SILVER|スーペリア|スペリオール|クラシック|エクストラ|EXTRA|ナポレオン|ブランデー|ジョニー|シーバス|グレンリベット|バランタイン|Ballantine|1000\\s*ml|1L|1リットル|500周年|陶器|ティンキャップ|ティンキャプ|特級|40\\s*[%％度]",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "silver": {
+   "label": "オールドパー シルバー（750ml・40%）",
+   "query": "オールドパー 12年／オールドパー12年／オールドパー／Old Parr 12／オールドパー 12年 40%／Grand Old Parr 12年 40／オールドパー シルバー",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-06-06",
+   "end_date_to": "2026-11-27",
+   "raw_n": 474,
+   "title_filtered_n": 23,
+   "filtered_n": 23,
+   "median": 1760,
+   "q1": 1480,
+   "q3": 2253,
+   "min": 910,
+   "max": 3250,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:オールド\\s*・?\\s*パー|OLD\\s*PARR|Old\\s*Parr)).*(?:シルバー|SILVER|Silver)",
+    "exclude": "12\\s*年|18\\s*年|18\\s*[yY]|ジョニー|シーバス|1000\\s*ml",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "toki": {
+   "label": "オールドパー 陶器ボトル（750ml）",
+   "query": "オールドパー 12年／オールドパー12年／オールドパー／Old Parr 12／オールドパー 12年 40%／Grand Old Parr 12年 40／オールドパー シルバー",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-11-25",
+   "end_date_to": "2026-11-30",
+   "raw_n": 474,
+   "title_filtered_n": 9,
+   "filtered_n": 9,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1210,
+   "max": 4950,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:オールド\\s*・?\\s*パー|OLD\\s*PARR|Old\\s*Parr)).*陶器",
+    "exclude": "18\\s*年|18\\s*[yY]|15\\s*年|シルバー|SILVER|スーペリア|スペリオール|クラシック|エクストラ|EXTRA|ナポレオン|ブランデー|ジョニー|シーバス|グレンリベット|バランタイン|Ballantine|1000\\s*ml|1L|1リットル|500周年",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "tokkyu": {
+   "label": "「特級」「ティンキャップ」表記のオールドパー（750/760ml）",
+   "query": "オールドパー 12年／オールドパー12年／オールドパー／Old Parr 12／オールドパー 12年 40%／Grand Old Parr 12年 40／オールドパー シルバー",
+   "fetched_at": "2026-12-02",
+   "end_date_from": "2026-10-17",
+   "end_date_to": "2026-11-29",
+   "raw_n": 474,
+   "title_filtered_n": 9,
+   "filtered_n": 9,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1102,
+   "max": 22210,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:オールド\\s*・?\\s*パー|OLD\\s*PARR|Old\\s*Parr)).*(?:ティンキャップ|ティンキャプ|特級)",
+    "exclude": "18\\s*年|18\\s*[yY]|15\\s*年|シルバー|SILVER|スーペリア|スペリオール|クラシック|エクストラ|EXTRA|ナポレオン|ブランデー|ジョニー|シーバス|グレンリベット|バランタイン|Ballantine|1000\\s*ml|1L|1リットル|500周年|陶器",
+    "ml": [
+     750,
+     760
+    ]
+   }
+  }
+ }
+}
