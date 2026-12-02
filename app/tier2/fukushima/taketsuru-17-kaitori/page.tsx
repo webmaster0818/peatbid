@@ -115,7 +115,7 @@ export default function Page() {
           <div className="table-wrapper">
             <table>
               <thead><tr><th>業者</th><th>所在地・対応エリア</th><th>方式</th><th>特徴</th></tr></thead>
-              <tbody><tr><td><strong>バイセル 福島</strong></td><td>福島県全域</td><td>出張・宅配</td><td>東証上場大手</td></tr><tr><td><strong>福ちゃん</strong></td><td>福島県全域</td><td>出張・宅配</td><td>株式会社REGATEが運営する買取専門店。店舗一覧（11店）・会社概要の事業所（14拠点）に福島県はありません。お酒の買取ページに出張・宅配・店舗の3方式を記載（2026年11月29日確認）</td></tr></tbody>
+              <tbody><tr><td><strong>バイセル ふくしまひらいビル店・イオンモール伊達店</strong></td><td>福島市本町2-1 ふくしまひらいビル2F／伊達市堂ノ内地区土地区画整理事業地内 イオンモール伊達2F（2店とも2026年11月27日開店）。出張は福島県全域</td><td>店頭・出張・宅配</td><td>東証上場大手</td></tr><tr><td><strong>福ちゃん</strong></td><td>福島県全域</td><td>出張・宅配</td><td>株式会社REGATEが運営する買取専門店。店舗一覧（11店）・会社概要の事業所（14拠点）に福島県はありません。お酒の買取ページに出張・宅配・店舗の3方式を記載（2026年11月29日確認）</td></tr></tbody>
             </table>
           </div>
           <p className="text-xs text-warm-gray">※対応状況は変更される場合があります。事前に公式サイトでご確認いただくか、複数の業者に同時に査定を依頼することをおすすめします。</p>

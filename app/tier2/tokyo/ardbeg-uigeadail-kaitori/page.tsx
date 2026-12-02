@@ -115,7 +115,7 @@ export default function Page() {
           <div className="table-wrapper">
             <table>
               <thead><tr><th>業者</th><th>所在地・対応エリア</th><th>方式</th><th>特徴</th></tr></thead>
-              <tbody><tr><td><strong>ライフバケーション</strong></td><td>東京都中央区銀座</td><td>出張・宅配・店頭</td><td>ウイスキー・ブランデー専門査定。実績豊富</td></tr><tr><td><strong>ルーディヤ</strong></td><td>池袋・秋葉原・赤羽・川崎</td><td>店頭・郵送</td><td>東京4店舗展開、ウイスキー店頭買取に強い</td></tr><tr><td><strong>ワンダーレックス</strong></td><td>東京都内多店舗</td><td>店頭・宅配</td><td>総合リサイクル、洋酒査定対応</td></tr><tr><td><strong>レッドバッカス</strong></td><td>東京都内</td><td>店頭・出張</td><td>ウイスキー・お酒専門の高価買取</td></tr></tbody>
+              <tbody><tr><td><strong>ライフバケーション</strong></td><td>東京都中央区銀座</td><td>出張・宅配・店頭</td><td>ウイスキー・ブランデー専門査定。実績豊富</td></tr><tr><td><strong>ワンダーレックス</strong></td><td>東京都内多店舗</td><td>店頭・宅配</td><td>総合リサイクル、洋酒査定対応</td></tr><tr><td><strong>レッドバッカス</strong></td><td>東京都内</td><td>店頭・出張</td><td>ウイスキー・お酒専門の高価買取</td></tr></tbody>
             </table>
           </div>
           <p className="text-xs text-warm-gray">※対応状況は変更される場合があります。事前に公式サイトでご確認いただくか、複数の業者に同時に査定を依頼することをおすすめします。</p>
