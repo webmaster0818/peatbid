@@ -275,6 +275,7 @@ export default function OldParrTeikaPage() {
               <li><Link href="/articles/chivas-regal-18-kaitori/" className={linkCls}>シーバスリーガル18年の買取相場</Link></li>
               <li><Link href="/articles/talisker-nv-kaitori/" className={linkCls}>タリスカーの買取価格</Link></li>
               <li><Link href="/articles/taketsuru-17-teika/" className={linkCls}>竹鶴17年の定価と落札相場</Link></li>
+              <li><Link href="/articles/classic-laddie-teika/" className={linkCls}>クラシックラディの定価と落札相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

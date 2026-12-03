@@ -1,0 +1,55 @@
+{
+ "slug": "glen-grant-arboralis-teika",
+ "official": {
+  "campari_2026_09": "https://prtimes.jp/main/html/rd/p/000000228.000058608.html",
+  "checked_at": "2026-12-04"
+ },
+ "yahoo": {
+  "std": {
+   "label": "グレングラント アルボラリス（700ml）",
+   "query": "グレングラント アルボラリス／Glen Grant Arboralis／アルボラリス",
+   "fetched_at": "2026-12-04",
+   "end_date_from": "2026-06-08",
+   "end_date_to": "2026-12-02",
+   "raw_n": 143,
+   "title_filtered_n": 63,
+   "filtered_n": 51,
+   "median": 1700,
+   "q1": 1648,
+   "q3": 1815,
+   "min": 1100,
+   "max": 2580,
+   "insufficient": false,
+   "regex": {
+    "require": "アルボラリス|ARBORALIS|Arboralis",
+    "exclude": "カスク|CASK|58\\.?5|グラス|非売品|コースター|グレンモーレンジ|ブッシュミルズ|クロナキルティ|10\\s*年|12\\s*年|15\\s*年|18\\s*年",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "cs": {
+   "label": "グレングラント アルボラリス カスクストレングス（700ml）",
+   "query": "グレングラント アルボラリス／Glen Grant Arboralis／アルボラリス",
+   "fetched_at": "2026-12-04",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-11-23",
+   "raw_n": 143,
+   "title_filtered_n": 14,
+   "filtered_n": 14,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3905,
+   "max": 7700,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アルボラリス|ARBORALIS)).*(?:カスク|CASK)",
+    "exclude": "グラス|非売品|10\\s*年|12\\s*年",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

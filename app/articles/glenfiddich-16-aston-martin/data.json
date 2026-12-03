@@ -1,0 +1,32 @@
+{
+ "slug": "glenfiddich-16-aston-martin",
+ "official": {
+  "bfj_2026_10": "https://prtimes.jp/main/html/rd/p/000000069.000137946.html",
+  "checked_at": "2026-12-04"
+ },
+ "yahoo": {
+  "16am": {
+   "label": "グレンフィディック16年 アストンマーティン（700ml・43%）",
+   "query": "グレンフィディック アストンマーティン／グレンフィディック 16年／Glenfiddich Aston Martin",
+   "fetched_at": "2026-12-04",
+   "end_date_from": "2026-06-07",
+   "end_date_to": "2026-11-29",
+   "raw_n": 9,
+   "title_filtered_n": 8,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7150,
+   "max": 10120,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アストン\\s*マー[テチ]ィ?ン|ASTON|Aston)).*16\\s*年",
+    "exclude": "15\\s*年|18\\s*年|ラガヴーリン",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

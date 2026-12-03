@@ -152,6 +152,9 @@ export default function ArticlesIndexPage() {
               { name: "竹鶴17年", slug: "taketsuru-17-teika" },
               { name: "宮城峡10年", slug: "miyagikyo-10-teika" },
               { name: "オールドパー", slug: "old-parr-teika" },
+              { name: "グレングラント アルボラリス", slug: "glen-grant-arboralis-teika" },
+              { name: "クラシックラディ", slug: "classic-laddie-teika" },
+              { name: "グレンフィディック16年 アストンマーティン", slug: "glenfiddich-16-aston-martin" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

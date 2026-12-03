@@ -1,0 +1,55 @@
+{
+ "slug": "classic-laddie-teika",
+ "official": {
+  "remy_2026_02": "https://prtimes.jp/main/html/rd/p/000000353.000016452.html",
+  "checked_at": "2026-12-04"
+ },
+ "yahoo": {
+  "10-700": {
+   "label": "ザ・クラシック・ラディ 10年（700ml・50%・タイトルに「10年」）",
+   "query": "クラシックラディ／クラシック ラディ／ブルックラディ クラシック／Classic Laddie",
+   "fetched_at": "2026-12-04",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-11-22",
+   "raw_n": 118,
+   "title_filtered_n": 30,
+   "filtered_n": 29,
+   "median": 4620,
+   "q1": 4400,
+   "q3": 5170,
+   "min": 3400,
+   "max": 6700,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:クラシック\\s*[・.。]?\\s*ラディ|クラッシック\\s*ラディ|CLASSIC\\s*LADDIE|Classic\\s*Laddie)).*10\\s*年",
+    "exclude": "シェリー|旧|ギフト|ロックンダール|アラン|クラガンモア|ポートシャーロット|ROYCE|ロイズ|ピンバッジ|RADIAL|ラディアル|アイラバーレイ|46\\s*[%％]|グラス",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "nas-700": {
+   "label": "ザ・クラシック・ラディ（700ml・50%・タイトルに年数なし）",
+   "query": "クラシックラディ／クラシック ラディ／ブルックラディ クラシック／Classic Laddie",
+   "fetched_at": "2026-12-04",
+   "end_date_from": "2026-06-08",
+   "end_date_to": "2026-11-28",
+   "raw_n": 118,
+   "title_filtered_n": 51,
+   "filtered_n": 48,
+   "median": 5205,
+   "q1": 4838,
+   "q3": 5885,
+   "min": 3660,
+   "max": 7600,
+   "insufficient": false,
+   "regex": {
+    "require": "^(?!.*10\\s*年)(?=.*(?:クラシック\\s*[・.。]?\\s*ラディ|クラッシック\\s*ラディ|CLASSIC\\s*LADDIE|Classic\\s*Laddie))",
+    "exclude": "シェリー|旧|ギフト|ロックンダール|アラン|クラガンモア|ポートシャーロット|ROYCE|ロイズ|ピンバッジ|RADIAL|ラディアル|アイラバーレイ|46\\s*[%％]|グラス|スコティッシュ\\s*バーレイ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

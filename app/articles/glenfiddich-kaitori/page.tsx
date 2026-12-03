@@ -340,6 +340,7 @@ export default function GlenfiddichKaitoriPage() {
           <ul>
             <li><Link href="/articles/glenfiddich-30-kaitori/" className="text-amber-dark hover:underline font-bold">グレンフィディック30年の買取相場</Link></li>
             <li><Link href="/articles/glenfiddich-30-nisemono-mikata/" className="text-amber-dark hover:underline">グレンフィディック30年の偽物の見分け方</Link></li>
+            <li><Link href="/articles/glenfiddich-16-aston-martin/" className="text-amber-dark hover:underline">グレンフィディック16年 アストンマーティンデザイン 2026の参考小売価格と落札額</Link></li>
             <li><Link href="/articles/whisky-nv-toha/" className="text-amber-dark hover:underline">ウイスキーの「年代指定なし(NV)」の解説買取での扱いと相場の見方</Link></li>
             <li><Link href="/articles/whisky-souba-kimarikata/" className="text-amber-dark hover:underline">ウイスキーの買取相場の決まり方査定6要素</Link></li>
             <li><Link href="/souba-ranking/" className="text-amber-dark hover:underline">ウイスキー買取相場ランキング（毎週更新）</Link></li>
