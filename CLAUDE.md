@@ -1132,3 +1132,14 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip（queue に理由・朝に確認）: 竹鶴ピュアモルト 定価・フロムザバレル 定価＝2024/4 改定後の価格がアサヒ公式で取れない（2023-12-19 改定リリースは対象ブランド名のみで品目別価格なし。PR TIMES の最新参考小売は 2023/3/31 の竹鶴ピュアモルト 4,500円税別＝改定前。改定後 7,700円税込は報道〔グルメ Watch〕のみ。nikka.com 403 は回避していない）。→ amademeshi の queue 空欄0。
 - 導線: /articles/ 定価セクションに3本・glen-grant-kaitori→アルボラリス・glenfiddich-kaitori→アストンマーティン・old-parr-teika→クラシックラディ・新規3本の相互リンク。track-record 579記事・3,040URL・解説/総合 69。sitemap は新規3＋/articles/・/track-record/・glen-grant-kaitori・glenfiddich-kaitori・old-parr-teika だけ lastmod 12-04。
 - build（heap8192・共有ロック 02:11〜02:15）EXIT0（約4分）・*.txt 削除（robots 保全）・precheck ✅（3,040）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）2,174〜2,217字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。トップの計測 href（rentracks 6）。source 54e0754a4・deploy fd38ba7b7e5（02:16 push → 02:21 本番反映：3URL 200・h1・/articles/ 新リンク各3・sitemap 12-04・/api/contact 400・robots Sitemap 行）。Indexing は未送信（親）。
+
+### 2026-12-04 12:00 成長ルーチン: ウリドキ口コミ・評判の受け皿 /articles/uridoki-sake-kaitori-kuchikomi/ 新規 ✅本番反映済み
+- 背景: RT 12400（ウリドキ）提携中・12/2 に12記事へ計測リンク設置済み。「ウリドキ 口コミ／評判／ウリドキ」の受け皿が無かった（app に title/h1/URL で「ウリドキ」0 を確認）。手本＝hikakaku-sake-kaitori-kuchikomi（同じ構成・PR表記・FAQPage/Article/Breadcrumb JSON-LD）。
+- 公式（12/4 curl・uridoki.net）: /sake（最大10社※2024/4〜2026/3実績・査定満足度97.5%＝2025年レビューの5/4点割合・公式掲載の口コミ4件・開封済みは査定不可・18歳未満は買取しない・200万円超は顔写真付き身分証）／/policies/faq（無料・会員登録必須・商品情報の公開同意・1〜2営業日/遅くとも1週間・1週間/2週間で受付終了・送料/返送料/保険は買取店による・ボーナス）／/policies/terms（改訂 2026/8/17。第6条 電話連絡の承諾・代金は直接授受、第7条 査定提示から5日で意思表示なし＝承諾・費用負担、第8条/第10条 ボーナス失効6か月・出金手数料250円、第19条 開栓済の酒類は禁止）／/guide／/others/kiji_319482（流れ6手順・2026/8/26）／/company（ウリドキ株式会社・新宿1-6-3・木暮康雄・2014/12/1設立・名証ネクスト418A・古物商・洋酒卸売業免許）。※お酒ページQ&Aは「第18条」と書くが現行規約では第19条（ページは第19条で記載）。
+- 独自データ: 既存12記事が引いたウリドキ公開査定記録 12銘柄35件を表に集約（件数・時期・最高額・同じ依頼内の差・確認日・記事リンク）＋ヒカカクとの比較表（hikakaku 記事 11/30 確認値）。
+- 競合: WebSearch（US 固定）は uridoki.net 自身のページ（店舗レビュー・自社記事）しか返さず、第三者の上位10件は取得できず。第三者のウリドキ評価は「確認できず載せていない」と明記。
+- 導線: 12記事の PR 行直後に受け皿リンク（`apply-rentracks-buysell-uridoki-20261202.py` に追加＝再生成後も戻る・冪等。受け皿へのリンク文言の「ウリドキ」は PR 行挿入の対象外にした）／hikakaku 記事の使い分け章の末尾／/articles/ のチップ。
+- 計測リンク: 受け皿に CTA×2（RT 12400 r.html＋p.gifx・rel=nofollow noopener sponsored・data-pr="uridoki"）。deploy HTML の 12400 href 24（12ファイル）→28（13ファイル）、rentracks r.html 全体 11,890→11,894。
+- sitemap は新規＋/articles/・hikakaku・12記事だけ lastmod 12-04（generate-sitemap.mjs は他頁の lastmod も動かすため手で patch）。3,041URL。
+- build（heap8192・共有ロック 12:16〜12:20）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,041）・heading-lint 0 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。source 262f88979・deploy 2febd1ffefc（12:21 push → 12:22 本番 200・h1・/articles/・hikakaku・hakushu-12・yoichi-20 に受け皿リンク・sitemap 12-04・/api/contact 400・robots Sitemap 行）。Indexing は未送信（親）。
+- 書けなかったもの: 第三者サイトの口コミ集計（取得できず）、お酒カテゴリの掲載店数・査定件数（公式に記載なし）、送料・返送料の具体額（店ごと）。
