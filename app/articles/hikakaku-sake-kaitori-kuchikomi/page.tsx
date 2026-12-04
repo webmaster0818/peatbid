@@ -371,6 +371,9 @@ export default function Page() {
         <p>
           複数社の比較で得られる金額差と、連絡が増える手間は、同じ仕組みの両面です。お住まいの地域で店頭・出張に対応する店舗を先に確認したい場合は<Link href="/tier2/">47都道府県別の買取相場・店舗情報</Link>を、売却額が大きくなる場合の申告の目安は<Link href="/articles/whisky-kaitori-zeikin/">ウイスキー買取の税金</Link>をご覧ください。
         </p>
+        <p>
+          最大10社の一括査定サイトとの違い（開栓済みのお酒は出せない・結果はマイページで受け取る など）は、<Link href="/articles/uridoki-sake-kaitori-kuchikomi/">ウリドキのお酒買取の口コミ・評判</Link>で比べています。
+        </p>
 
         <h2 id="muki">利用に適している方・適していない方</h2>
         <div className="not-prose grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">

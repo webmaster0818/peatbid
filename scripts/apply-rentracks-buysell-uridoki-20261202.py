@@ -9,6 +9,10 @@ BS_HREF = "https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=
 BS_PIX = '<img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} />'
 UR_HREF = "https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.5221.12400&dna=145873"
 UR_PIX = '<img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.5221.12400&dna=145873" width={1} height={1} alt="" style={{ border: "none" }} />'
+UR_PAGE = 'href="/articles/uridoki-sake-kaitori-kuchikomi/"'
+# 12/4: PR 行の直後に受け皿ページへの内部リンク（生成器で作り直しても、このスクリプトで戻る）
+UR_LINK = ('<p className="text-xs text-warm-gray -mt-2 mb-4">ウリドキの仕組み・注意点と、当サイトが記事で引いた査定記録の一覧は '
+           '<Link ' + UR_PAGE + ' className="text-amber-dark underline">ウリドキのお酒買取の口コミ・評判</Link> にまとめています。</p>')
 UR_BLOCK = ('<p className="text-xs text-warm-gray mt-2 mb-4" data-pr="uridoki"><span className="inline-block border border-warm-border rounded px-1 mr-1">PR</span>'
             '複数の買取店の査定額を比べたい方は、一括査定サービスの'
             + UR_PIX + f'<a href="{UR_HREF}" rel="nofollow noopener sponsored" target="_blank" className="text-amber-dark underline">ウリドキ</a>'
@@ -39,6 +43,10 @@ for f in git_grep('ウリドキ'):
         ctx = s[line_start:m.start()]
         if '"text":' in ctx or 'acceptedAnswer' in ctx or "description" in ctx[-200:]:
             continue
+        # 受け皿ページ（/articles/uridoki-sake-kaitori-kuchikomi/）への内部リンクの文言は引用ではない（12/4 追加）
+        lk = max(s.rfind('<Link ', 0, m.start()), s.rfind('<a ', 0, m.start()))
+        if lk != -1 and UR_PAGE in s[lk:m.start()] and '</Link>' not in s[lk:m.start()] and '</a>' not in s[lk:m.start()]:
+            continue
         # 直後の </table>・</p>・</ul> のうち最も近いものの後ろに入れる
         cands = [(s.find(t, m.end()), t) for t in ('</table>', '</p>', '</ul>')]
         cands = [(i, t) for i, t in cands if i != -1]
@@ -56,3 +64,19 @@ for f in git_grep('ウリドキ'):
         open(f, 'w').write(s); u += 1
         break
 print('uridoki inserted', u)
+
+# 受け皿ページへの内部リンク（PR 行の直後・冪等）
+l = 0
+for f in git_grep('data-pr="uridoki"'):
+    if 'uridoki-sake-kaitori-kuchikomi' in f:
+        continue
+    s = open(f).read()
+    if UR_PAGE in s or 'import Link' not in s:
+        continue
+    i = s.find('data-pr="uridoki"')
+    j = s.find('</p>', i)
+    if j == -1:
+        continue
+    s = s[:j + 4] + UR_LINK + s[j + 4:]
+    open(f, 'w').write(s); l += 1
+print('uridoki page link inserted', l)
