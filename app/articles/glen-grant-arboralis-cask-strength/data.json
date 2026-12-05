@@ -1,0 +1,32 @@
+{
+ "slug": "glen-grant-arboralis-cask-strength",
+ "official": {
+  "campari_2025_08": "https://prtimes.jp/main/html/rd/p/000000201.000058608.html",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレングラント アルボラリス カスクストレングス（700ml）",
+   "query": "アルボラリス カスクストレングス／アルボラリス／Arboralis cask",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-11-23",
+   "raw_n": 145,
+   "title_filtered_n": 15,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3905,
+   "max": 7000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アルボラリス|ARBORALIS|Arboralis))(?=.*(?:カスク\\s*ストレングス|CASK\\s*STRENGTH|58))",
+    "exclude": "セット|まとめ|本|イチローズ|デュワーズ|12\\s*年|10\\s*年|オーチャード|含む|訳あり|破れ|グラス",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

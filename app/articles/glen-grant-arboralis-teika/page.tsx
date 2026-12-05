@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "アルボラリス カスクストレングスの定価はいくらですか？",
-    a: `2026年9月4日の価格改定のリリースに、カスクストレングスは対象製品として記載されていません。当サイトでは輸入元の資料で希望小売価格を確認できていないため、掲載していません。ヤフオクでは出品タイトルに「カスクストレングス」とあるアルボラリスが${yCs?.filtered_n ?? 0}件・${range(yCs)}で落札されています（20件未満のため中央値なし）。`,
+    a: `2026年9月4日の価格改定のリリースに、カスクストレングスは対象製品として記載されていません。発売時の希望小売価格は、CAMPARI JAPAN の2025年8月19日のリリースで5,500円（税抜）です。ヤフオクでは出品タイトルに「カスクストレングス」とあるアルボラリスが${yCs?.filtered_n ?? 0}件・${range(yCs)}で落札されています（20件未満のため中央値なし）。`,
   },
 ];
 
@@ -211,7 +211,7 @@ export default function GlenGrantArboralisTeikaPage() {
           <p>
             出品タイトルに「カスクストレングス」とあるアルボラリス（700ml・58.5%）は{yCs?.filtered_n ?? 0}件で、落札額は{range(yCs)}でした。
             20件に満たないため中央値は出していません。通常品の中央値と比べるとおおむね2〜4倍の水準ですが、出品ごとの差が大きく、2026年11月の落札4件は3,905円〜5,498円でした。
-            カスクストレングスの希望小売価格は、2026年9月の価格改定のリリースには記載がなく、当サイトでは確認できていません。
+            カスクストレングスは2026年9月の価格改定のリリースには記載がありません。発売時（2025年9月1日・日本と韓国のみの数量限定）の希望小売価格は5,500円（税抜）と、CAMPARI JAPAN の2025年8月19日のリリースに記載されています（2026年12月6日確認）。詳しくは<Link href="/articles/glen-grant-arboralis-cask-strength/" className={linkCls}>アルボラリス カスクストレングスの価格と落札額</Link>にまとめています。
           </p>
 
           <h2 id="uru-mae">4. 売る前の確認事項</h2>
@@ -243,6 +243,7 @@ export default function GlenGrantArboralisTeikaPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/glen-grant-kaitori/" className={linkCls}>グレングラントの買取相場</Link></li>
+              <li><Link href="/articles/glen-grant-arboralis-cask-strength/" className={linkCls}>アルボラリス カスクストレングスの価格と落札額</Link></li>
               <li><Link href="/articles/glenfiddich-kaitori/" className={linkCls}>グレンフィディックの買取相場</Link></li>
               <li><Link href="/articles/old-parr-teika/" className={linkCls}>オールドパーの定価と落札相場</Link></li>
               <li><Link href="/articles/classic-laddie-teika/" className={linkCls}>ブルックラディ ザ・クラシック・ラディの定価と落札相場</Link></li>

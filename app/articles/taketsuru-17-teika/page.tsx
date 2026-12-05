@@ -267,6 +267,7 @@ export default function Taketsuru17TeikaPage() {
               <li><Link href="/articles/taketsuru-25-kaitori/" className={linkCls}>竹鶴25年の買取相場</Link></li>
               <li><Link href="/articles/taketsuru-kaitori/" className={linkCls}>竹鶴の買取価格（年数別）</Link></li>
               <li><Link href="/articles/miyagikyo-10-teika/" className={linkCls}>宮城峡10年の定価と落札相場</Link></li>
+              <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札額</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
             </ul>
           </div>

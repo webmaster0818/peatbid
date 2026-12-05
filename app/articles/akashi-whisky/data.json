@@ -1,0 +1,78 @@
+{
+ "slug": "akashi-whisky",
+ "official": {
+  "eigashima_2026_06": "https://prtimes.jp/main/html/rd/p/000000008.000125284.html",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "sm46": {
+   "label": "シングルモルトあかし（リニューアル前・500ml・46%・年数表記なし）",
+   "query": "シングルモルトあかし／あかし シングルモルト／ホワイトオーク あかし／あかし ウイスキー",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-09",
+   "end_date_to": "2026-12-03",
+   "raw_n": 141,
+   "title_filtered_n": 16,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 913,
+   "max": 1813,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*あかし)(?=.*(?:シングルモルト|ホワイトオーク|WhiteOak)).*46\\s*[%％度]",
+    "exclude": "\\d\\s*年|カスク|シェリー|樽|セット|ブレンド|スペシャル|ピュアモルト|まとめ|本|40\\s*[/／]",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "sb700": {
+   "label": "ホワイトオーク あかし スペシャルブレンド（700ml・40%）",
+   "query": "シングルモルトあかし／あかし シングルモルト／ホワイトオーク あかし／あかし ウイスキー",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-11-30",
+   "raw_n": 141,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 825,
+   "max": 1930,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*あかし)(?=.*スペシャル\\s*ブレンド).*700",
+    "exclude": "セット|まとめ|本|孔府|2点|サントリー|ダブル",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "aged500": {
+   "label": "年数表記のある限定品・カスク品（500ml・銘柄混在の参考値）",
+   "query": "シングルモルトあかし／あかし シングルモルト／ホワイトオーク あかし／あかし ウイスキー",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-09",
+   "end_date_to": "2026-12-04",
+   "raw_n": 141,
+   "title_filtered_n": 63,
+   "filtered_n": 56,
+   "median": 4919,
+   "q1": 3628,
+   "q3": 6800,
+   "min": 1000,
+   "max": 13000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*あかし)(?=.*\\d\\s*年)",
+    "exclude": "セット|まとめ|本セット|3本|2本|5本|竹鶴|ニッカ|サントリー|ジョニー",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

@@ -156,6 +156,11 @@ export default function ArticlesIndexPage() {
               { name: "グレングラント アルボラリス", slug: "glen-grant-arboralis-teika" },
               { name: "クラシックラディ", slug: "classic-laddie-teika" },
               { name: "グレンフィディック16年 アストンマーティン", slug: "glenfiddich-16-aston-martin" },
+              { name: "ニッカ フロンティア", slug: "nikka-frontier-teika" },
+              { name: "アルボラリス カスクストレングス", slug: "glen-grant-arboralis-cask-strength" },
+              { name: "アードベッグ スモーキバース", slug: "ardbeg-smokiverse" },
+              { name: "シングルモルトあかし", slug: "akashi-whisky" },
+              { name: "まどろみバーメイドボトル", slug: "madoromi-bartender-amahagan" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

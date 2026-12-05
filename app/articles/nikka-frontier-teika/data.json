@@ -1,0 +1,34 @@
+{
+ "slug": "nikka-frontier-teika",
+ "official": {
+  "asahi_2024_07": "https://prtimes.jp/main/html/rd/p/000001232.000016166.html",
+  "asahi_2025_07": "https://prtimes.jp/main/html/rd/p/000001404.000016166.html",
+  "asahi_2026_06_can": "https://prtimes.jp/main/html/rd/p/000001521.000016166.html",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "500": {
+   "label": "ニッカ フロンティア（500ml・48%）",
+   "query": "ニッカ フロンティア／ニッカフロンティア／NIKKA FRONTIER",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-08-28",
+   "end_date_to": "2026-12-02",
+   "raw_n": 164,
+   "title_filtered_n": 43,
+   "filtered_n": 36,
+   "median": 1430,
+   "q1": 1320,
+   "q3": 1540,
+   "min": 999,
+   "max": 1900,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:フロンティア|FRONTIER|Frontier))(?=.*(?:ニッカ|NIKKA|Nikka))",
+    "exclude": "セット|まとめ|本|コースター|タグ|メジャー|カップ|グラス|マドラー|缶|350|ノベルティ|非売品|ポスター|のぼり|POP|ステッカー|Tシャツ|エプロン|トレイ|空瓶|空き瓶|ソガイニ|ディコン|宮城峡",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

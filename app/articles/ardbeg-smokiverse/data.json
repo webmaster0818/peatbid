@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-smokiverse",
+ "official": {
+  "mhd_2025_04": "https://prtimes.jp/main/html/rd/p/000000798.000006986.html",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ スモーキバース（700ml・48.3%）",
+   "query": "スモーキバース／アードベッグ スモーキバース／スモーキーバース／smokiverse",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-14",
+   "end_date_to": "2026-12-05",
+   "raw_n": 48,
+   "title_filtered_n": 45,
+   "filtered_n": 45,
+   "median": 13640,
+   "q1": 13000,
+   "q3": 14700,
+   "min": 10450,
+   "max": 16800,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:スモーキ[ーｰ]?\\s*バース|SMOKIVERSE|Smokiverse))(?=.*(?:アードベ[ッ]?[グク]|ARDBEG|Ardbeg))",
+    "exclude": "セット|まとめ|本|スペクタキュラー|グラス|Tシャツ|ミニ|50\\s*ml|空瓶|空き瓶",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

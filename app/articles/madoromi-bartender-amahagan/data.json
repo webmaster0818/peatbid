@@ -1,0 +1,78 @@
+{
+ "slug": "madoromi-bartender-amahagan",
+ "official": {
+  "romanbeer_amahagan": "https://www.romanbeer.com/item/amahagan/",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "ibuki": {
+   "label": "まどろみバーメイドボトル 伊吹騎帆（700ml・47%）",
+   "query": "まどろみバーメイド／アマハガン まどろみ",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-11-23",
+   "raw_n": 75,
+   "title_filtered_n": 11,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4016,
+   "max": 6385,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*まどろみ\\s*バーメイド)(?=.*(?:アマハガン|AMAHAGAN|長濱))(?=.*伊吹\\s*[騎綺]帆)",
+    "exclude": "セット|まとめ|本|リキュール|スピリッツ|陽乃崎|アシュレイ|シェ[ーイ]カー|200\\s*ml|ソーテルヌ|ポート|タウニー|フロムザバレル|液面",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "shannon": {
+   "label": "まどろみバーメイドボトル シャノン・フー（700ml・47%）",
+   "query": "まどろみバーメイド／アマハガン まどろみ",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-22",
+   "end_date_to": "2026-11-28",
+   "raw_n": 75,
+   "title_filtered_n": 6,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4180,
+   "max": 6000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*まどろみ\\s*バーメイド)(?=.*(?:アマハガン|AMAHAGAN|長濱))(?=.*シャノン)",
+    "exclude": "セット|まとめ|本|リキュール|スピリッツ|陽乃崎|アシュレイ|シェ[ーイ]カー|200\\s*ml|ソーテルヌ|ポート|タウニー|フロムザバレル|液面",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "tsukikawa": {
+   "label": "まどろみバーメイドボトル 月川雪（700ml・47%）",
+   "query": "まどろみバーメイド／アマハガン まどろみ",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-07-29",
+   "end_date_to": "2026-11-04",
+   "raw_n": 75,
+   "title_filtered_n": 4,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 16575,
+   "max": 20568,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*まどろみ\\s*バーメイド)(?=.*(?:アマハガン|AMAHAGAN|長濱))(?=.*月川\\s*雪)",
+    "exclude": "セット|まとめ|本|リキュール|スピリッツ|陽乃崎|アシュレイ|シェ[ーイ]カー|200\\s*ml|ソーテルヌ|ポート|タウニー|フロムザバレル|液面",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
