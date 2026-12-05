@@ -1160,3 +1160,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 飛ばした行（queue は空欄のまま）: ウイスキー 賞味期限（型が違う＝朝に確認）・ロングモーン 18年（オープン価格＝朝に確認）。
 - 導線: /articles/ 定価セクションに5本・arboralis-teika→CS・taketsuru-17/miyagikyo-10→フロンティア・classic-laddie→スモーキバース。track-record 585記事・3,046URL・解説/総合 75（12/4 のウリドキ分も反映）。sitemap は新規5＋/articles/・/track-record/・上記4ページだけ lastmod 12-06。
 - build（heap8192・共有ロック 02:15〜02:19）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,046）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,491〜1,911字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。source b8059ef1a・deploy 303728a1b06。Indexing は未送信（親）。
+- 本番確認: deploy 303728a1b06（02:19 push）は CF Pages が30分反映せず → 空コミット c62c58f8a55（02:49）→ 03:05 反映：5URL 200・h1・/articles/ 新リンク5・sitemap 12-06 11件・arboralis-teika に 5,500円（税抜）・/api/contact 400・robots Sitemap 行。queue done 5・log.csv 5行（深夜02時の回）。
