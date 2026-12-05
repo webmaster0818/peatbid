@@ -8,6 +8,9 @@ import data from "./data.json";
 //    8年は同じ「8年 700ml 50.5%」表記で 1,200〜4,200円 と 15,000円以上 に分かれ、タイトルから区別できないため中央値を出さず件数のみ。
 //    レアブリードは現行の 58.4%（58%）表記の出品だけを集計（54〜56%台の旧ロットは除外）。12年は旧ボトル・限定品が大半のため集計しない。
 // 製品・歴史の情報はワイルドターキー日本公式サイトの記載のみ（2026-11-12 確認）。
+// 2026-12-05: スタンダード・8年の希望小売価格は輸入元 CAMPARI JAPAN「製品価格改定のお知らせ」（2026/9/4・PR TIMES の表〔画像〕を目視）の改定後の値
+//   （2026/10/1 出荷分〜：スタンダード 700ml 2,926→2,981円、8年 700ml 4,378→4,488円・1000ml 5,258→5,709円、いずれも税込）。
+//   ブランド日本公式サイトの製品ページは 12/5 時点で改定前の値のまま。レアブリードは改定対象外（6,798円のまま）。
 
 type Agg = {
   label: string;
@@ -55,7 +58,7 @@ const faqs = [
   },
   {
     q: "ワイルドターキー8年はいくらで売れますか？",
-    a: `8年（700ml・50.5%）の1本出品${y8?.all_n ?? 0}件のうち、${y8?.low_n ?? 0}件は${y8 ? yenFmt(y8.low_min) : "—"}〜${y8 ? yenFmt(y8.low_max) : "—"}、${y8?.high_n ?? 0}件は${y8 ? yenFmt(y8.high_min) : "—"}〜${y8 ? yenFmt(y8.high_max) : "—"}で落札されていました。出品タイトルだけではボトルの違いを区別できないため、中央値は出していません。公式サイトの希望小売価格は700mlで4,378円（税込）です。`,
+    a: `8年（700ml・50.5%）の1本出品${y8?.all_n ?? 0}件のうち、${y8?.low_n ?? 0}件は${y8 ? yenFmt(y8.low_min) : "—"}〜${y8 ? yenFmt(y8.low_max) : "—"}、${y8?.high_n ?? 0}件は${y8 ? yenFmt(y8.high_min) : "—"}〜${y8 ? yenFmt(y8.high_max) : "—"}で落札されていました。出品タイトルだけではボトルの違いを区別できないため、中央値は出していません。輸入元CAMPARI JAPANの発表による希望小売価格は700mlで4,488円（税込・2026年10月1日出荷分から）です。`,
   },
   {
     q: "レアブリードの度数が58%ではないボトルは何ですか？",
@@ -117,7 +120,7 @@ export default function WildTurkeyKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">ワイルドターキーの買取相場｜13年・レアブリード・8年のヤフオク落札価格</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: {fetchedAt} / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-05 / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
 
           <div className="bg-gold-bg border-2 border-amber/30 rounded-xl p-5 my-6 not-prose">
             <p className="font-bold text-ink mb-2">落札価格の概要</p>
@@ -176,7 +179,7 @@ export default function WildTurkeyKaitoriPage() {
             <p>
               「ワイルドターキー 8年」（700ml・50.5%）の1本出品を{fmtDate(y8.end_date_from)}〜{fmtDate(y8.end_date_to)}の範囲で確認したところ、{y8.all_n}件のうち{y8.low_n}件が{yenFmt(y8.low_min)}〜{yenFmt(y8.low_max)}、{y8.high_n}件が{yenFmt(y8.high_min)}〜{yenFmt(y8.high_max)}でした。
               同じ年数・容量・度数の表記でも落札額に3倍以上の開きがあり、出品タイトルからはボトルの違いを判別できません。
-              このため当サイトでは中央値を掲載していません。参考として、公式サイトに記載された現行品の希望小売価格は700mlで4,378円（税込）です。
+              このため当サイトでは中央値を掲載していません。参考として、輸入元CAMPARI JAPANの発表では、現行品の希望小売価格は700mlで4,488円（税込・2026年10月1日出荷分から。改定前は4,378円）です。
               ラベルや瓶の形が現行品と異なる場合は、個別に査定を依頼してください。
             </p>
           )}
@@ -185,11 +188,11 @@ export default function WildTurkeyKaitoriPage() {
           <div className="table-wrapper">
             <table>
               <thead>
-                <tr><th>ボトル</th><th>公式サイトの説明（要約）</th><th>希望小売価格（税込）</th></tr>
+                <tr><th>ボトル</th><th>公式サイトの説明（要約）</th><th>希望小売価格（税込・2026年10月1日出荷分から）</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong>スタンダード</strong></td><td>6年・7年・8年熟成の原酒をブレンド。アルコール分40.5%（裏ラベルは40%）。</td><td>700ml 2,926円</td></tr>
-                <tr><td><strong>8年</strong></td><td>ブランドのフラッグシップ。101プルーフ（50.5%）で8年熟成。内側を強く焦がした「アリゲーターチャー」の樽を使用。</td><td>700ml 4,378円／1000ml 5,258円</td></tr>
+                <tr><td><strong>スタンダード</strong></td><td>6年・7年・8年熟成の原酒をブレンド。アルコール分40.5%（裏ラベルは40%）。</td><td>700ml 2,981円</td></tr>
+                <tr><td><strong>8年</strong></td><td>ブランドのフラッグシップ。101プルーフ（50.5%）で8年熟成。内側を強く焦がした「アリゲーターチャー」の樽を使用。</td><td>700ml 4,488円／1000ml 5,709円</td></tr>
                 <tr><td><strong>レアブリード</strong></td><td>6年・8年・12年熟成の原酒をブレンドし、加水せずに瓶詰めする樽出し原酒。アルコール分58.4%（裏ラベルは58%）。</td><td>700ml 6,798円（2022年10月3日以降）</td></tr>
               </tbody>
             </table>
@@ -198,7 +201,7 @@ export default function WildTurkeyKaitoriPage() {
             <li><strong>蒸溜所</strong>: ケンタッキー州ローレンスバーグにあります。公式サイトは、リッピー兄弟が家族経営の蒸溜所を開いたことを起源とし、蒸溜所のオーナーが七面鳥狩りで友人に振る舞ったバーボンが名前の由来と説明しています。</li>
             <li><strong>マスターディスティラー</strong>: ジミー・ラッセル氏が3代目のマスターディスティラーを務め、息子のエディー・ラッセル氏が2015年にマスターディスティラーになったと記載されています。</li>
           </ul>
-          <p className="text-xs text-warm-gray">※ワイルドターキー日本公式サイトの各ページより（{off.checked_at}確認）。13年 ディスティラーズリザーブは日本公式サイトの製品一覧に掲載がないため、ヤフオクの出品表記（700ml・45.5%）で記載しています。</p>
+          <p className="text-xs text-warm-gray">※ワイルドターキー日本公式サイトの各ページより（{off.checked_at}確認）。スタンダード・8年の希望小売価格は、輸入元CAMPARI JAPANの<a href={off.campari_2026_09} className={linkCls} rel="noopener" target="_blank">製品価格改定のお知らせ</a>（2026年9月4日）による2026年10月1日出荷分からの価格です（{off.campari_checked_at}確認。ブランド公式サイトの製品ページは改定前の価格のまま）。13年 ディスティラーズリザーブは日本公式サイトの製品一覧に掲載がないため、ヤフオクの出品表記（700ml・45.5%）で記載しています。</p>
 
           <h2 id="uru-mae">4. 売る前の確認事項</h2>
           <ul>
@@ -223,6 +226,7 @@ export default function WildTurkeyKaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>ワイルドターキー日本公式「<a href={off.y8} className={linkCls} rel="noopener" target="_blank">ワイルドターキー 8年</a>」「<a href={off.rare_breed} className={linkCls} rel="noopener" target="_blank">レアブリード</a>」「<a href={off.standard} className={linkCls} rel="noopener" target="_blank">スタンダード</a>」「<a href={off.heritage} className={linkCls} rel="noopener" target="_blank">ヘリテージ</a>」（{off.checked_at}確認）</li>
+            <li>CAMPARI JAPAN「<a href={off.campari_2026_09} className={linkCls} rel="noopener" target="_blank">製品価格改定のお知らせ</a>」（2026年9月4日・PR TIMES。{off.campari_checked_at}確認）</li>
             <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y13?.query}」「{yRb?.query}」「{y8?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
