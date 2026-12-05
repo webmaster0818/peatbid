@@ -1,0 +1,55 @@
+{
+ "slug": "kavalan-triple-sherry-cask",
+ "official": {
+  "kyodo_2021_11": "https://kyodonewsprwire.jp/release/202111093106",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "700": {
+   "label": "カバラン トリプルシェリーカスク（700ml・40%）",
+   "query": "カバラン トリプルシェリー／トリプルシェリーカスク／KAVALAN triple sherry",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-12-05",
+   "raw_n": 60,
+   "title_filtered_n": 34,
+   "filtered_n": 32,
+   "median": 8410,
+   "q1": 7863,
+   "q3": 9000,
+   "min": 7150,
+   "max": 9600,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:カバラン|カヴァラン|KAVALAN|Kavalan))(?=.*(?:トリプル\\s*[・･]?\\s*シェリー|TRIPLE\\s*SHERRY|Triple\\s*Sherry))(?=.*700\\s*ml)",
+    "exclude": "セット|まとめ|本|ミニ|ベビー|限定|干支|辰|ラベル|ソリスト|専用|70%|古酒",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "1000": {
+   "label": "カバラン トリプルシェリーカスク（1000ml・40%）",
+   "query": "カバラン トリプルシェリー／トリプルシェリーカスク／KAVALAN triple sherry",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-20",
+   "end_date_to": "2026-11-29",
+   "raw_n": 60,
+   "title_filtered_n": 8,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8030,
+   "max": 12000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:カバラン|カヴァラン|KAVALAN|Kavalan))(?=.*(?:トリプル\\s*[・･]?\\s*シェリー|TRIPLE\\s*SHERRY|Triple\\s*Sherry))(?=.*(?:1000\\s*ml|1L))",
+    "exclude": "セット|まとめ|本|ミニ|ベビー|限定|干支|辰|ラベル|ソリスト|専用|70%|古酒",
+    "ml": [
+     1000
+    ]
+   }
+  }
+ }
+}

@@ -161,6 +161,11 @@ export default function ArticlesIndexPage() {
               { name: "アードベッグ スモーキバース", slug: "ardbeg-smokiverse" },
               { name: "シングルモルトあかし", slug: "akashi-whisky" },
               { name: "まどろみバーメイドボトル", slug: "madoromi-bartender-amahagan" },
+              { name: "カバラン トリプルシェリーカスク", slug: "kavalan-triple-sherry-cask" },
+              { name: "シーバスリーガル クリスタルゴールド", slug: "chivas-regal-crystal-gold" },
+              { name: "ワイルドターキー ハイボール缶", slug: "wild-turkey-highball-can" },
+              { name: "ガイアフロー ブレンデッドM", slug: "gaiaflow-blended-m" },
+              { name: "宮城峡 ピーテッド", slug: "miyagikyo-peated" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

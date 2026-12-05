@@ -266,6 +266,7 @@ export default function Miyagikyo10TeikaPage() {
               <li><Link href="/articles/yoichi-10-kaitori/" className={linkCls}>余市10年の買取相場</Link></li>
               <li><Link href="/articles/taketsuru-17-teika/" className={linkCls}>竹鶴17年の定価と落札相場</Link></li>
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札額</Link></li>
+              <li><Link href="/articles/miyagikyo-peated/" className={linkCls}>宮城峡 ピーテッド（2021年限定）の定価と落札額</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
             </ul>
           </div>

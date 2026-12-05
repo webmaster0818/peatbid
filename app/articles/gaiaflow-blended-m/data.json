@@ -1,0 +1,56 @@
+{
+ "slug": "gaiaflow-blended-m",
+ "official": {
+  "gaiaflow_2025_11": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/46970",
+  "gaiaflow_2026_10": "https://www.gaiaflow.co.jp/blog/product/48624",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "700": {
+   "label": "ガイアフロー ブレンデッドM（700ml・48%）",
+   "query": "ブレンデッドM／ブレンデッドＭ／ガイアフロー ブレンデッド",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-11-22",
+   "raw_n": 70,
+   "title_filtered_n": 17,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2200,
+   "max": 2998,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ガイアフロー|GAIAFLOW))(?=.*(?:ブレンデッド\\s*[MＭ]|BLENDED\\s*M|ブレンデッド\\s*ウイスキー\\s*M))",
+    "exclude": "セット|まとめ|本|長期保管|現状品|おまけ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "500": {
+   "label": "ガイアフロー ブレンデッドM（500ml・48%）",
+   "query": "ブレンデッドM／ブレンデッドＭ／ガイアフロー ブレンデッド",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-10-19",
+   "raw_n": 70,
+   "title_filtered_n": 9,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1760,
+   "max": 2431,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ガイアフロー|GAIAFLOW))(?=.*(?:ブレンデッド\\s*[MＭ]|BLENDED\\s*M|ブレンデッド\\s*ウイスキー\\s*M))",
+    "exclude": "セット|まとめ|本|長期保管|現状品|おまけ",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

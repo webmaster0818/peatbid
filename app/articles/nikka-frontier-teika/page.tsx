@@ -239,6 +239,8 @@ export default function NikkaFrontierTeikaPage() {
               <li><Link href="/articles/taketsuru-17-teika/" className={linkCls}>竹鶴17年の定価と落札相場</Link></li>
               <li><Link href="/articles/miyagikyo-10-teika/" className={linkCls}>宮城峡10年の定価と落札相場</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>あかし ウイスキーの価格と落札額</Link></li>
+              <li><Link href="/articles/miyagikyo-peated/" className={linkCls}>宮城峡 ピーテッドの定価と落札額</Link></li>
+              <li><Link href="/articles/wild-turkey-highball-can/" className={linkCls}>ワイルドターキー ハイボール缶の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

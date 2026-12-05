@@ -1,0 +1,32 @@
+{
+ "slug": "chivas-regal-crystal-gold",
+ "official": {
+  "pr_2025_10": "https://prtimes.jp/main/html/rd/p/000000364.000004201.html",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "700": {
+   "label": "シーバスリーガル クリスタルゴールド（700ml・40%）",
+   "query": "クリスタルゴールド シーバス／シーバスリーガル クリスタルゴールド／crystalgold chivas",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-08-29",
+   "end_date_to": "2026-12-01",
+   "raw_n": 19,
+   "title_filtered_n": 16,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2198,
+   "max": 4150,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:シーバス|CHIVAS))(?=.*(?:クリスタル\\s*[・･]?\\s*ゴールド|Crystal\\s*gold))",
+    "exclude": "セット|まとめ|本",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
