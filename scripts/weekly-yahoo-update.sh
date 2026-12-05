@@ -160,6 +160,9 @@ echo "[$(date '+%H:%M:%S')] 📈 [4.5/7] 相場ランキング・データ再生
 /opt/homebrew/bin/python3 scripts/generate-souba-report.py
 # 2026-12-02 レントラックス バイセル/ウリドキの計測リンク（生成器は生URLのまま＝再生成後に必ず再適用・冪等）
 /opt/homebrew/bin/python3 scripts/apply-rentracks-buysell-uridoki-20261202.py 2>&1 | tail -2
+# 2026-12-05 福ちゃん A8 計測リンク（11/27 設置・MediaXAI「承認済みは全て設置」）。生成器は生URL（fuku-chan.jp）のまま＝
+# 再生成（ブランド記事・県ハブ47）後に必ず再適用・冪等（2回目は replaced 0）。11/30 週次でこれが無く 98 か所が生URLに戻っていた
+/opt/homebrew/bin/python3 scripts/apply-fukuchan-a8-20261127.py 2>&1 | tail -2
 
 echo "[$(date '+%H:%M:%S')] 📊 [5/7] sitemap.xml 再生成"
 node scripts/generate-sitemap.mjs
