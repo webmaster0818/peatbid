@@ -1169,3 +1169,9 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 導線: /articles/ 定価セクションに5本・miyagikyo-10-teika/nikka-frontier-teika→宮城峡 ピーテッド・nikka-frontier-teika→ハイボール缶・akashi→ブレンデッドM・old-parr→クリスタルゴールド・smokiverse→カバラン。track-record 590記事・3,051URL・解説/総合 80。sitemap は新規5＋/articles/・/track-record/・上記6ページだけ lastmod 12-06。
 - build（heap8192・共有ロック 04:11〜04:15）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,051）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,484〜1,948字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。source 3b9c206b3・deploy a00dc2c090a。Indexing は未送信（親）。
 - 本番確認: deploy a00dc2c090a（04:16 push）→ 04:17 反映：5URL 200・h1・/articles/ 新リンク各3・sitemap 12-06 17件・/api/contact 400・robots Sitemap 行。queue done 5・log.csv 5行（深夜04時の回）。queue 空欄73（オープン価格品・賞味期限ほか朝に確認の行を含む）。
+
+### 2026-12-06 朝ルーチン: tier2 東京 地元業者表の3行（出典・確認日なし）を公式で照合 ✅本番反映済み
+- ライフバケーション（lv-liquor.com 店舗案内・/delivery/・/businesstrip.html を 12/6 curl）: 銀座店 中央区銀座5-9-5 田創館ビル1F・都内は世田谷店/千代田店も・1本から・宅配郵送は全国・出張は東京都を含む関東中心＝方式「出張・宅配・店頭」一致 → 所在地と特徴を公式の内容に、出典・確認日 12/6。レッドバッカス（red-bacchus.com トップ・/visit-purchse.html・/corp.html。下層は HTTP 404 ステータスだが本文は正常表示）: 店頭は岡山玉野・千葉松戸・京都四条のみ＝都内に店舗なし、出張は東京23区＋多摩17市、宅配キットあり → 旧「東京都内／店頭・出張」を「都内に店舗なし…／出張・宅配」に、運営 有限会社橋本酒販、出典・確認日 12/6。`scripts/patch-tier2-tokyo-dealers-1206.py`（冪等・app 51×2＋prefectures.py・2回目0）。sitemap 東京51リーフ 12-06。
+- ワンダーレックスは据え置き（判断待ち）: 都内2店（浅草ROX・3G店＝ブランドリユース専門／竹下通り店＝ブランドバッグ・古着販売）に洋酒の記載なし・宅配買取品目にお酒なし・「東京都内多店舗」も公式（2店）と不一致 → A 外す（推）／B 公式どおり書き換えて残す。
+- tier2 未照合行: 京都「OKURA 京都」は wb-ookura.com が 403＝取得不可（回避せず）。大阪・兵庫・福岡の OKURA 行も同じドメイン。
+- build（heap8192・共有ロック 09:24〜09:28）EXIT0・*.txt 削除・precheck ✅（3,051）→ deleting は旧 buildId のみ → フル rsync。buildId を除いた差分は東京51リーフ＋sitemap のみ。計測 href（deploy 全 HTML）a8 5,410→5,410・rentracks 8,978→8,978。source b4867e2df・deploy 8f80f9b23dd（09:30 push・30分反映せず→空コミット eef1d55d8e4 09:59 → 10:00 反映）。Indexing 3本（東京 yamazaki-12・hibiki-nv・macallan-18）。trust-audit /author/ C3 は否定文で事実どおり＝判断待ちのため変更なし。
