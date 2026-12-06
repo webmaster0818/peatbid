@@ -1,0 +1,32 @@
+{
+ "slug": "glenmorangie-harrison-ford",
+ "official": {
+  "mhd_2026_05": "https://prtimes.jp/main/html/rd/p/000000885.000006986.html",
+  "checked_at": "2026-12-06"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレンモーレンジィ ハリソン・フォード リミテッドエディション（700ml・46.5%）",
+   "query": "グレンモーレンジ ハリソン／グレンモーレンジィ ハリソン／glenmorangie harrison",
+   "fetched_at": "2026-12-06",
+   "end_date_from": "2026-06-11",
+   "end_date_to": "2026-11-05",
+   "raw_n": 37,
+   "title_filtered_n": 30,
+   "filtered_n": 28,
+   "median": 10889,
+   "q1": 10448,
+   "q3": 11713,
+   "min": 8635,
+   "max": 12500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:グレンモーレンジ|GLENMORANGIE))(?=.*(?:ハリソン|HARRISON))",
+    "exclude": "アラン|クオーター|空瓶|広告|セット",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -243,6 +243,7 @@ export default function MiyagikyoPeatedPage() {
               <li><Link href="/articles/miyagikyo-10-teika/" className={linkCls}>宮城峡10年の定価と落札相場</Link></li>
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札相場</Link></li>
               <li><Link href="/articles/yoichi-nv-kaitori/" className={linkCls}>余市の買取価格</Link></li>
+              <li><Link href="/articles/yoichi-non-peated/" className={linkCls}>余市 ノンピーテッドの定価と落札額</Link></li>
               <li><Link href="/articles/gaiaflow-blended-m/" className={linkCls}>ガイアフロー ブレンデッドMの定価と落札額</Link></li>
             </ul>
           </div>

@@ -236,6 +236,7 @@ export default function NikkaFrontierTeikaPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/yoichi-nv-kaitori/" className={linkCls}>余市（ノンエイジ）の買取価格</Link></li>
+              <li><Link href="/articles/yoichi-non-peated/" className={linkCls}>余市 ノンピーテッドの定価と落札額</Link></li>
               <li><Link href="/articles/taketsuru-17-teika/" className={linkCls}>竹鶴17年の定価と落札相場</Link></li>
               <li><Link href="/articles/miyagikyo-10-teika/" className={linkCls}>宮城峡10年の定価と落札相場</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>あかし ウイスキーの価格と落札額</Link></li>

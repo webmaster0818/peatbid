@@ -166,6 +166,11 @@ export default function ArticlesIndexPage() {
               { name: "ワイルドターキー ハイボール缶", slug: "wild-turkey-highball-can" },
               { name: "ガイアフロー ブレンデッドM", slug: "gaiaflow-blended-m" },
               { name: "宮城峡 ピーテッド", slug: "miyagikyo-peated" },
+              { name: "余市 ノンピーテッド", slug: "yoichi-non-peated" },
+              { name: "オクトモア 17シリーズ", slug: "octomore-teika" },
+              { name: "グレンモーレンジィ ハリソン・フォード", slug: "glenmorangie-harrison-ford" },
+              { name: "デュワーズ ダブルダブル", slug: "dewars-double-double" },
+              { name: "ノックニーアン", slug: "ncnean-whisky" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価
