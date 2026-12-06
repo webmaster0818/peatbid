@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "base_date": "2026-05-25",
-  "weeks": 22,
+  "weeks": 23,
   "n_brands": 36,
   "excluded": {
     "data_quality": [
@@ -18,14 +18,13 @@
       "yamazaki-55",
       "yoichi-nv"
     ],
-    "short_history": [
-      "miyagikyo-nv"
-    ],
+    "short_history": [],
     "series_jump": [
       "talisker-25"
     ],
     "late_start": [
       "glenfarclas-105",
+      "miyagikyo-nv",
       "taketsuru-pure",
       "yamazaki-25"
     ],
@@ -143,11 +142,16 @@
         "date": "2026-11-30",
         "value": 100.7,
         "n": 36
+      },
+      {
+        "date": "2026-12-07",
+        "value": 100.93,
+        "n": 36
       }
     ],
-    "latest": 100.7,
-    "change_1w_pct": -1.02,
-    "change_4w_pct": -1.28
+    "latest": 100.93,
+    "change_1w_pct": 0.23,
+    "change_4w_pct": -0.78
   },
   "categories": {
     "japanese-whisky": {
@@ -263,10 +267,15 @@
           "date": "2026-11-30",
           "value": 98.26,
           "n": 22
+        },
+        {
+          "date": "2026-12-07",
+          "value": 98.55,
+          "n": 22
         }
       ],
-      "latest": 98.26,
-      "change_1w_pct": -1.0
+      "latest": 98.55,
+      "change_1w_pct": 0.3
     },
     "scotch-whisky": {
       "label": "スコッチ",
@@ -381,115 +390,120 @@
           "date": "2026-11-30",
           "value": 104.52,
           "n": 14
+        },
+        {
+          "date": "2026-12-07",
+          "value": 104.68,
+          "n": 14
         }
       ],
-      "latest": 104.52,
-      "change_1w_pct": -1.08
+      "latest": 104.68,
+      "change_1w_pct": 0.15
     }
   },
   "movers": {
     "up": [
       {
-        "slug": "macallan-30",
-        "name": "マッカラン30年",
-        "category": "scotch-whisky",
-        "median": 375994,
-        "prev_median": 350543,
-        "diff_jpy": 25451,
-        "change_pct": 7.26,
-        "sample_n": 60
-      },
-      {
-        "slug": "mars-komagatake",
-        "name": "マルス駒ヶ岳",
-        "category": "japanese-whisky",
-        "median": 8000,
-        "prev_median": 7500,
-        "diff_jpy": 500,
-        "change_pct": 6.67,
-        "sample_n": 278
-      },
-      {
-        "slug": "karuizawa-12",
-        "name": "軽井沢12年",
-        "category": "japanese-whisky",
-        "median": 80700,
-        "prev_median": 76975,
-        "diff_jpy": 3725,
-        "change_pct": 4.84,
-        "sample_n": 92
-      },
-      {
-        "slug": "macallan-18",
-        "name": "マッカラン18年",
-        "category": "scotch-whisky",
-        "median": 49800,
-        "prev_median": 47809,
-        "diff_jpy": 1991,
-        "change_pct": 4.16,
-        "sample_n": 252
-      },
-      {
-        "slug": "hibiki-nv",
-        "name": "響ジャパニーズハーモニー",
-        "category": "japanese-whisky",
-        "median": 10725,
-        "prev_median": 10450,
-        "diff_jpy": 275,
-        "change_pct": 2.63,
-        "sample_n": 290
-      }
-    ],
-    "down": [
-      {
-        "slug": "ichirosu-mwr",
-        "name": "イチローズモルト MWR",
-        "category": "japanese-whisky",
-        "median": 6880,
-        "prev_median": 7700,
-        "diff_jpy": -820,
-        "change_pct": -10.65,
-        "sample_n": 282
-      },
-      {
         "slug": "macallan-12",
         "name": "マッカラン12年",
         "category": "scotch-whisky",
-        "median": 9075,
-        "prev_median": 10000,
-        "diff_jpy": -925,
-        "change_pct": -9.25,
+        "median": 9900,
+        "prev_median": 9075,
+        "diff_jpy": 825,
+        "change_pct": 9.09,
         "sample_n": 284
-      },
-      {
-        "slug": "yoichi-10",
-        "name": "余市10年",
-        "category": "japanese-whisky",
-        "median": 25150,
-        "prev_median": 27250,
-        "diff_jpy": -2100,
-        "change_pct": -7.71,
-        "sample_n": 240
       },
       {
         "slug": "yoichi-20",
         "name": "余市20年",
         "category": "japanese-whisky",
-        "median": 231000,
-        "prev_median": 248722,
-        "diff_jpy": -17722,
-        "change_pct": -7.13,
-        "sample_n": 68
+        "median": 241450,
+        "prev_median": 231000,
+        "diff_jpy": 10450,
+        "change_pct": 4.52,
+        "sample_n": 72
+      },
+      {
+        "slug": "glenfarclas-25",
+        "name": "グレンファークラス25年",
+        "category": "scotch-whisky",
+        "median": 21723,
+        "prev_median": 21000,
+        "diff_jpy": 723,
+        "change_pct": 3.44,
+        "sample_n": 74
+      },
+      {
+        "slug": "hibiki-17",
+        "name": "響17年",
+        "category": "japanese-whisky",
+        "median": 45000,
+        "prev_median": 44000,
+        "diff_jpy": 1000,
+        "change_pct": 2.27,
+        "sample_n": 268
+      },
+      {
+        "slug": "yoichi-15",
+        "name": "余市15年",
+        "category": "japanese-whisky",
+        "median": 79426,
+        "prev_median": 78099,
+        "diff_jpy": 1327,
+        "change_pct": 1.7,
+        "sample_n": 92
+      }
+    ],
+    "down": [
+      {
+        "slug": "bowmore-25",
+        "name": "ボウモア25年",
+        "category": "scotch-whisky",
+        "median": 62000,
+        "prev_median": 66000,
+        "diff_jpy": -4000,
+        "change_pct": -6.06,
+        "sample_n": 46
+      },
+      {
+        "slug": "miyagikyo-12",
+        "name": "宮城峡12年",
+        "category": "japanese-whisky",
+        "median": 35599,
+        "prev_median": 37399,
+        "diff_jpy": -1800,
+        "change_pct": -4.81,
+        "sample_n": 20
+      },
+      {
+        "slug": "ardbeg-corryvreckan",
+        "name": "アードベッグ コリーヴレッカン",
+        "category": "scotch-whisky",
+        "median": 7775,
+        "prev_median": 7931,
+        "diff_jpy": -156,
+        "change_pct": -1.97,
+        "sample_n": 66
+      },
+      {
+        "slug": "miyagikyo-15",
+        "name": "宮城峡15年",
+        "category": "japanese-whisky",
+        "median": 63800,
+        "prev_median": 64899,
+        "diff_jpy": -1099,
+        "change_pct": -1.69,
+        "sample_n": 22
       },
       {
         "slug": "ichirosu-double-distilleries",
         "name": "イチローズモルト ダブルディスティラリーズ",
         "category": "japanese-whisky",
-        "median": 7258,
-        "prev_median": 7700,
-        "diff_jpy": -442,
-        "change_pct": -5.74,
-        "sample_n": 260
+        "median": 7150,
+        "prev_median": 7258,
+        "diff_jpy": -108,
+        "change_pct": -1.49,
+        "sample_n": 258
       }
     ]
   },

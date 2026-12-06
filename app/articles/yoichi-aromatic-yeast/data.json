@@ -1,0 +1,56 @@
+{
+ "slug": "yoichi-aromatic-yeast",
+ "official": {
+  "asahi_2022_0830": "https://prtimes.jp/main/html/rd/p/000000929.000016166.html",
+  "asahi_2021_peated": "https://prtimes.jp/main/html/rd/p/000000736.000016166.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "yoichi": {
+   "label": "シングルモルト余市 アロマティックイースト（700ml・48%）",
+   "query": "アロマティックイースト／余市 アロマティック",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-07-12",
+   "end_date_to": "2026-12-03",
+   "raw_n": 65,
+   "title_filtered_n": 36,
+   "filtered_n": 36,
+   "median": 15785,
+   "q1": 14850,
+   "q3": 17600,
+   "min": 13750,
+   "max": 18500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*余市)(?=.*アロマティック\\s*イースト)",
+    "exclude": "宮城峡|セット|本|空瓶|空き瓶|&|＆|ミニ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "miyagikyo": {
+   "label": "シングルモルト宮城峡 アロマティックイースト（700ml・47%）",
+   "query": "アロマティックイースト／余市 アロマティック",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-12-06",
+   "raw_n": 65,
+   "title_filtered_n": 24,
+   "filtered_n": 22,
+   "median": 15405,
+   "q1": 13748,
+   "q3": 15900,
+   "min": 12650,
+   "max": 16940,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*宮城峡)(?=.*アロマティック\\s*イースト)",
+    "exclude": "余市|セット|本|空瓶|空き瓶|&|＆|ピーテッド|ミニ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-kelpie",
+ "official": {
+  "mhd_2017_0406": "https://prtimes.jp/main/html/rd/p/000000203.000006986.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ ケルピー（700ml・46%）",
+   "query": "アードベッグ ケルピー／ケルピー アードベッグ／ardbeg kelpie",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-11-23",
+   "raw_n": 7,
+   "title_filtered_n": 7,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 18700,
+   "max": 24200,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ケルピー|KELPIE|Kelpie))(?=.*(?:アードベ[ッ]?[グク]|ARDBEG|Ardbeg))",
+    "exclude": "セット|本|空瓶|空き瓶|ミニ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

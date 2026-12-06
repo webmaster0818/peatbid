@@ -171,6 +171,11 @@ export default function ArticlesIndexPage() {
               { name: "グレンモーレンジィ ハリソン・フォード", slug: "glenmorangie-harrison-ford" },
               { name: "デュワーズ ダブルダブル", slug: "dewars-double-double" },
               { name: "ノックニーアン", slug: "ncnean-whisky" },
+              { name: "アマハガン ワールドモルト", slug: "amahagan-world-malt" },
+              { name: "ロングロウ", slug: "longrow-teika" },
+              { name: "余市 アロマティックイースト", slug: "yoichi-aromatic-yeast" },
+              { name: "アードベッグ ケルピー", slug: "ardbeg-kelpie" },
+              { name: "ザ・ニッカ リミテッド", slug: "the-nikka-limited-2025" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

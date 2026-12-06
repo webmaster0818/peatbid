@@ -245,6 +245,7 @@ export default function MiyagikyoPeatedPage() {
               <li><Link href="/articles/yoichi-nv-kaitori/" className={linkCls}>余市の買取価格</Link></li>
               <li><Link href="/articles/yoichi-non-peated/" className={linkCls}>余市 ノンピーテッドの定価と落札額</Link></li>
               <li><Link href="/articles/gaiaflow-blended-m/" className={linkCls}>ガイアフロー ブレンデッドMの定価と落札額</Link></li>
+              <li><Link href="/articles/yoichi-aromatic-yeast/" className={linkCls}>余市・宮城峡 アロマティックイーストの定価と落札相場</Link></li>
             </ul>
           </div>
         </article>

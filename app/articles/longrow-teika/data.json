@@ -1,0 +1,34 @@
+{
+ "slug": "longrow-teika",
+ "official": {
+  "whiske_longrow": "https://whisk-e.co.jp/products/longrow/",
+  "whiske_springbank10": "https://whisk-e.co.jp/products/springbank10yo/",
+  "whiske_hazelburn10": "https://whisk-e.co.jp/products/hazelburn10y/",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "700": {
+   "label": "ロングロウ（年数表記なし・700ml・46%）",
+   "query": "ロングロウ／longrow",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-07-26",
+   "end_date_to": "2026-12-06",
+   "raw_n": 194,
+   "title_filtered_n": 61,
+   "filtered_n": 60,
+   "median": 8207,
+   "q1": 7350,
+   "q3": 8523,
+   "min": 6350,
+   "max": 10001,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ロングロ[ウー]|Longrow|LONGROW))(?=.*(?:ピーテッド|Peated|PEATED))",
+    "exclude": "セット|本|\\d+\\s*年|\\d+\\s*(?:yo|YO|y)|100\\s*プルーフ|プルーフ|Proof|レッド|RED|Red|ハンドフィル|空瓶|空き瓶|&|＆|キルケラン|ヘーゼル|CV|ミニ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

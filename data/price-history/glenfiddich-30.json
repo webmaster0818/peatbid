@@ -172,13 +172,19 @@
       "median_jpy": 62900,
       "sample_n": 32,
       "raw_n": 32
+    },
+    {
+      "date": "2026-12-07",
+      "median_jpy": 63580,
+      "sample_n": 42,
+      "raw_n": 42
     }
   ],
   "latest": {
-    "date": "2026-11-30",
-    "median_jpy": 62900,
-    "sample_n": 32,
-    "raw_n": 32,
+    "date": "2026-12-07",
+    "median_jpy": 63580,
+    "sample_n": 42,
+    "raw_n": 42,
     "insufficient": false
   },
   "note": "週次自動更新で履歴を蓄積中。詳細は /methodology/ を参照。"

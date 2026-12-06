@@ -253,6 +253,7 @@ export default function YoichiNonPeatedPage() {
               <li><Link href="/articles/yoichi-nv-kaitori/" className={linkCls}>余市の買取価格</Link></li>
               <li><Link href="/articles/yoichi-10-kaitori/" className={linkCls}>余市10年の買取価格</Link></li>
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札相場</Link></li>
+              <li><Link href="/articles/yoichi-aromatic-yeast/" className={linkCls}>余市 アロマティックイーストの定価と落札相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>
