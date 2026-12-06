@@ -1,0 +1,55 @@
+{
+ "slug": "glenmorangie-original-12",
+ "official": {
+  "mhd_2024_0724": "https://prtimes.jp/main/html/rd/p/000000723.000006986.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレンモーレンジィ オリジナル 12年（700ml・40%）",
+   "query": "グレンモーレンジ 12年／グレンモーレンジィ オリジナル 12年／glenmorangie 12",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-06",
+   "raw_n": 241,
+   "title_filtered_n": 157,
+   "filtered_n": 132,
+   "median": 3078,
+   "q1": 2968,
+   "q3": 3105,
+   "min": 2640,
+   "max": 3520,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:グレンモ[ー]?レンジ|GLENMORANGIE|Glenmorangie|GLENMORAINGIE))(?=.*(?:オリジナル|ORIGINAL|Original))(?=.*(?:12\\s*年|12\\s*(?:YEARS|years|yo|YO)))",
+    "exclude": "セット|(?<!日)本|ミニ|100\\s*ml|ラサンタ|LASANTA|キンタ|QUINTA|ネクター|NECTAR|10\\s*年|18\\s*年|空瓶|空き瓶|グラス|43\\s*%",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "350": {
+   "label": "グレンモーレンジィ オリジナル 12年（350ml・40%）",
+   "query": "グレンモーレンジ 12年／グレンモーレンジィ オリジナル 12年／glenmorangie 12",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-12-04",
+   "raw_n": 241,
+   "title_filtered_n": 21,
+   "filtered_n": 19,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1000,
+   "max": 2499,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グレンモ[ー]?レンジ|GLENMORANGIE|Glenmorangie|GLENMORAINGIE))(?=.*(?:オリジナル|ORIGINAL|Original))(?=.*(?:12\\s*年|12\\s*(?:YEARS|years|yo|YO)))",
+    "exclude": "セット|(?<!日)本|ミニ|100\\s*ml|ラサンタ|LASANTA|キンタ|QUINTA|ネクター|NECTAR|10\\s*年|18\\s*年|空瓶|空き瓶|グラス|43\\s*%",
+    "ml": [
+     350
+    ]
+   }
+  }
+ }
+}

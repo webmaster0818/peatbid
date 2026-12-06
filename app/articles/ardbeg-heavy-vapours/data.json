@@ -1,0 +1,55 @@
+{
+ "slug": "ardbeg-heavy-vapours",
+ "official": {
+  "mhd_2023_0407": "https://prtimes.jp/main/html/rd/p/000000609.000006986.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "std": {
+   "label": "アードベッグ ヘビー・ヴェーパー（700ml・46度）",
+   "query": "ヘビーヴェーパー／ヘビー・ヴェーパー／ardbeg heavy vapours",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-10-30",
+   "raw_n": 35,
+   "title_filtered_n": 14,
+   "filtered_n": 14,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 10500,
+   "max": 14520,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ヘビー\\s*[・･]?\\s*ヴェーパー|HEAVY\\s*VAPOURS|Heavy\\s*Vapours))(?=.*46)",
+    "exclude": "セット|本|空瓶|空き瓶|コミッティ|Committee|50\\.2",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "comm": {
+   "label": "ヘビー・ヴェーパー コミッティーリリース（700ml・50.2度）",
+   "query": "ヘビーヴェーパー／ヘビー・ヴェーパー／ardbeg heavy vapours",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-20",
+   "end_date_to": "2026-12-07",
+   "raw_n": 35,
+   "title_filtered_n": 12,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12500,
+   "max": 18500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ヘビー\\s*[・･]?\\s*ヴェーパー|HEAVY\\s*VAPOURS|Heavy\\s*Vapours))(?=.*(?:50\\.2|コミッティ|Committee))",
+    "exclude": "セット|本|空瓶|空き瓶|46\\s*[%％度]",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

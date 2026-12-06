@@ -176,6 +176,11 @@ export default function ArticlesIndexPage() {
               { name: "余市 アロマティックイースト", slug: "yoichi-aromatic-yeast" },
               { name: "アードベッグ ケルピー", slug: "ardbeg-kelpie" },
               { name: "ザ・ニッカ リミテッド", slug: "the-nikka-limited-2025" },
+              { name: "グレンモーレンジィ オリジナル 12年", slug: "glenmorangie-original-12" },
+              { name: "遊佐（YUZA）", slug: "yuza-whisky-teika" },
+              { name: "アードベッグ ドラム", slug: "ardbeg-drum" },
+              { name: "アードベッグ ヘビー・ヴェーパー", slug: "ardbeg-heavy-vapours" },
+              { name: "新潟亀田 Capricorn", slug: "kameda-distillery-whisky" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

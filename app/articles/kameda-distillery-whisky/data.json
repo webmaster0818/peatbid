@@ -1,0 +1,80 @@
+{
+ "slug": "kameda-distillery-whisky",
+ "official": {
+  "capricorn_2025_1222": "https://prtimes.jp/main/html/rd/p/000000007.000152885.html",
+  "wwa_2025_0225": "https://prtimes.jp/main/html/rd/p/000000001.000152885.html",
+  "twsc_2025_0519": "https://prtimes.jp/main/html/rd/p/000000004.000152885.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "capricorn": {
+   "label": "OHTANI WHISKY Zodiac Sign Series No.2 Capricorn（700ml・50%）",
+   "query": "新潟亀田／亀田蒸溜所／亀田蒸留所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-08-22",
+   "end_date_to": "2026-12-02",
+   "raw_n": 200,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7645,
+   "max": 13000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*亀田)(?=.*(?:カプリコーン|Capricorn|CAPRICORN))",
+    "exclude": "セット|(?<!日)本|まとめ|空瓶|空き瓶|からびん|ジン|GIN|SHINDO|新道|KAMEDA\\s*85|名古屋|内藤|Ken",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "pisces": {
+   "label": "Zodiac Sign Series No.1 Pisces（700ml・50%）",
+   "query": "新潟亀田／亀田蒸溜所／亀田蒸留所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-09-06",
+   "end_date_to": "2026-12-02",
+   "raw_n": 200,
+   "title_filtered_n": 5,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8798,
+   "max": 10010,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*亀田)(?=.*(?:Pisces|パイシーズ|魚座))",
+    "exclude": "セット|(?<!日)本|まとめ|空瓶|空き瓶|からびん|ジン|GIN|SHINDO|新道|KAMEDA\\s*85|名古屋|内藤|Ken",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "newborn200": {
+   "label": "新潟亀田 ニューボーン（200ml・55%）",
+   "query": "新潟亀田／亀田蒸溜所／亀田蒸留所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-27",
+   "end_date_to": "2026-12-04",
+   "raw_n": 200,
+   "title_filtered_n": 23,
+   "filtered_n": 21,
+   "median": 1870,
+   "q1": 1331,
+   "q3": 2860,
+   "min": 935,
+   "max": 4400,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*亀田)(?=.*(?:ニュー\\s*ボーン|NEW\\s*BORN))",
+    "exclude": "セット|(?<!日)本|まとめ|空瓶|空き瓶|からびん|ジン|GIN|SHINDO|新道|KAMEDA\\s*85|名古屋|内藤|Ken|ライオン",
+    "ml": [
+     200
+    ]
+   }
+  }
+ }
+}

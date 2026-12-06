@@ -1,0 +1,239 @@
+{
+ "slug": "yuza-whisky-teika",
+ "official": {
+  "yuza_product": "https://yuza-disty.jp/product/",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "signature": {
+   "label": "YUZA シグネチャー・ブレンド（700ml・48%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-07-21",
+   "end_date_to": "2026-12-06",
+   "raw_n": 230,
+   "title_filtered_n": 23,
+   "filtered_n": 20,
+   "median": 4080,
+   "q1": 4070,
+   "q3": 4280,
+   "min": 3980,
+   "max": 4580,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:シグネチャー|Signature))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "y2024": {
+   "label": "YUZA 2024（シングルモルト・700ml・51%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-08-02",
+   "end_date_to": "2026-11-29",
+   "raw_n": 230,
+   "title_filtered_n": 25,
+   "filtered_n": 25,
+   "median": 5399,
+   "q1": 5237,
+   "q3": 5786,
+   "min": 4455,
+   "max": 6270,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*2024)(?!.*(?:スプリング|Spring|ミズナラ|レッド))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "y2023": {
+   "label": "YUZA 2023（シングルモルト・700ml・51%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-08-23",
+   "end_date_to": "2026-12-06",
+   "raw_n": 230,
+   "title_filtered_n": 15,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3212,
+   "max": 8600,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*2023)(?!.*(?:サード|Third|シェリー|オロロソ))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "spring2024": {
+   "label": "スプリング・イン・ジャパン2024（700ml・55%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-07-26",
+   "end_date_to": "2026-11-29",
+   "raw_n": 230,
+   "title_filtered_n": 28,
+   "filtered_n": 26,
+   "median": 6781,
+   "q1": 6600,
+   "q3": 7150,
+   "min": 5720,
+   "max": 8007,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:スプリング|Spring))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "third2023": {
+   "label": "サードエディション2023（700ml・55%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-07-27",
+   "end_date_to": "2026-11-21",
+   "raw_n": 230,
+   "title_filtered_n": 20,
+   "filtered_n": 20,
+   "median": 6765,
+   "q1": 6050,
+   "q3": 7863,
+   "min": 4950,
+   "max": 9500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:サード|Third))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "second2022": {
+   "label": "セカンドエディション2022（700ml・62%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-08-16",
+   "end_date_to": "2026-12-06",
+   "raw_n": 230,
+   "title_filtered_n": 15,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5390,
+   "max": 9800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:セカンド|Second))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "first2022": {
+   "label": "ファーストエディション2022（700ml・61%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-08-10",
+   "end_date_to": "2026-11-29",
+   "raw_n": 230,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 9000,
+   "max": 20850,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:ファースト|First|1st))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "y6": {
+   "label": "YUZA シングルモルト 6年（700ml・59%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-07-23",
+   "end_date_to": "2026-12-06",
+   "raw_n": 230,
+   "title_filtered_n": 23,
+   "filtered_n": 22,
+   "median": 12281,
+   "q1": 11300,
+   "q3": 13090,
+   "min": 9076,
+   "max": 15000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*6\\s*年)",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "classical": {
+   "label": "クラシカル・ブレンド（700ml・48%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-08-16",
+   "end_date_to": "2026-12-02",
+   "raw_n": 230,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4510,
+   "max": 5500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:クラシカル|Classical))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "fairy": {
+   "label": "Fairy in Summer（700ml・55%）",
+   "query": "遊佐 ウイスキー／YUZA ウイスキー／遊佐蒸溜所",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-09-07",
+   "end_date_to": "2026-11-30",
+   "raw_n": 230,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8000,
+   "max": 8798,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:遊佐|YUZA|Yuza))(?=.*(?:Fairy|フェアリー))",
+    "exclude": "セット|(?<!日)本|まとめ|ミニ|180\\s*ml|空瓶|空き瓶|郡山|グラバー|ミズナラカスク|シェリーカスク|オロロソ|レッドワイン|赤ワイン|JAL|モダンモルト|高島屋|いよてつ|三越",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

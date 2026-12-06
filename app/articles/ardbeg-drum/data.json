@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-drum",
+ "official": {
+  "mhd_2019_0327": "https://prtimes.jp/main/html/rd/p/000000362.000006986.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ ドラム（700ml・46%）",
+   "query": "アードベッグ ドラム／ardbeg drum",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-11-22",
+   "raw_n": 7,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 22000,
+   "max": 29800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ドラム|DRUM|Drum))(?=.*(?:アードベ[ッ]?[グク]|ARDBEG|Ardbeg))",
+    "exclude": "セット|本|空瓶|空き瓶|ミニ|コミッティ|Committee|52",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
