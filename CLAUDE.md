@@ -1218,3 +1218,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip: ジャックダニエル コカコーラ（品名がリキュール（発泡性）の RTD＝範囲か判断要・朝に確認）。飛ばした行（空欄のまま）: 賞味期限・ロングモーン 18年・ライセンスドドラム（朝に確認）・オープン価格5語・ディーコン。
 - 導線: /articles/ 定価セクションに5本・heavy-vapours/drum→スコーチ・akkeshi→モルトデュオ・ncnean/kilkerran→ラッセイ・jack-daniels→ウッドフォード・saburomaru-gyokuto/akashi→FEOP。track-record 615記事・3,076URL・解説/総合 105。sitemap 新規5 lastmod 12-08。
 - build（heap8192・共有ロック 02:16〜02:20 は FEOP の型エラーで EXIT1 → ok() を boolean に直して 02:20〜02:24 再ビルド EXIT0）・*.txt 削除（robots 保全）・precheck ✅（3,076）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,036〜2,102字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。
+- source 567937971・deploy 23e443ce563（02:26 push → 02:27 反映：5URL 200・h1・/articles/ 新リンク各2・sitemap 12-08 5件・/api/contact 400・robots Sitemap 行）。queue done 5・log.csv 5行（深夜02時の回）。queue 空欄34。Indexing は未送信（親）。
