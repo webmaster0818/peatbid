@@ -1226,3 +1226,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip: アマハガン 干支ボトル（amahagan-world-malt に4版の価格・本数あり＝重複）・ガイアフロー 定価（gaiaflow-blended-m と意図が近い＝朝に確認）。飛ばした行（空欄のまま）: 賞味期限・ロングモーン 18年・ライセンスドドラム（朝に確認）・オープン価格5語・ディーコン。
 - 導線: /articles/ 定価セクションに5本・glenmorangie-kaitori→フォレスト/トゥサイル・ardbeg-smokiverse→スペクタキュラー・ardbeg-scorch の比較表に 2024 行（「2024年は未掲載」の注記を訂正）・woodford-reserve-teika→BT・kanosuke-kaitori→AE。track-record 620記事・3,081URL・解説/総合 110。sitemap 新規5 lastmod 12-08。
 - build（heap8192・共有ロック 04:14〜04:18）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,081）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,116〜2,096字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。
+- source c0d036dec・deploy 45a51f42143（04:20 push → 04:21 反映：5URL 200・h1・/articles/ 新リンク各2・sitemap・scorch→スペクタキュラー・/api/contact 400・robots Sitemap 行）。queue done 5・skip 2・log.csv 5行（深夜04時の回）。queue 空欄27。Indexing は未送信（親）。
