@@ -1,0 +1,177 @@
+{
+ "slug": "far-east-of-peat",
+ "official": {
+  "lineup": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/",
+  "b1": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peatfirst-batchblended-malt-japanese-whisky/",
+  "b2": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peatsecond-batchblended-malt-whisky/",
+  "b3": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peatthird-batchblended-malt-japanese-whisky/",
+  "b4": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peatfourth-batchblended-malt-whisky/",
+  "b5": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peat5th-batchblended-malt-whisky/",
+  "b6": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peat6th-batchblended-malt-whisky/",
+  "b7": "https://www.wakatsuru.co.jp/saburomaru/far-east-of-peat/far-east-of-peat6th-batchblended-malt-whisky-2/",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "1st": {
+   "label": "FIRST BATCH（700ml・50%）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-08-12",
+   "end_date_to": "2026-08-12",
+   "raw_n": 51,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 18500,
+   "max": 18500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))(?=.*(?:FIRST|ファースト|1st))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "2nd": {
+   "label": "SECOND BATCH（700ml・50%）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-29",
+   "end_date_to": "2026-12-07",
+   "raw_n": 51,
+   "title_filtered_n": 10,
+   "filtered_n": 10,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3960,
+   "max": 7800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))(?=.*(?:SECOND|セカンド|2nd|バッチ\\s*2))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "4th": {
+   "label": "FOURTH BATCH（700ml・50%）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-08-14",
+   "end_date_to": "2026-11-29",
+   "raw_n": 51,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3850,
+   "max": 7200,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))(?=.*(?:FOURTH|フォース|4th|4TH|4ｔｈ))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "5th": {
+   "label": "5TH BATCH（700ml・50%）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-20",
+   "end_date_to": "2026-12-06",
+   "raw_n": 51,
+   "title_filtered_n": 5,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4400,
+   "max": 4948,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))(?=.*(?:5th|5TH|フィフス))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "6th": {
+   "label": "6TH BATCH（700ml・50%）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-12",
+   "end_date_to": "2026-11-15",
+   "raw_n": 51,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3110,
+   "max": 5775,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))(?=.*(?:6th|6TH|6Th|シックス))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "7th": {
+   "label": "7TH BATCH（700ml・50%）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-13",
+   "end_date_to": "2026-11-04",
+   "raw_n": 51,
+   "title_filtered_n": 12,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4068,
+   "max": 8550,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))(?=.*(?:7th|7TH|セブンス))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "all": {
+   "label": "全バッチ合算（700ml・50%・単品）",
+   "query": "ファーイーストオブピート／far east of peat／ファー イースト オブ ピート",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-12",
+   "end_date_to": "2026-12-07",
+   "raw_n": 51,
+   "title_filtered_n": 43,
+   "filtered_n": 42,
+   "median": 4838,
+   "q1": 4290,
+   "q3": 6385,
+   "min": 3110,
+   "max": 8550,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:FAR\\s*EAST\\s*OF\\s*PEAT|ファー\\s*[・]?\\s*イースト\\s*[・]?\\s*オブ\\s*[・]?\\s*ピート|ファーイーストオブピート))",
+    "exclude": "厚岸|白州|余市|遊佐|サントリー|長濱|FFXIV|マルス|山桜|フォース\\s*&|&\\s*7th|4TH，|三郎丸II",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "isle-of-raasay",
+ "official": {
+  "toko_2025_1225": "https://prtimes.jp/main/html/rd/p/000000081.000145363.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "heb": {
+   "label": "アイル・オブ・ラッセイ ヘブリディアン シングルモルト（700ml・46.4%）",
+   "query": "アイル オブ ラッセイ／ラッセイ ウイスキー／raasay",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-11-29",
+   "raw_n": 77,
+   "title_filtered_n": 21,
+   "filtered_n": 18,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3190,
+   "max": 5170,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ラッセイ|RAASAY|Raasay|RASSAY))(?=.*(?:ヘブリディアン|へブリディアン|R\\s*[-ｰ－]\\s*0\\d|46\\.4|46\\s*[%％]))",
+    "exclude": "シングル\\s*カスク|ダンカナ|ナ\\s*シア|NA\\s*SIA|ジン|61\\.9|59\\.|60\\.|62\\.|52\\s*[%％度]|アンピーテッド|ドラム|グラス|2本|3本",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

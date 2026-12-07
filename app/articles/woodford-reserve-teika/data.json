@@ -1,0 +1,58 @@
+{
+ "slug": "woodford-reserve-teika",
+ "official": {
+  "bfj_2024_0227": "https://prtimes.jp/main/html/rd/p/000000005.000137946.html",
+  "bfj_2024_0227_pdf": "https://prtimes.jp/a/?c=137946&r=5&f=d137946-5-29f25aaef71eddbcf9985f41b641a6d6.pdf",
+  "bfj_2025_1113": "https://prtimes.jp/main/html/rd/p/000000041.000137946.html",
+  "bfj_rss": "https://prtimes.jp/main/html/searchrlp/company_id/137946",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "750": {
+   "label": "ウッドフォードリザーブ ディスティラーズ セレクト（750ml）",
+   "query": "ウッドフォードリザーブ／woodford reserve",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-18",
+   "end_date_to": "2026-12-02",
+   "raw_n": 131,
+   "title_filtered_n": 43,
+   "filtered_n": 39,
+   "median": 2970,
+   "q1": 2640,
+   "q3": 3190,
+   "min": 2011,
+   "max": 4000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ウッドフォード|WOODFORD|Woodford))",
+    "exclude": "ダブル\\s*オーク|DOUBLE\\s*OAK|Double\\s*Oak|マスターズ|MASTER|セレクト\\s*アメリカン|ライ|RYE|Rye|ダブルXO|XO|チェリー|CHERRY|ナインリーヴズ|ラム|ジャックダニエル|ジェントルマン|フォアローゼズ|ネルソン|サントリー|季|ハーフ|375|グラス|ダービー|Derby|DERBY|150周年|マザック|ラブロー|LABROT|現状品|ミニ|(?<!\\d)50\\s*ml|空き瓶",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "1000": {
+   "label": "ウッドフォードリザーブ ディスティラーズ セレクト（1000ml・45.2%）",
+   "query": "ウッドフォードリザーブ／woodford reserve",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-22",
+   "end_date_to": "2026-12-06",
+   "raw_n": 131,
+   "title_filtered_n": 23,
+   "filtered_n": 22,
+   "median": 3212,
+   "q1": 2600,
+   "q3": 3630,
+   "min": 2200,
+   "max": 4541,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ウッドフォード|WOODFORD|Woodford))",
+    "exclude": "ダブル\\s*オーク|DOUBLE\\s*OAK|Double\\s*Oak|マスターズ|MASTER|セレクト\\s*アメリカン|ライ|RYE|Rye|ダブルXO|XO|チェリー|CHERRY|ナインリーヴズ|ラム|ジャックダニエル|ジェントルマン|フォアローゼズ|ネルソン|サントリー|季|ハーフ|375|グラス|ダービー|Derby|DERBY|150周年|マザック|ラブロー|LABROT|現状品|ミニ|(?<!\\d)50\\s*ml|空き瓶",
+    "ml": [
+     1000
+    ]
+   }
+  }
+ }
+}

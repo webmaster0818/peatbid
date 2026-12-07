@@ -251,6 +251,7 @@ export default function AkashiWhiskyPage() {
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札額</Link></li>
               <li><Link href="/articles/madoromi-bartender-amahagan/" className={linkCls}>アマハガン まどろみバーメイドボトルの価格と落札額</Link></li>
               <li><Link href="/articles/gaiaflow-blended-m/" className={linkCls}>ガイアフロー ブレンデッドMの定価と落札額</Link></li>
+              <li><Link href="/articles/far-east-of-peat/" className={linkCls}>ファーイーストオブピート（江井ヶ嶋の原酒を使ったバッチあり）の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-scorch",
+ "official": {
+  "mhd_2021_0520": "https://prtimes.jp/main/html/rd/p/000000492.000006986.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ スコーチ（700ml・46%）",
+   "query": "アードベッグ スコーチ／ardbeg scorch",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-11",
+   "end_date_to": "2026-11-17",
+   "raw_n": 17,
+   "title_filtered_n": 16,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 11738,
+   "max": 21000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:スコーチ|SCORCH|Scorch))(?=.*(?:アードベ[ッ]?[グク]|ARDBEG|Ardbeg))",
+    "exclude": "空|カリラ|グラス",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

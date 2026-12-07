@@ -211,6 +211,7 @@ export default function NcneanWhiskyPage() {
               <li><Link href="/articles/glenmorangie-harrison-ford/" className={linkCls}>グレンモーレンジィ ハリソン・フォードの定価</Link></li>
               <li><Link href="/articles/classic-laddie-teika/" className={linkCls}>ザ・クラシック・ラディの定価と落札相場</Link></li>
               <li><Link href="/articles/kavalan-triple-sherry-cask/" className={linkCls}>カバラン トリプルシェリーカスクの定価</Link></li>
+              <li><Link href="/articles/isle-of-raasay/" className={linkCls}>アイル・オブ・ラッセイの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

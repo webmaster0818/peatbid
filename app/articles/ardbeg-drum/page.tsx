@@ -245,6 +245,7 @@ export default function ArdbegDrumPage() {
               <li><Link href="/articles/ardbeg-grooves/" className={linkCls}>アードベッグ グルーヴス（2018年）の定価と落札額</Link></li>
               <li><Link href="/articles/ardbeg-heavy-vapours/" className={linkCls}>アードベッグ ヘビー・ヴェーパーの定価と落札額</Link></li>
               <li><Link href="/articles/ardbeg-smokiverse/" className={linkCls}>アードベッグ スモーキバースの定価と落札相場</Link></li>
+              <li><Link href="/articles/ardbeg-scorch/" className={linkCls}>アードベッグ スコーチ（2021年）の定価と落札額</Link></li>
               <li><Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグの買取価格</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>

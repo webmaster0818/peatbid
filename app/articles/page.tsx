@@ -186,6 +186,11 @@ export default function ArticlesIndexPage() {
               { name: "ポートシャーロット 10年", slug: "port-charlotte-10-teika" },
               { name: "三郎丸 玉兎", slug: "saburomaru-gyokuto" },
               { name: "アードベッグ グルーヴス", slug: "ardbeg-grooves" },
+              { name: "アードベッグ スコーチ", slug: "ardbeg-scorch" },
+              { name: "モルトデュオ 津貫×厚岸", slug: "malt-duo-tsunuki-akkeshi" },
+              { name: "アイル・オブ・ラッセイ", slug: "isle-of-raasay" },
+              { name: "ウッドフォードリザーブ", slug: "woodford-reserve-teika" },
+              { name: "ファーイーストオブピート", slug: "far-east-of-peat" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -1,0 +1,55 @@
+{
+ "slug": "malt-duo-tsunuki-akkeshi",
+ "official": {
+  "hombo_2024_1011": "https://www.hombo.co.jp/2024/new-product/20241011-newproduct-whisky/",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "ta": {
+   "label": "モルトデュオ 津貫×厚岸 2024（700ml・51%）",
+   "query": "モルトデュオ／malt duo 津貫／津貫 厚岸",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-11",
+   "end_date_to": "2026-12-04",
+   "raw_n": 89,
+   "title_filtered_n": 30,
+   "filtered_n": 28,
+   "median": 14862,
+   "q1": 14300,
+   "q3": 16000,
+   "min": 12100,
+   "max": 18260,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:モルト\\s*[・]?\\s*デュオ|Malt\\s*Duo|MALT\\s*DUO|MaltDuo))(?=.*津貫)(?=.*(?:厚岸|AKKESHI))",
+    "exclude": "駒ヶ岳|秩父|嘉之助|KANOSKE|カパッチリ|カムイ|47\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "kc": {
+   "label": "モルトデュオ 駒ヶ岳×秩父 2021（700ml・54%）",
+   "query": "モルトデュオ／malt duo 津貫／津貫 厚岸",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-11-29",
+   "raw_n": 89,
+   "title_filtered_n": 17,
+   "filtered_n": 17,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 16498,
+   "max": 21200,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:モルト\\s*[・]?\\s*デュオ|Malt\\s*Duo|MALT\\s*DUO|MaltDuo))(?=.*駒ヶ岳)(?=.*秩父)",
+    "exclude": "津貫|厚岸|嘉之助",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -253,6 +253,7 @@ export default function SaburomaruGyokutoPage() {
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
               <li><Link href="/articles/kameda-distillery-whisky/" className={linkCls}>新潟亀田蒸溜所のウイスキーの定価と落札額</Link></li>
               <li><Link href="/articles/yuza-whisky-teika/" className={linkCls}>遊佐（YUZA）の定価一覧と落札額</Link></li>
+              <li><Link href="/articles/far-east-of-peat/" className={linkCls}>ファーイーストオブピートの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

@@ -261,6 +261,7 @@ export default function JackDanielsKaitoriPage() {
               <li><Link href="/articles/four-roses-kaitori/" className={linkCls}>フォアローゼズの買取相場</Link></li>
               <li><Link href="/articles/dewars-kaitori/" className={linkCls}>デュワーズの買取相場</Link></li>
               <li><Link href="/articles/whisky-alcohol-dosu/" className={linkCls}>ウイスキーのアルコール度数</Link></li>
+              <li><Link href="/articles/woodford-reserve-teika/" className={linkCls}>ウッドフォードリザーブの定価（2024年7月改定）</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキー買取相場ガイド</Link></li>
               <li><Link href="/articles/whisky-sell-guide/" className={linkCls}>ウイスキーを売る手順</Link></li>
             </ul>
