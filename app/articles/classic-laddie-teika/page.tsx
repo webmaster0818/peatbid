@@ -249,6 +249,7 @@ export default function ClassicLaddieTeikaPage() {
               <li><Link href="/articles/octomore-teika/" className={linkCls}>オクトモア（17シリーズ）の定価と落札額</Link></li>
               <li><Link href="/articles/ncnean-whisky/" className={linkCls}>ノックニーアンの定価と落札額</Link></li>
               <li><Link href="/articles/longrow-teika/" className={linkCls}>ロングロウの定価と落札相場</Link></li>
+              <li><Link href="/articles/port-charlotte-10-teika/" className={linkCls}>ポートシャーロット 10年の定価と落札中央値</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

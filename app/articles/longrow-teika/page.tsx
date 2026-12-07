@@ -236,6 +236,7 @@ export default function LongrowTeikaPage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/springbank-nv-kaitori/" className={linkCls}>スプリングバンクの買取価格</Link></li>
               <li><Link href="/articles/springbank-15-kaitori/" className={linkCls}>スプリングバンク 15年の買取相場</Link></li>
+              <li><Link href="/articles/kilkerran-teika/" className={linkCls}>キルケラン（グレンガイル蒸溜所）の定価と落札相場</Link></li>
               <li><Link href="/articles/classic-laddie-teika/" className={linkCls}>クラシックラディの定価と落札相場</Link></li>
               <li><Link href="/articles/octomore-teika/" className={linkCls}>オクトモアの定価と落札相場</Link></li>
               <li><Link href="/articles/ardbeg-kelpie/" className={linkCls}>アードベッグ ケルピーの定価と落札額</Link></li>

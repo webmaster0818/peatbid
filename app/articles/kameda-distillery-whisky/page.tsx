@@ -272,6 +272,7 @@ export default function KamedaDistilleryWhiskyPage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/yuza-whisky-teika/" className={linkCls}>遊佐 ウイスキー（YUZA）の定価一覧と落札額</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
+              <li><Link href="/articles/saburomaru-gyokuto/" className={linkCls}>三郎丸 玉兎（ぎょくと）の定価と落札額</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>シングルモルトあかしの定価と落札額</Link></li>
               <li><Link href="/articles/gaiaflow-blended-m/" className={linkCls}>ガイアフロー ブレンデッドMの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>

@@ -181,6 +181,11 @@ export default function ArticlesIndexPage() {
               { name: "アードベッグ ドラム", slug: "ardbeg-drum" },
               { name: "アードベッグ ヘビー・ヴェーパー", slug: "ardbeg-heavy-vapours" },
               { name: "新潟亀田 Capricorn", slug: "kameda-distillery-whisky" },
+              { name: "キルケラン", slug: "kilkerran-teika" },
+              { name: "グレンファークラス ディケイズ", slug: "glenfarclas-decades" },
+              { name: "ポートシャーロット 10年", slug: "port-charlotte-10-teika" },
+              { name: "三郎丸 玉兎", slug: "saburomaru-gyokuto" },
+              { name: "アードベッグ グルーヴス", slug: "ardbeg-grooves" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

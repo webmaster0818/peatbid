@@ -1,0 +1,103 @@
+{
+ "slug": "kilkerran-teika",
+ "official": {
+  "whiske_kilkerran12y": "https://whisk-e.co.jp/products/kilkerran12y/",
+  "whiske_springbank10yo": "https://whisk-e.co.jp/products/springbank10yo/",
+  "whiske_longrow": "https://whisk-e.co.jp/products/longrow/",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "12": {
+   "label": "キルケラン 12年（700ml・46%）",
+   "query": "キルケラン／kilkerran",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-10-03",
+   "end_date_to": "2026-12-07",
+   "raw_n": 150,
+   "title_filtered_n": 46,
+   "filtered_n": 45,
+   "median": 9000,
+   "q1": 8468,
+   "q3": 9680,
+   "min": 6875,
+   "max": 11012,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:キルケラン|KILKERRAN|Kilkerran|kilkerran))(?=.*(?:12\\s*年|12\\s*(?:YEARS|Years|years|yo|YO|y\\b)))",
+    "exclude": "ヘビ[ーリ]|HEAVILY|Heavily|ワーク\\s*イン|WORK\\s*IN|Work\\s*in|ハンドフィル|Hand\\s*fill|カスク\\s*ストレングス|Cask\\s*Strength|CASK\\s*STRENGTH|8\\s*年|16\\s*年|15\\s*年|グラス|ポート|シェリー|バーボン",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "hp": {
+   "label": "キルケラン ヘビリーピーテッド（700ml・各バッチ合算）",
+   "query": "キルケラン／kilkerran",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-10-04",
+   "end_date_to": "2026-12-06",
+   "raw_n": 150,
+   "title_filtered_n": 39,
+   "filtered_n": 38,
+   "median": 10170,
+   "q1": 9348,
+   "q3": 12600,
+   "min": 8250,
+   "max": 17000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:キルケラン|KILKERRAN|Kilkerran|kilkerran))(?=.*(?:ヘビ[ーリ]|HEAVILY|Heavily))",
+    "exclude": "12\\s*年|8\\s*年|16\\s*年|グラス",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "8cs": {
+   "label": "キルケラン 8年 カスクストレングス（700ml・各樽合算）",
+   "query": "キルケラン／kilkerran",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-10-04",
+   "end_date_to": "2026-12-06",
+   "raw_n": 150,
+   "title_filtered_n": 22,
+   "filtered_n": 22,
+   "median": 12104,
+   "q1": 10363,
+   "q3": 17500,
+   "min": 8995,
+   "max": 26500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:キルケラン|KILKERRAN|Kilkerran|kilkerran))(?=.*8\\s*年)",
+    "exclude": "12\\s*年|16\\s*年|ヘビ[ーリ]|グラス",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "16": {
+   "label": "キルケラン 16年（700ml・各年リリース合算）",
+   "query": "キルケラン／kilkerran",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-10-28",
+   "end_date_to": "2026-12-06",
+   "raw_n": 150,
+   "title_filtered_n": 9,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 13530,
+   "max": 20000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:キルケラン|KILKERRAN|Kilkerran|kilkerran))(?=.*(?:16\\s*年|AGED\\s*16|16\\s*YEARS))",
+    "exclude": "12\\s*年|8\\s*年|ヘビ[ーリ]|グラス",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

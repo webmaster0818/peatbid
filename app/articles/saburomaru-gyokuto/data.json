@@ -1,0 +1,103 @@
+{
+ "slug": "saburomaru-gyokuto",
+ "official": {
+  "wakatsuru_2021_0527": "https://www.wakatsuru.co.jp/archives/2679",
+  "wakatsuru_2022_0908": "https://prtimes.jp/main/html/rd/p/000000067.000031708.html",
+  "wakatsuru_2023_0919": "https://prtimes.jp/main/html/rd/p/000000086.000031708.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "2021": {
+   "label": "玉兎 2021 Edition（700ml・46%）",
+   "query": "玉兎 ウイスキー／玉兎 三郎丸",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-11-29",
+   "raw_n": 47,
+   "title_filtered_n": 14,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2310,
+   "max": 4500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*玉兎)(?=.*2021)",
+    "exclude": "グラス|ラベル違い|波門崎|長濱|ヤズーカ|、|2022|2023",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "2022": {
+   "label": "玉兎 2022 Edition（700ml・46%）",
+   "query": "玉兎 ウイスキー／玉兎 三郎丸",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-10-21",
+   "raw_n": 47,
+   "title_filtered_n": 11,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3300,
+   "max": 4838,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*玉兎)(?=.*2022)",
+    "exclude": "グラス|ラベル違い|波門崎|長濱|ヤズーカ|、|2021|2023",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "2023": {
+   "label": "玉兎 2023 Edition（700ml・46%）",
+   "query": "玉兎 ウイスキー／玉兎 三郎丸",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-10-20",
+   "raw_n": 47,
+   "title_filtered_n": 13,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3298,
+   "max": 4112,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*玉兎)(?=.*2023)",
+    "exclude": "グラス|ラベル違い|波門崎|長濱|ヤズーカ|、|2021|2022",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "all": {
+   "label": "玉兎（版の表記なしを含む全版・700ml）",
+   "query": "玉兎 ウイスキー／玉兎 三郎丸",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-11-29",
+   "raw_n": 47,
+   "title_filtered_n": 38,
+   "filtered_n": 34,
+   "median": 3684,
+   "q1": 3300,
+   "q3": 4000,
+   "min": 2310,
+   "max": 4838,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*玉兎)",
+    "exclude": "グラス|ラベル違い|波門崎|長濱|ヤズーカ|、",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

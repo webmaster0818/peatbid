@@ -231,6 +231,7 @@ export default function ArdbegKelpiePage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/ardbeg-smokiverse/" className={linkCls}>アードベッグ スモーキバースの定価と落札相場</Link></li>
               <li><Link href="/articles/ardbeg-drum/" className={linkCls}>アードベッグ ドラム（2019年）の定価と落札額</Link></li>
+              <li><Link href="/articles/ardbeg-grooves/" className={linkCls}>アードベッグ グルーヴス（2018年）の定価と落札額</Link></li>
               <li><Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグの買取価格</Link></li>
               <li><Link href="/articles/ardbeg-uigeadail-kaitori/" className={linkCls}>アードベッグ ウーガダールの買取相場</Link></li>
               <li><Link href="/articles/ardbeg-corryvreckan-kaitori/" className={linkCls}>アードベッグ コリーヴレッカンの買取相場</Link></li>

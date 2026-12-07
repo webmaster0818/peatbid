@@ -1,0 +1,32 @@
+{
+ "slug": "glenfarclas-decades",
+ "official": {
+  "million_2023_0216": "https://prtimes.jp/main/html/rd/p/000000003.000111687.html",
+  "checked_at": "2026-12-07"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレンファークラス ディケイズ（700ml・43%）",
+   "query": "グレンファークラス ディケイズ／glenfarclas decades",
+   "fetched_at": "2026-12-07",
+   "end_date_from": "2026-06-10",
+   "end_date_to": "2026-11-29",
+   "raw_n": 18,
+   "title_filtered_n": 18,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6325,
+   "max": 7800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ディケイズ|DECADES|Decades))",
+    "exclude": "グラス",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
