@@ -115,7 +115,7 @@ export default function Page() {
           <div className="table-wrapper">
             <table>
               <thead><tr><th>業者</th><th>所在地・対応エリア</th><th>方式</th><th>特徴</th></tr></thead>
-              <tbody><tr><td><strong>蔵zou（くらぞう）</strong></td><td>福岡県内・博多・北九州・久留米・行橋</td><td>出張・店頭</td><td>響30年 50万円〜の高額査定実績</td></tr><tr><td><strong>OKURA 福岡中洲店</strong></td><td>福岡県福岡市</td><td>店頭・出張</td><td>ウイスキー大量在庫の出張対応実績</td></tr><tr><td><strong>DEゴザル 福岡</strong></td><td>福岡県内</td><td>出張・宅配</td><td>ウイスキー特化キャンペーン</td></tr></tbody>
+              <tbody><tr><td><strong>蔵zou（くらぞう）</strong></td><td>福岡県行橋市行事4-3-3（行橋店）。福岡店は2025年5月末に閉店し、店舗は行橋店のみ</td><td>店頭・出張・宅配</td><td>株式会社エヴァルが運営する総合買取店。お酒の買取価格一覧に響30年 500,000円〜と記載。営業時間 10:00〜20:00・年中無休（年末年始除く）。出張・宅配は離島や一部地域では利用できない場合があります（出典: kura-zou.com の店舗案内・お知らせ・お酒買取・買取方法のページ、2026年12月7日確認）</td></tr><tr><td><strong>OKURA 福岡中洲店</strong></td><td>福岡県福岡市</td><td>店頭・出張</td><td>ウイスキー大量在庫の出張対応実績</td></tr><tr><td><strong>DEゴザル 福岡</strong></td><td>福岡県内</td><td>出張・宅配</td><td>ウイスキー特化キャンペーン</td></tr></tbody>
             </table>
           </div>
           <p className="text-xs text-warm-gray">※対応状況は変更される場合があります。事前に公式サイトでご確認いただくか、複数の業者に同時に査定を依頼することをおすすめします。</p>
