@@ -277,6 +277,7 @@ export default function KanosukeKaitoriPage() {
               <li><Link href="/articles/akkeshi-kaitori/" className={linkCls}>厚岸ウイスキーの買取相場</Link></li>
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス 駒ヶ岳の買取価格</Link></li>
               <li><Link href="/articles/chichibu-the-first-kaitori/" className={linkCls}>秩父 ザ・ファーストの買取価格</Link></li>
+              <li><Link href="/articles/kanosuke-artist-edition/" className={linkCls}>嘉之助 アーティストエディション #001〜#005の価格と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキー買取相場ガイド</Link></li>
             </ul>
           </div>

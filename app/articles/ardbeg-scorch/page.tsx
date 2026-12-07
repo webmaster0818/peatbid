@@ -212,11 +212,12 @@ export default function ArdbegScorchPage() {
                 <tr><td>2019年</td><td><Link href="/articles/ardbeg-drum/" className={linkCls}>ドラム</Link></td><td>12,000円</td></tr>
                 <tr><td>2021年</td><td>スコーチ（このページ）</td><td>15,000円</td></tr>
                 <tr><td>2023年</td><td><Link href="/articles/ardbeg-heavy-vapours/" className={linkCls}>ヘビー・ヴェーパー</Link></td><td>18,000円</td></tr>
+                <tr><td>2024年</td><td><Link href="/articles/ardbeg-spectacular/" className={linkCls}>スペクタキュラー</Link></td><td>18,000円</td></tr>
                 <tr><td>2025年</td><td><Link href="/articles/ardbeg-smokiverse/" className={linkCls}>スモーキバース</Link></td><td>18,000円</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">※各ページの出典（輸入元のリリース）に記載された発売時の価格です。2020年・2022年・2024年の限定品は当サイトでは未掲載です。</p>
+          <p className="text-xs text-warm-gray">※各ページの出典（輸入元のリリース）に記載された発売時の価格です。2020年・2022年の限定品は当サイトでは未掲載です。</p>
           <p>
             定番品の相場は<Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグの買取価格</Link>、売却の手順は<Link href="/articles/whisky-sell-guide/" className={linkCls}>ウイスキーの売り方ガイド</Link>にまとめています。
           </p>

@@ -1,0 +1,125 @@
+{
+ "slug": "kanosuke-artist-edition",
+ "official": {
+  "kanosuke_2026_0423": "https://kyodonewsprwire.jp/release/202604237981",
+  "kanosuke_official": "https://kanosuke.com/",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "001": {
+   "label": "Artist Edition #001「木」（700ml）",
+   "query": "嘉之助 アーティストエディション／嘉之助 artist edition／嘉之助 Artist",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-07-13",
+   "end_date_to": "2026-12-07",
+   "raw_n": 148,
+   "title_filtered_n": 14,
+   "filtered_n": 13,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 20350,
+   "max": 27000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:嘉之助|KANOSUKE|Kanosuke))(?=.*(?:アーティスト|ARTIST|Artist|artist))(?=.*(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[1](?!\\d)|(?<![\\dA-Za-z])00[1](?!\\d)))",
+    "exclude": "空|グラス|ミニ|(?<!\\d)50\\s*ml|200\\s*ml|2本|3本|飲み比べ|宮城峡|リミテッド|LIMITED|(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[2345](?!\\d)|(?<![\\dA-Za-z])00[2345](?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "002": {
+   "label": "Artist Edition #002「火」（700ml）",
+   "query": "嘉之助 アーティストエディション／嘉之助 artist edition／嘉之助 Artist",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-07-24",
+   "end_date_to": "2026-11-12",
+   "raw_n": 148,
+   "title_filtered_n": 12,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 30500,
+   "max": 36848,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:嘉之助|KANOSUKE|Kanosuke))(?=.*(?:アーティスト|ARTIST|Artist|artist))(?=.*(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[2](?!\\d)|(?<![\\dA-Za-z])00[2](?!\\d)))",
+    "exclude": "空|グラス|ミニ|(?<!\\d)50\\s*ml|200\\s*ml|2本|3本|飲み比べ|宮城峡|リミテッド|LIMITED|(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[1345](?!\\d)|(?<![\\dA-Za-z])00[1345](?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "003": {
+   "label": "Artist Edition #003「土」（700ml）",
+   "query": "嘉之助 アーティストエディション／嘉之助 artist edition／嘉之助 Artist",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-14",
+   "end_date_to": "2026-12-06",
+   "raw_n": 148,
+   "title_filtered_n": 21,
+   "filtered_n": 20,
+   "median": 12049,
+   "q1": 11500,
+   "q3": 13000,
+   "min": 10000,
+   "max": 14000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:嘉之助|KANOSUKE|Kanosuke))(?=.*(?:アーティスト|ARTIST|Artist|artist))(?=.*(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[3](?!\\d)|(?<![\\dA-Za-z])00[3](?!\\d)))",
+    "exclude": "空|グラス|ミニ|(?<!\\d)50\\s*ml|200\\s*ml|2本|3本|飲み比べ|宮城峡|リミテッド|LIMITED|(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[1245](?!\\d)|(?<![\\dA-Za-z])00[1245](?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "004": {
+   "label": "Artist Edition #004「金」（700ml）",
+   "query": "嘉之助 アーティストエディション／嘉之助 artist edition／嘉之助 Artist",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-12-06",
+   "raw_n": 148,
+   "title_filtered_n": 17,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 10500,
+   "max": 13300,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:嘉之助|KANOSUKE|Kanosuke))(?=.*(?:アーティスト|ARTIST|Artist|artist))(?=.*(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[4](?!\\d)|(?<![\\dA-Za-z])00[4](?!\\d)))",
+    "exclude": "空|グラス|ミニ|(?<!\\d)50\\s*ml|200\\s*ml|2本|3本|飲み比べ|宮城峡|リミテッド|LIMITED|(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[1235](?!\\d)|(?<![\\dA-Za-z])00[1235](?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "005": {
+   "label": "Artist Edition #005「水」（700ml）",
+   "query": "嘉之助 アーティストエディション／嘉之助 artist edition／嘉之助 Artist",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-11-23",
+   "raw_n": 148,
+   "title_filtered_n": 70,
+   "filtered_n": 69,
+   "median": 13600,
+   "q1": 12650,
+   "q3": 14200,
+   "min": 11550,
+   "max": 16168,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:嘉之助|KANOSUKE|Kanosuke))(?=.*(?:アーティスト|ARTIST|Artist|artist))(?=.*(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[5](?!\\d)|(?<![\\dA-Za-z])00[5](?!\\d)))",
+    "exclude": "空|グラス|ミニ|(?<!\\d)50\\s*ml|200\\s*ml|2本|3本|飲み比べ|宮城峡|リミテッド|LIMITED|(?:(?:[#＃♯]|No\\.?)\\s*0{0,2}[1234](?!\\d)|(?<![\\dA-Za-z])00[1234](?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

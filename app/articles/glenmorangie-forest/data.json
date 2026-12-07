@@ -1,0 +1,32 @@
+{
+ "slug": "glenmorangie-forest",
+ "official": {
+  "mhd_2023_0125": "https://prtimes.jp/main/html/rd/p/000000593.000006986.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレンモーレンジィ フォレスト（700ml・46%）",
+   "query": "グレンモーレンジ フォレスト／グレンモーレンジィ フォレスト",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-07-08",
+   "end_date_to": "2026-12-06",
+   "raw_n": 20,
+   "title_filtered_n": 17,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6325,
+   "max": 10001,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グレンモーレンジ|GLENMORANGIE|Glenmorangie))(?=.*(?:フォレスト|FOREST|Forest))",
+    "exclude": "空|グラス|ケーク|ウィンター|ウインター|2本|3本",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "buffalo-trace-teika",
+ "official": {
+  "meidiya_2025_1217": "https://prtimes.jp/main/html/rd/p/000000020.000105971.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "750": {
+   "label": "バッファロートレース（750ml・45%）",
+   "query": "バッファロートレース／バッファロー トレース",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-11-20",
+   "raw_n": 46,
+   "title_filtered_n": 27,
+   "filtered_n": 26,
+   "median": 2198,
+   "q1": 2090,
+   "q3": 2418,
+   "min": 1620,
+   "max": 2640,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:バッファロー\\s*[・]?\\s*トレース|BUFFALO\\s*TRACE|Buffalo\\s*Trace))",
+    "exclude": "空|グラス|ケンタッキー\\s*クリーム|クリーム|ブラントン|イーグル|EAGLE|ウェラー|WELLER|スタッグ|STAGG|サゼラック|SAZERAC|パピー|ヴァン|ウィンクル|E\\.?H\\.?\\s*テイラー|テイラー|TAYLOR|ラッセル|ハーパー|ボトルドインボンド|シングルバレル|ミニ|(?<!\\d)50\\s*ml|ジェムソン|ワイルド|メーカーズ|フォア|ジャック|パーカー|ボトルキーパー|ボトルネック|Tシャツ|ケンズ",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "1000": {
+   "label": "バッファロートレース（1000ml・45%）",
+   "query": "バッファロートレース／バッファロー トレース",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-22",
+   "end_date_to": "2026-08-08",
+   "raw_n": 46,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3100,
+   "max": 3500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:バッファロー\\s*[・]?\\s*トレース|BUFFALO\\s*TRACE|Buffalo\\s*Trace))(?=.*1000\\s*ml)",
+    "exclude": "空|グラス|クリーム|ブラントン|イーグル|ウェラー|スタッグ|サゼラック|テイラー|ミニ|(?<!\\d)50\\s*ml|ジェムソン|ワイルド|メーカーズ|フォア|ジャック",
+    "ml": [
+     1000
+    ]
+   }
+  }
+ }
+}

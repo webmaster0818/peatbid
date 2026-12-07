@@ -233,6 +233,8 @@ export default function GlenmorangieKaitoriPage() {
               <li><Link href="/articles/glenmorangie-signet-kaitori/" className="text-amber-dark hover:text-burgundy underline">グレンモーレンジ シグネットの買取相場</Link></li>
               <li><Link href="/articles/glenmorangie-original-12/" className="text-amber-dark hover:text-burgundy underline">グレンモーレンジィ オリジナル 12年の定価と落札中央値</Link></li>
               <li><Link href="/articles/glenmorangie-harrison-ford/" className="text-amber-dark hover:text-burgundy underline">グレンモーレンジィ ハリソン・フォード リミテッドエディションの定価と落札額</Link></li>
+              <li><Link href="/articles/glenmorangie-forest/" className="text-amber-dark hover:text-burgundy underline">グレンモーレンジィ フォレスト（2023年限定）の定価と落札額</Link></li>
+              <li><Link href="/articles/glenmorangie-tusail/" className="text-amber-dark hover:text-burgundy underline">グレンモーレンジィ トゥサイル（2015年限定）の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className="text-amber-dark hover:text-burgundy underline">ウイスキー買取相場ガイド</Link></li>
               <li><Link href="/articles/whisky-takaku-uru/" className="text-amber-dark hover:text-burgundy underline">ウイスキーを高く売るコツ</Link></li>
               <li><Link href="/articles/glenfiddich-kaitori/" className="text-amber-dark hover:text-burgundy underline">グレンフィディックの買取相場（年代別）</Link></li>

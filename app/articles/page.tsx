@@ -191,6 +191,11 @@ export default function ArticlesIndexPage() {
               { name: "アイル・オブ・ラッセイ", slug: "isle-of-raasay" },
               { name: "ウッドフォードリザーブ", slug: "woodford-reserve-teika" },
               { name: "ファーイーストオブピート", slug: "far-east-of-peat" },
+              { name: "グレンモーレンジィ フォレスト", slug: "glenmorangie-forest" },
+              { name: "バッファロートレース", slug: "buffalo-trace-teika" },
+              { name: "アードベッグ スペクタキュラー", slug: "ardbeg-spectacular" },
+              { name: "グレンモーレンジィ トゥサイル", slug: "glenmorangie-tusail" },
+              { name: "嘉之助 アーティストエディション", slug: "kanosuke-artist-edition" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

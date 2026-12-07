@@ -1,0 +1,32 @@
+{
+ "slug": "glenmorangie-tusail",
+ "official": {
+  "mhd_2015_0223": "https://prtimes.jp/main/html/rd/p/000000035.000006986.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレンモーレンジィ トゥサイル（700ml）",
+   "query": "トゥサイル／グレンモーレンジ トゥサイル",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-09-05",
+   "end_date_to": "2026-09-05",
+   "raw_n": 1,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12650,
+   "max": 12650,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:トゥサイル|TUSAIL|Tusail|TÙSAIL))",
+    "exclude": "空|グラス",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

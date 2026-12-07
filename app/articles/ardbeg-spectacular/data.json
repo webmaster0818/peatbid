@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-spectacular",
+ "official": {
+  "mhd_2024_0417": "https://prtimes.jp/main/html/rd/p/000000699.000006986.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ スペクタキュラー（700ml・46%）",
+   "query": "アードベッグ スペクタキュラー",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-11-29",
+   "raw_n": 37,
+   "title_filtered_n": 35,
+   "filtered_n": 35,
+   "median": 13200,
+   "q1": 12500,
+   "q3": 15123,
+   "min": 10450,
+   "max": 18500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:アードベ[ッ]?[グク]|ARDBEG|Ardbeg))(?=.*(?:スペクタキュラー|SPECTACULAR|Spectacular))",
+    "exclude": "空|グラス|コミッティ|COMMITTEE|Committee|Tシャツ|2本|3本|カリラ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
