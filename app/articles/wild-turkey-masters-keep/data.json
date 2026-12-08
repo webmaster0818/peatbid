@@ -1,0 +1,103 @@
+{
+ "slug": "wild-turkey-masters-keep",
+ "official": {
+  "campari_2022_0720": "https://prtimes.jp/main/html/rd/p/000000052.000058608.html",
+  "campari_2024_0124": "https://prtimes.jp/main/html/rd/p/000000130.000058608.html",
+  "campari_2025_0901": "https://prtimes.jp/main/html/rd/p/000000207.000058608.html",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "one": {
+   "label": "マスターズキープ ワン（750ml・50.5%）",
+   "query": "マスターズキープ／ワイルドターキー マスターズ キープ",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-13",
+   "end_date_to": "2026-11-29",
+   "raw_n": 72,
+   "title_filtered_n": 13,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 22000,
+   "max": 35001,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:マスターズ\\s*[・･]?\\s*キープ|MASTER'?’?S?\\s*KEEP))(?=.*(?:ワン|ONE|One))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "voy": {
+   "label": "マスターズキープ ボヤージュ（750ml・53%）",
+   "query": "マスターズキープ／ワイルドターキー マスターズ キープ",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-07-22",
+   "end_date_to": "2026-10-03",
+   "raw_n": 72,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 18260,
+   "max": 21778,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:マスターズ\\s*[・･]?\\s*キープ|MASTER'?’?S?\\s*KEEP))(?=.*ボヤージュ)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "bea": {
+   "label": "マスターズキープ ビーコン（750ml・59%）",
+   "query": "マスターズキープ／ワイルドターキー マスターズ キープ",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-26",
+   "end_date_to": "2026-12-08",
+   "raw_n": 72,
+   "title_filtered_n": 10,
+   "filtered_n": 10,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 69380,
+   "max": 84698,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:マスターズ\\s*[・･]?\\s*キープ|MASTER'?’?S?\\s*KEEP))(?=.*(?:ビーコン|BEACON))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "all": {
+   "label": "マスターズキープ 全エディション合算（750ml）",
+   "query": "マスターズキープ／ワイルドターキー マスターズ キープ",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-13",
+   "end_date_to": "2026-12-08",
+   "raw_n": 72,
+   "title_filtered_n": 71,
+   "filtered_n": 71,
+   "median": 34100,
+   "q1": 25300,
+   "q3": 52000,
+   "min": 17600,
+   "max": 84698,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:マスターズ\\s*[・･]?\\s*キープ|MASTER'?’?S?\\s*KEEP))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆",
+    "ml": [
+     750
+    ]
+   }
+  }
+ }
+}

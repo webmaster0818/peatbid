@@ -232,6 +232,7 @@ export default function GlenfarclasDecadesPage() {
               <li><Link href="/articles/glenfarclas-nv-kaitori/" className={linkCls}>グレンファークラスの買取価格</Link></li>
               <li><Link href="/articles/glenfarclas-25-kaitori/" className={linkCls}>グレンファークラス 25年の買取価格</Link></li>
               <li><Link href="/articles/kilkerran-teika/" className={linkCls}>キルケランの定価と落札相場</Link></li>
+              <li><Link href="/articles/glenfarclas-teika/" className={linkCls}>グレンファークラスの定価（年数別の参考小売価格）</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

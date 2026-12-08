@@ -201,6 +201,11 @@ export default function ArticlesIndexPage() {
               { name: "ヘーゼルバーン 10年", slug: "hazelburn-10-teika" },
               { name: "アードベッグ ハーピーズ・テール", slug: "ardbeg-harpys-tale" },
               { name: "ニッカ ザ・グレーン", slug: "nikka-the-grain-teika" },
+              { name: "タイガーマスク ウイスキー", slug: "tiger-mask-whisky" },
+              { name: "ワイルドターキー マスターズキープ", slug: "wild-turkey-masters-keep" },
+              { name: "三郎丸 ギルティギア", slug: "saburomaru-guilty-gear" },
+              { name: "グレンファークラス", slug: "glenfarclas-teika" },
+              { name: "アードベッグ ビザーベキュー", slug: "ardbeg-bizarrebq" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

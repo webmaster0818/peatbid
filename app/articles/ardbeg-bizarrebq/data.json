@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-bizarrebq",
+ "official": {
+  "mhd_2023_0712": "https://prtimes.jp/main/html/rd/p/000000633.000006986.html",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ ビザーベキュー（700ml・50.9度）",
+   "query": "ビザーベキュー／BizarreBQ／ビザー ベキュー",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-07-02",
+   "end_date_to": "2026-11-21",
+   "raw_n": 23,
+   "title_filtered_n": 22,
+   "filtered_n": 22,
+   "median": 16000,
+   "q1": 15000,
+   "q3": 16702,
+   "min": 13000,
+   "max": 17500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ビザーベキ|BizarreBQ|BIZARREBQ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|PERPETUUM|grooves",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

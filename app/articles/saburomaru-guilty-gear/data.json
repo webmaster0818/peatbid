@@ -1,0 +1,105 @@
+{
+ "slug": "saburomaru-guilty-gear",
+ "official": {
+  "wakatsuru_kai": "https://www.wakatsuru.co.jp/saburomaru/collaboration/guilty-gear-25th-anniversary%e3%82%b7%e3%83%b3%e3%82%b0%e3%83%ab%e3%83%a2%e3%83%ab%e3%83%88%e3%82%ab%e3%82%a4%ef%bc%9d%e3%82%ad%e3%82%b9%e3%82%af-ver/",
+  "wakatsuru_sol": "https://www.wakatsuru.co.jp/saburomaru/collaboration/guilty-gear-25th-anniversary%e3%82%b7%e3%83%b3%e3%82%b0%e3%83%ab%e3%83%a2%e3%83%ab%e3%83%88%e3%82%bd%e3%83%ab%ef%bc%9d%e3%83%90%e3%83%83%e3%83%89%e3%82%ac%e3%82%a4-ver/",
+  "wakatsuru_blended": "https://www.wakatsuru.co.jp/saburomaru/collaboration/guilty-gear-25th-anniversary%e3%83%96%e3%83%ac%e3%83%b3%e3%83%87%e3%83%83%e3%83%89%e3%82%a6%e3%82%a4%e3%82%b9%e3%82%ad%e3%83%bc25%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5%e3%83%9c%e3%83%88%e3%83%ab/",
+  "wakatsuru_dizzy": "https://www.wakatsuru.co.jp/saburomaru/collaboration/guilty-gear-25th-anniversary%e3%83%96%e3%83%ac%e3%83%b3%e3%83%87%e3%83%83%e3%83%89%e3%83%a2%e3%83%ab%e3%83%88%e3%83%87%e3%82%a3%e3%82%ba%e3%82%a3%e3%83%bc-ver/",
+  "wakatsuru_collab": "https://www.wakatsuru.co.jp/saburomaru/collaboration/",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "sol": {
+   "label": "シングルモルト ソル＝バッドガイ ver.（700ml・50度）",
+   "query": "ギルティギア ウイスキー／GUILTY GEAR 三郎丸／ギルティギア 三郎丸",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-20",
+   "end_date_to": "2026-08-16",
+   "raw_n": 10,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 13823,
+   "max": 29500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ギルティ\\s*ギア|GUILTY\\s*GEAR))(?=.*ソル)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|カイ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "ky": {
+   "label": "シングルモルト カイ＝キスク ver.（700ml・50度）",
+   "query": "ギルティギア ウイスキー／GUILTY GEAR 三郎丸／ギルティギア 三郎丸",
+   "fetched_at": "2026-12-09",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 10,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ギルティ\\s*ギア|GUILTY\\s*GEAR))(?=.*カイ)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|ソル",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "dz": {
+   "label": "ブレンデッドモルト ディズィー ver.（700ml・50度）",
+   "query": "ギルティギア ウイスキー／GUILTY GEAR 三郎丸／ギルティギア 三郎丸",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-06-16",
+   "raw_n": 10,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6048,
+   "max": 6048,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ギルティ\\s*ギア|GUILTY\\s*GEAR))(?=.*ディズィー)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "bl": {
+   "label": "ブレンデッドウイスキー 25周年記念ボトル（700ml・46度）",
+   "query": "ギルティギア ウイスキー／GUILTY GEAR 三郎丸／ギルティギア 三郎丸",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-13",
+   "end_date_to": "2026-10-09",
+   "raw_n": 10,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2640,
+   "max": 4620,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ギルティ\\s*ギア|GUILTY\\s*GEAR))(?=.*(?:46|記念ボトル))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|ソル|カイ|ディズィー|50\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

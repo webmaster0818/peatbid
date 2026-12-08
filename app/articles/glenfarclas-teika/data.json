@@ -1,0 +1,133 @@
+{
+ "slug": "glenfarclas-teika",
+ "official": {
+  "million_glc8": "https://milliontd.co.jp/product/glenfarclas/glc8/",
+  "million_glc12": "https://milliontd.co.jp/product/glenfarclas/glc12",
+  "million_glc15": "https://milliontd.co.jp/product/glenfarclas/glc15",
+  "million_glc17": "https://milliontd.co.jp/product/glenfarclas/glc17",
+  "million_glc25": "https://milliontd.co.jp/product/glenfarclas/glc25",
+  "million_glc105": "https://milliontd.co.jp/product/glenfarclas/glc105",
+  "million_glc30": "https://milliontd.co.jp/product/glenfarclas/glc30",
+  "million_glc35": "https://milliontd.co.jp/product/glenfarclas/glc35",
+  "million_glc40": "https://milliontd.co.jp/product/glenfarclas/glc40",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "8": {
+   "label": "グレンファークラス 8年（700ml・40度）",
+   "query": "グレンファークラス 8年／12年／15年／17年／105",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-18",
+   "end_date_to": "2026-12-07",
+   "raw_n": 280,
+   "title_filtered_n": 28,
+   "filtered_n": 25,
+   "median": 2858,
+   "q1": 2638,
+   "q3": 3000,
+   "min": 2100,
+   "max": 3700,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:グレンファークラス|GLENFARCLAS|Glenfarclas|glenfarclas))(?=.*(?<!\\d)8\\s*年)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|カスク\\s*ストレングス|CASK|ファミリー|信濃屋|アルティメット|ラダー|アイドルマスター|103|フープ|旧ラベル|旧ボトル|特級|ミニ|テイスティング|\\d{4}\\s*[-－]\\s*\\d{4}|for\\s|他|105|10年|12年",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "12": {
+   "label": "グレンファークラス 12年（700ml・43度）",
+   "query": "グレンファークラス 8年／12年／15年／17年／105",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-11-28",
+   "raw_n": 280,
+   "title_filtered_n": 40,
+   "filtered_n": 38,
+   "median": 4000,
+   "q1": 3600,
+   "q3": 4453,
+   "min": 2530,
+   "max": 5500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:グレンファークラス|GLENFARCLAS|Glenfarclas|glenfarclas))(?=.*(?<!\\d)12\\s*年)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|カスク\\s*ストレングス|CASK|ファミリー|信濃屋|アルティメット|ラダー|アイドルマスター|103|フープ|旧ラベル|旧ボトル|特級|ミニ|テイスティング|\\d{4}\\s*[-－]\\s*\\d{4}|for\\s|他|105|5[7-9]\\.\\d|8年|15年|17年",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "15": {
+   "label": "グレンファークラス 15年（700ml・46度）",
+   "query": "グレンファークラス 8年／12年／15年／17年／105",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-11-30",
+   "raw_n": 280,
+   "title_filtered_n": 28,
+   "filtered_n": 23,
+   "median": 7533,
+   "q1": 6600,
+   "q3": 7810,
+   "min": 6050,
+   "max": 8500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:グレンファークラス|GLENFARCLAS|Glenfarclas|glenfarclas))(?=.*(?<!\\d)15\\s*年)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|カスク\\s*ストレングス|CASK|ファミリー|信濃屋|アルティメット|ラダー|アイドルマスター|103|フープ|旧ラベル|旧ボトル|特級|ミニ|テイスティング|\\d{4}\\s*[-－]\\s*\\d{4}|for\\s|他|105|12年|17年|25年|21年",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "17": {
+   "label": "グレンファークラス 17年（700ml・43度）",
+   "query": "グレンファークラス 8年／12年／15年／17年／105",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-07-15",
+   "end_date_to": "2026-12-06",
+   "raw_n": 280,
+   "title_filtered_n": 14,
+   "filtered_n": 13,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7700,
+   "max": 10945,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グレンファークラス|GLENFARCLAS|Glenfarclas|glenfarclas))(?=.*(?<!\\d)17\\s*年)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|カスク\\s*ストレングス|CASK|ファミリー|信濃屋|アルティメット|ラダー|アイドルマスター|103|フープ|旧ラベル|旧ボトル|特級|ミニ|テイスティング|\\d{4}\\s*[-－]\\s*\\d{4}|for\\s|他|105|12年|21年|5[7-9]\\.\\d|58\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "105": {
+   "label": "グレンファークラス 105（60度・700ml/1000ml）",
+   "query": "グレンファークラス 105",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-12-04",
+   "raw_n": 280,
+   "title_filtered_n": 28,
+   "filtered_n": 25,
+   "median": 7480,
+   "q1": 6875,
+   "q3": 7810,
+   "min": 5000,
+   "max": 9980,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:グレンファークラス|GLENFARCLAS|Glenfarclas|glenfarclas))(?=.*105)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|ファミリー|\\d+\\s*年|特級|ミニ|テイスティング|旧ボトル",
+    "ml": [
+     700,
+     1000
+    ]
+   }
+  }
+ }
+}

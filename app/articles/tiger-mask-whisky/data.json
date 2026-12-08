@@ -1,0 +1,33 @@
+{
+ "slug": "tiger-mask-whisky",
+ "official": {
+  "toei_2022_0705": "https://prtimes.jp/main/html/rd/p/000000141.000059287.html",
+  "romanbeer_anime": "https://www.romanbeer.com/item/anime/",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "700": {
+   "label": "CLASSIC ANIME BOTTLES 2022 タイガーマスク（700ml・47%）",
+   "query": "タイガーマスク ウイスキー／タイガーマスク 長濱",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-20",
+   "end_date_to": "2026-08-07",
+   "raw_n": 3,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3023,
+   "max": 5100,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*タイガーマスク)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|余市|リザーブ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
