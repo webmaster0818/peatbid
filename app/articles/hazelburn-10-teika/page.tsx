@@ -241,6 +241,7 @@ export default function Hazelburn10TeikaPage() {
               <li><Link href="/articles/kilkerran-teika/" className={linkCls}>キルケランの定価</Link></li>
               <li><Link href="/articles/springbank-kaitori/" className={linkCls}>スプリングバンクの買取価格</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/springbank-15-teika/" className={linkCls}>スプリングバンク 15年の定価と落札額</Link></li>
             </ul>
           </div>
         </article>

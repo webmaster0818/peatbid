@@ -241,6 +241,7 @@ export default function ArdbegSmokiversePage() {
               <li><Link href="/articles/kavalan-triple-sherry-cask/" className={linkCls}>カバラン トリプルシェリーカスクの定価と落札相場</Link></li>
               <li><Link href="/articles/ardbeg-kelpie/" className={linkCls}>アードベッグ ケルピーの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/ardbeg-dolce/" className={linkCls}>アードベッグ ドルチェ（2026年）の定価と落札額</Link></li>
             </ul>
           </div>
         </article>

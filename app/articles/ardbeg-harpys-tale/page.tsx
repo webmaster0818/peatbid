@@ -247,6 +247,7 @@ export default function ArdbegHarpysTalePage() {
               <li><Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグの買取価格</Link></li>
               <li><Link href="/articles/ardbeg-bizarrebq/" className={linkCls}>アードベッグ ビザーベキューの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/ardbeg-unicorns-tale/" className={linkCls}>アードベッグ ユニコーンズ・テールの定価と落札額</Link></li>
             </ul>
           </div>
         </article>

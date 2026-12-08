@@ -1,0 +1,35 @@
+{
+ "slug": "springbank-15-teika",
+ "official": {
+  "whiske_springbank15yo": "https://whisk-e.co.jp/products/springbank15yo/",
+  "whiske_springbank10yo": "https://whisk-e.co.jp/products/springbank10yo/",
+  "whiske_hazelburn10": "https://whisk-e.co.jp/products/hazelburn10y/",
+  "whiske_longrow": "https://whisk-e.co.jp/products/longrow/",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "700": {
+   "label": "スプリングバンク 15年（700ml・46%）",
+   "query": "スプリングバンク 15年／スプリングバンク15年／springbank 15",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-13",
+   "end_date_to": "2026-12-07",
+   "raw_n": 139,
+   "title_filtered_n": 89,
+   "filtered_n": 89,
+   "median": 36000,
+   "q1": 35000,
+   "q3": 38300,
+   "min": 32000,
+   "max": 42350,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:スプリング\\s*バンク|SPRINGBANK|Springbank|springbank))(?=.*(?<!\\d)15\\s*(?:年|YEARS|years|Years|YO|yo|y\\b))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|ロングロウ|ヘーゼルバーン|ケイデンヘッド|カスク\\s*ストレングス|ローカル\\s*バーレイ|旧ボトル|旧ラベル|特級|ミニ|ドラム|ボトラーズ|10年|12年|18年|21年|25年|ダンピー|キルケラン|KILKERRAN|ラム|エディンバラ|古酒",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

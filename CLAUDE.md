@@ -1246,3 +1246,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip（queue に理由）: オープン価格6語（匠リザーブ12年・グレンキース21年・グレンドロナック ピーテッド・シーバス16年・グレンリベット14年 コニャックカスク・ジェムソン トリプルトリプル）・ディーコン 定価（本体オープン価格／ブラックのみ参考小売価格＝朝に確認）。
 - 導線: /articles/ 定価セクションに5本・harpys-tale→ビザーベキュー・glenfarclas-decades→GF定価・saburomaru-gyokuto→GG・buffalo-trace/wild-turkey-highball-can→MK・amahagan-world-malt→タイガーマスク。track-record 630記事・3,091URL・解説/総合 120。sitemap 新規5 lastmod 12-09。
 - build（heap8192・共有ロック 02:18〜02:22）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,091）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文 1,082〜1,977字。
+
+### 2026-12-09 kw-expansion（whisky315・whisky777 queue・「定価」型）深夜04時の回: 新規4記事 ✅本番反映済み
+- 新規（手書き page.tsx＋data.json・02時の回と同じ定価型）: springbank-15-teika（ウィスク・イー products/springbank15yo/＝700ml・46%・本体15,300円・シェリー樽原酒100%。比較に SB10 本体10,000円〔バーボン60/シェリー40〕・ヘーゼルバーン10 11,600円・ロングロウ 9,700円を 12/9 確認。既存 springbank-15-kaitori〔生成系〕は触らず）／ardbeg-dolce（MHD PR TIMES 000000877.000006986＝2026/4/1・アードベッグ・デー 2026・700ml・47.8度・18,000/19,800円・5/12 発売。歴代デー限定品の価格表）／ardbeg-unicorns-tale（MHD PR TIMES 000000718.000006986＝2024/7/4・アンソロジー第2弾 14年・700ml・46度・21,500/23,650円・7/9 先行・7/24 一般。ハーピーズ・テールとの比較）／nagahama-inazuma（長濱蒸溜所 公式 /item/others/ の INAZUMA 9本〔Relese・ALC・本数・参考小売 税抜〕＋ブランドページ〔2021/3/30・700ml〕＋PR TIMES 000000014.000039741〔ハイコースト 500ml〕。容量は公式記載の3本だけ）。
+- ヤフオク 12/9 取得・タイトル目視（/tmp/pb120904・s/run.py＝02時の回と同じ除外語＋ダンピー/旧ボトル/古酒/Tシャツ等）。中央値: SB15 36,000(89)／ドルチェ 15,950(68)／ユニコーンズ 15,470(22)／INAZUMA エクストラ セレクテッド3版合算 3,849(22)。n<20 は範囲のみ（INAZUMA シナジー700ml 3・ハイコースト 2・アルモリック 4）。
+- 飛ばした行（空欄のまま）: 賞味期限・ロングモーン 18年・ライセンスドドラム・余市 アップルブランデーウッドフィニッシュ・アマハガン ウインター（朝に確認）。
+- 導線: /articles/ 定価セクションに4本・hazelburn-10-teika/longrow-teika→SB15・ardbeg-smokiverse→ドルチェ・ardbeg-harpys-tale→ユニコーンズ・amahagan-world-malt/saburomaru-gyokuto→INAZUMA。track-record 634記事・3,095URL・解説/総合 124。sitemap 新規4 lastmod 12-09。
+- build（heap8192・共有ロック 04:10〜04:14、文言2か所の修正で 04:15〜04:19 再ビルド）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,095）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,154〜2,225字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。計測 href a8 10,793→10,793。

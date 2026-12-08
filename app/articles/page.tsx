@@ -206,6 +206,10 @@ export default function ArticlesIndexPage() {
               { name: "三郎丸 ギルティギア", slug: "saburomaru-guilty-gear" },
               { name: "グレンファークラス", slug: "glenfarclas-teika" },
               { name: "アードベッグ ビザーベキュー", slug: "ardbeg-bizarrebq" },
+              { name: "スプリングバンク 15年", slug: "springbank-15-teika" },
+              { name: "アードベッグ ドルチェ", slug: "ardbeg-dolce" },
+              { name: "アードベッグ ユニコーンズ・テール", slug: "ardbeg-unicorns-tale" },
+              { name: "長濱 INAZUMA", slug: "nagahama-inazuma" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-unicorns-tale",
+ "official": {
+  "mhd_2024_0704": "https://prtimes.jp/main/html/rd/p/000000718.000006986.html",
+  "checked_at": "2026-12-09"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ アンソロジー 14年 ユニコーンズ・テール（700ml・46度）",
+   "query": "ユニコーンズテール／ユニコーンズ テール／アードベッグ ユニコーン",
+   "fetched_at": "2026-12-09",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-12-06",
+   "raw_n": 151,
+   "title_filtered_n": 23,
+   "filtered_n": 22,
+   "median": 15470,
+   "q1": 14850,
+   "q3": 16500,
+   "min": 12000,
+   "max": 19000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ユニコーン|UNICORN|Unicorn|unicorn))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|&|＆|ハーピー",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

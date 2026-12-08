@@ -256,6 +256,7 @@ export default function SaburomaruGyokutoPage() {
               <li><Link href="/articles/far-east-of-peat/" className={linkCls}>ファーイーストオブピートの定価と落札額</Link></li>
               <li><Link href="/articles/saburomaru-guilty-gear/" className={linkCls}>三郎丸 ギルティギア 25周年コラボの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/nagahama-inazuma/" className={linkCls}>長濱 INAZUMA（イナズマ）の定価と落札額</Link></li>
             </ul>
           </div>
         </article>
