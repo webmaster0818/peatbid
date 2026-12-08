@@ -248,6 +248,7 @@ export default function YoichiAromaticYeastPage() {
               <li><Link href="/articles/yoichi-nv-kaitori/" className={linkCls}>余市の買取価格</Link></li>
               <li><Link href="/articles/yoichi-10-kaitori/" className={linkCls}>余市10年の買取相場</Link></li>
               <li><Link href="/articles/the-nikka-limited-2025/" className={linkCls}>ザ・ニッカ リミテッドの定価と落札額</Link></li>
+              <li><Link href="/articles/nikka-the-grain-teika/" className={linkCls}>ニッカ ザ・グレーン（DISCOVERY 第3弾）の定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

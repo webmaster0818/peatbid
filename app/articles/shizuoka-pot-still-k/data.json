@@ -1,0 +1,271 @@
+{
+ "slug": "shizuoka-pot-still-k",
+ "official": {
+  "gf_14288": "https://www.gaiaflow.co.jp/blog/press-release/14288",
+  "gf_15290": "https://www.gaiaflow.co.jp/blog/press-release/15290",
+  "gf_16559": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/16559",
+  "gf_44293": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/44293",
+  "gf_45240": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/45240",
+  "gf_45821": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/45821",
+  "gf_46141": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/46141",
+  "gf_46890": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/46890",
+  "gf_47106": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/47106",
+  "gf_48476": "https://www.gaiaflow.co.jp/blog/shizuoka-distillery/48476",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "jp1": {
+   "label": "純日本大麦 初版（700ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-19",
+   "end_date_to": "2026-09-09",
+   "raw_n": 83,
+   "title_filtered_n": 6,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6500,
+   "max": 9130,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*日本大麦)(?=.*初版)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|外国",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "im1": {
+   "label": "純外国産大麦 初版（700ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-23",
+   "end_date_to": "2026-11-12",
+   "raw_n": 83,
+   "title_filtered_n": 11,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5800,
+   "max": 8468,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*外国産)(?=.*初版)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|日本大麦",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "jp23": {
+   "label": "純日本大麦 2023年版（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-07-02",
+   "end_date_to": "2026-12-07",
+   "raw_n": 83,
+   "title_filtered_n": 13,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4133,
+   "max": 6325,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*2023)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|外国",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "im24": {
+   "label": "純外国産大麦 2024年版（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-07-08",
+   "end_date_to": "2026-09-16",
+   "raw_n": 83,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4947,
+   "max": 5500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*外国産)(?=.*2024)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "jp24": {
+   "label": "純日本大麦 2024年版（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-08-19",
+   "end_date_to": "2026-10-28",
+   "raw_n": 83,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3850,
+   "max": 5500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*日本大麦)(?=.*2024)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|外国",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "wh25": {
+   "label": "純外国産大麦 2025年版 シズオカ・ウェアハウス 5年 バレル（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-09-27",
+   "end_date_to": "2026-09-27",
+   "raw_n": 83,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5918,
+   "max": 5918,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*シズオカ)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|シークレット|北|南",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "swn": {
+   "label": "2025年版 シークレット・ウェアハウス 北 5年 パンチョン（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-09-27",
+   "raw_n": 83,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5148,
+   "max": 7980,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*北)(?=.*2025)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|南",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "sws": {
+   "label": "2025年版 シークレット・ウェアハウス 南 5年 バレル（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-09-20",
+   "raw_n": 83,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5720,
+   "max": 7940,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*南)(?=.*2025)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|北",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "jp25": {
+   "label": "5年 純日本大麦 2025年版（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 83,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*日本大麦)(?=.*2025)",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド|外国|カスクストレングス|CASK",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "cs25": {
+   "label": "純日本大麦 5年 2025年版 カスクストレングス（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 83,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*(?:カスクストレングス|CASK\\s*STRENGTH))",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "gp26": {
+   "label": "5年 100%外国産大麦 ゴールデンプロミス 2026年版（500ml）",
+   "query": "ポットスティルK／ポットスティルＫ／ポットスティル K 静岡",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-11-09",
+   "end_date_to": "2026-11-09",
+   "raw_n": 83,
+   "title_filtered_n": 4,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6325,
+   "max": 6653,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ポットスティル\\s*[KＫ]|POT\\s*STILL\\s*K))(?=.*(?:ゴールデン\\s*プロミス|2026))",
+    "exclude": "空|グラス|ユナイテッド|ニッカ|NIKKA|嘉之助|キングスランド",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

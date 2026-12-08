@@ -1,0 +1,32 @@
+{
+ "slug": "ardbeg-harpys-tale",
+ "official": {
+  "mhd_2023_0824": "https://prtimes.jp/main/html/rd/p/000000640.000006986.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アードベッグ アンソロジー ザ・ハーピーズ・テール 13年（700ml・46%）",
+   "query": "ハーピーズテール／ハーピーズ テール",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-19",
+   "end_date_to": "2026-11-23",
+   "raw_n": 25,
+   "title_filtered_n": 24,
+   "filtered_n": 24,
+   "median": 17799,
+   "q1": 15948,
+   "q3": 19200,
+   "min": 14850,
+   "max": 22000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:アードベッグ|ARDBEG|Ardbeg))(?=.*ハーピー)",
+    "exclude": "空|グラス|ユニコーン",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

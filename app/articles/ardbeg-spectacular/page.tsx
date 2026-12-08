@@ -251,6 +251,7 @@ export default function ArdbegSpectacularPage() {
               <li><Link href="/articles/ardbeg-heavy-vapours/" className={linkCls}>アードベッグ ヘビー・ヴェーパーの定価と落札額</Link></li>
               <li><Link href="/articles/ardbeg-scorch/" className={linkCls}>アードベッグ スコーチの定価と落札額</Link></li>
               <li><Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグの買取価格</Link></li>
+              <li><Link href="/articles/ardbeg-harpys-tale/" className={linkCls}>アードベッグ ハーピーズ・テール（2023年）の定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

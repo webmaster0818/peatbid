@@ -196,6 +196,11 @@ export default function ArticlesIndexPage() {
               { name: "アードベッグ スペクタキュラー", slug: "ardbeg-spectacular" },
               { name: "グレンモーレンジィ トゥサイル", slug: "glenmorangie-tusail" },
               { name: "嘉之助 アーティストエディション", slug: "kanosuke-artist-edition" },
+              { name: "岩井トラディション ワインカスク", slug: "iwai-tradition-wine-cask" },
+              { name: "静岡 ポットスティルK", slug: "shizuoka-pot-still-k" },
+              { name: "ヘーゼルバーン 10年", slug: "hazelburn-10-teika" },
+              { name: "アードベッグ ハーピーズ・テール", slug: "ardbeg-harpys-tale" },
+              { name: "ニッカ ザ・グレーン", slug: "nikka-the-grain-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

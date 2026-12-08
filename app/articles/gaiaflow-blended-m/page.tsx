@@ -233,6 +233,7 @@ export default function GaiaflowBlendedMPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
+              <li><Link href="/articles/shizuoka-pot-still-k/" className={linkCls}>静岡 ポットスティルKの定価と落札額</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>シングルモルトあかしの定価と落札額</Link></li>
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札相場</Link></li>
               <li><Link href="/articles/madoromi-bartender-amahagan/" className={linkCls}>まどろみバーメイドボトルの定価と落札額</Link></li>

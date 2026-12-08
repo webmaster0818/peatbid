@@ -1,0 +1,35 @@
+{
+ "slug": "hazelburn-10-teika",
+ "official": {
+  "whiske_hazelburn10": "https://whisk-e.co.jp/products/hazelburn10y/",
+  "checked_at": "2026-12-08",
+  "whiske_springbank10yo": "https://whisk-e.co.jp/products/springbank10yo/",
+  "whiske_longrow": "https://whisk-e.co.jp/products/longrow/",
+  "whiske_kilkerran12y": "https://whisk-e.co.jp/products/kilkerran12y/"
+ },
+ "yahoo": {
+  "700": {
+   "label": "ヘーゼルバーン 10年（700ml・46%）",
+   "query": "ヘーゼルバーン 10年／ヘーゼルバーン",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-14",
+   "end_date_to": "2026-11-30",
+   "raw_n": 161,
+   "title_filtered_n": 32,
+   "filtered_n": 30,
+   "median": 19799,
+   "q1": 19030,
+   "q3": 20130,
+   "min": 17600,
+   "max": 22000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ヘーゼルバーン|HAZELBURN|Hazelburn))(?=.*(?:10\\s*年|10\\s*YEARS|10\\s*YO))",
+    "exclude": "空|グラス|スプリングバンク10|ロングロウ|余市|ジン|グレンスコシア|キルケラン|専用",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

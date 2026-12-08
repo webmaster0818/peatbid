@@ -1,0 +1,33 @@
+{
+ "slug": "nikka-the-grain-teika",
+ "official": {
+  "asahi_2023_0228": "https://prtimes.jp/main/html/rd/p/000000998.000016166.html",
+  "asahi_news": "https://www.asahibeer.co.jp/news/2023/0228_2.html",
+  "checked_at": "2026-12-08"
+ },
+ "yahoo": {
+  "700": {
+   "label": "ニッカ ザ・グレーン 2023（700ml・48%）",
+   "query": "ニッカ ザ グレーン／ニッカ ザ・グレーン／NIKKA THE GRAIN",
+   "fetched_at": "2026-12-08",
+   "end_date_from": "2026-06-25",
+   "end_date_to": "2026-11-21",
+   "raw_n": 45,
+   "title_filtered_n": 30,
+   "filtered_n": 28,
+   "median": 7396,
+   "q1": 6873,
+   "q3": 8360,
+   "min": 6000,
+   "max": 11000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ザ\\s*[・･]?\\s*グレーン|THE\\s*GRAIN))",
+    "exclude": "空|グラス|カフェ|ブレンド\\s*オブ|フロム|12年|モルト\\s*グレーン",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
