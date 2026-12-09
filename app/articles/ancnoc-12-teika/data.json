@@ -1,0 +1,36 @@
+{
+ "slug": "ancnoc-12-teika",
+ "official": {
+  "sanyo_ancnoc12": "https://sanyo-brands.jp/product/%e3%82%a2%e3%83%b3%e3%83%8e%e3%83%83%e3%82%af12%e5%b9%b4/",
+  "sanyo_ancnoc16": "https://sanyo-brands.jp/product/%e3%82%a2%e3%83%b3%e3%83%8e%e3%83%83%e3%82%af-16%e5%b9%b4/",
+  "sanyo_ancnoc10peated": "https://sanyo-brands.jp/product/%e3%82%a2%e3%83%b3%e3%83%8e%e3%83%83%e3%82%af-10%e5%b9%b4-%e3%83%94%e3%83%bc%e3%83%86%e3%83%83%e3%83%89/",
+  "sanyo_ancnoc_sherrypeated": "https://sanyo-brands.jp/product/%e3%82%a2%e3%83%b3%e3%83%8e%e3%83%83%e3%82%af-%e3%82%b7%e3%82%a7%e3%83%aa%e3%83%bc%e3%83%94%e3%83%bc%e3%83%86%e3%83%83%e3%83%89/",
+  "prtimes_wwa2026": "https://prtimes.jp/main/html/rd/p/000000019.000060718.html",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "アンノック 12年（700ml・40%）",
+   "query": "アンノック 12年／アンノック12年／ancnoc 12",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-13",
+   "end_date_to": "2026-12-08",
+   "raw_n": 48,
+   "title_filtered_n": 32,
+   "filtered_n": 26,
+   "median": 3000,
+   "q1": 2860,
+   "q3": 3023,
+   "min": 2420,
+   "max": 3531,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:アンノック|ancnoc|anCnoc|ANCNOC|AnCnoc))(?=.*(?<!\\d)12\\s*(?:年|YEARS|years|Years|YO|yo|y\\b))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆](?!\\s*(?:シェリー|ヴァージン|アメリカン|スムース))|おまとめ|福袋|ピートハート|ポーグス|スペイバーン|ロッホナガー|YAMAZAKURA",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

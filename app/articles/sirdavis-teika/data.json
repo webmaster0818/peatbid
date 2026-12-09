@@ -1,0 +1,32 @@
+{
+ "slug": "sirdavis-teika",
+ "official": {
+  "release_20240821": "https://kyodonewsprwire.jp/release/202408205142",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "サーデイヴィス シグネチャー（700ml・44%）",
+   "query": "サーデイヴィス／サーデイビス／sirdavis",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-07-08",
+   "end_date_to": "2026-11-25",
+   "raw_n": 115,
+   "title_filtered_n": 30,
+   "filtered_n": 30,
+   "median": 5116,
+   "q1": 4620,
+   "q3": 6500,
+   "min": 2750,
+   "max": 8000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:サーデイヴィス|サーディヴィス|サーデイビス|SIRDAVIS|SirDavis|SIR DAVIS|Sir Davis))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆](?!\\s*(?:シェリー|ヴァージン|アメリカン|スムース))|おまとめ|福袋|瓶|CD|LP|ルイヴィトン|コリン",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

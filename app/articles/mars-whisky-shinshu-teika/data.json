@@ -1,0 +1,33 @@
+{
+ "slug": "mars-whisky-shinshu-teika",
+ "official": {
+  "hombo_shinshu": "https://www.hombo.co.jp/product/marswhisky-shinshu/",
+  "hombo_marswhisky": "https://www.hombo.co.jp/item/whisky/marswhisky/",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "720": {
+   "label": "マルスウイスキー 信州（720ml・40%）",
+   "query": "マルスウイスキー 信州／マルス 信州 ウイスキー",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-09-14",
+   "end_date_to": "2026-11-29",
+   "raw_n": 37,
+   "title_filtered_n": 5,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1000,
+   "max": 2222,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:マルス|MARS|Mars))(?=.*信州)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆](?!\\s*(?:シェリー|ヴァージン|アメリカン|スムース))|おまとめ|福袋|蒸溜所|蒸留所|駒ヶ岳|岳|岩井|ミニ|ヤマソービニオン|SHIKI|オールド",
+    "ml": [
+     720
+    ]
+   }
+  }
+ }
+}

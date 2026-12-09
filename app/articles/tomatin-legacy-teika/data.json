@@ -1,0 +1,35 @@
+{
+ "slug": "tomatin-legacy-teika",
+ "official": {
+  "kokubu_legacy": "https://www.kokubu.co.jp/products/101/7740217.html",
+  "kokubu_tomatin12": "https://www.kokubu.co.jp/products/101/7740100.html",
+  "kokubu_cs": "https://www.kokubu.co.jp/products/101/7740105.html",
+  "kokubu_cubocan": "https://www.kokubu.co.jp/products/101/7740147.html",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "トマーティン レガシー（700ml・43%）",
+   "query": "トマーティン レガシー／tomatin legacy",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-12-09",
+   "raw_n": 59,
+   "title_filtered_n": 41,
+   "filtered_n": 41,
+   "median": 2200,
+   "q1": 1980,
+   "q3": 2700,
+   "min": 1173,
+   "max": 3450,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:トマーティン|トーマティン|TOMATIN|Tomatin))(?=.*(?:レガシー|LEGACY|Legacy))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆](?!\\s*(?:シェリー|ヴァージン|アメリカン|スムース))|おまとめ|福袋|12年|ミニ|40％|40%",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

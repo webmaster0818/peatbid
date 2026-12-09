@@ -1,0 +1,62 @@
+{
+ "slug": "tomatin-12-teika",
+ "official": {
+  "kokubu_tomatin12": "https://www.kokubu.co.jp/products/101/7740100.html",
+  "kokubu_legacy": "https://www.kokubu.co.jp/products/101/7740217.html",
+  "kokubu_cs": "https://www.kokubu.co.jp/products/101/7740105.html",
+  "kokubu_14port": "https://www.kokubu.co.jp/products/101/7740101.html",
+  "kokubu_18": "https://www.kokubu.co.jp/products/101/7740102.html",
+  "kokubu_30": "https://www.kokubu.co.jp/products/101/7740181.html",
+  "kokubu_cubocan": "https://www.kokubu.co.jp/products/101/7740147.html",
+  "kokubu_abdk_pdf": "https://www.kokubu.co.jp/uploads/c4ef560ca8adb078147204775d69158417336b7a.pdf",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "トマーティン 12年（現行700ml・43%）",
+   "query": "トマーティン 12年／トマーティン12年／tomatin 12",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-23",
+   "end_date_to": "2026-12-07",
+   "raw_n": 125,
+   "title_filtered_n": 37,
+   "filtered_n": 35,
+   "median": 2748,
+   "q1": 2418,
+   "q3": 3080,
+   "min": 1552,
+   "max": 4000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:トマーティン|トマティン|TOMATIN|Tomatin|tomatin))(?=.*(?<!\\d)12\\s*(?:年|YEARS|years|Years|YO|yo|y\\b))(?=.*(?:700|バーボン))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆](?!\\s*(?:シェリー|ヴァージン|アメリカン|スムース))|おまとめ|福袋|ABDK|あぶない|あぶデカ|2013|2009|2008|フレンチ|スピリット|スパニッシュ|裕次郎|旧|特級|角瓶|レガシー|LEGACY|14年|ポート|カスク\\s*ストレングス|ゴードン|G&M|The U",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "750": {
+   "label": "トマーティン 12年（旧750ml・43%）",
+   "query": "同上",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-12-09",
+   "raw_n": 125,
+   "title_filtered_n": 35,
+   "filtered_n": 34,
+   "median": 3905,
+   "q1": 3000,
+   "q3": 4999,
+   "min": 1652,
+   "max": 6105,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:トマーティン|トマティン|TOMATIN|Tomatin|tomatin))(?=.*(?<!\\d)12\\s*(?:年|YEARS|years|Years|YO|yo|y\\b))(?=.*750)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆](?!\\s*(?:シェリー|ヴァージン|アメリカン|スムース))|おまとめ|福袋|ABDK|あぶない|2013|2009|2008|フレンチ|スピリット|スパニッシュ|裕次郎|40%|レガシー|14年",
+    "ml": [
+     750
+    ]
+   }
+  }
+ }
+}

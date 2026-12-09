@@ -241,6 +241,7 @@ export default function WoodfordReserveTeikaPage() {
               <li><Link href="/articles/makers-mark-kaitori/" className={linkCls}>メーカーズマークの買取相場</Link></li>
               <li><Link href="/articles/four-roses-kaitori/" className={linkCls}>フォアローゼズの買取相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/sirdavis-teika/" className={linkCls}>サーデイヴィスの定価と落札額</Link></li>
             </ul>
           </div>
         </article>

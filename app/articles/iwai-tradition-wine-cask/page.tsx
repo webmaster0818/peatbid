@@ -241,6 +241,7 @@ export default function IwaiTraditionWineCaskPage() {
               <li><Link href="/articles/malt-duo-tsunuki-akkeshi/" className={linkCls}>モルトデュオ 津貫×厚岸の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/mars-whisky-shinshu-teika/" className={linkCls}>マルスウイスキー 信州の定価</Link></li>
             </ul>
           </div>
         </article>
