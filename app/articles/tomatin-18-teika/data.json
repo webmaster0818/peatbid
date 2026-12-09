@@ -1,0 +1,84 @@
+{
+ "slug": "tomatin-18-teika",
+ "official": {
+  "kokubu_18": "https://www.kokubu.co.jp/products/101/7740102.html",
+  "kokubu_12": "https://www.kokubu.co.jp/products/101/7740100.html",
+  "kokubu_legacy": "https://www.kokubu.co.jp/products/101/7740217.html",
+  "kokubu_cs": "https://www.kokubu.co.jp/products/101/7740105.html",
+  "kokubu_14port": "https://www.kokubu.co.jp/products/101/7740101.html",
+  "kokubu_30": "https://www.kokubu.co.jp/products/101/7740181.html",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "トマーティン 18年（現行700ml・46%）",
+   "query": "トマーティン 18年／トマーティン18年／tomatin 18",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-12-06",
+   "raw_n": 33,
+   "title_filtered_n": 16,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8828,
+   "max": 12870,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:トマーティン|TOMATIN|Tomatin))(?=.*(?<!\\d)18\\s*年)(?=.*700)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ケイデンヘッド|CADENHEAD|1994|シーバス|12年|レガシー",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "750": {
+   "label": "トマーティン 18年（750ml）",
+   "query": "同上",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-14",
+   "end_date_to": "2026-12-01",
+   "raw_n": 33,
+   "title_filtered_n": 13,
+   "filtered_n": 13,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7700,
+   "max": 14850,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:トマーティン|TOMATIN|Tomatin))(?=.*(?<!\\d)18\\s*年)(?=.*750)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ケイデンヘッド|CADENHEAD|1994|シーバス|12年|レガシー",
+    "ml": [
+     750
+    ]
+   }
+  },
+  "all": {
+   "label": "トマーティン 18年（700ml・750ml 合算・参考値）",
+   "query": "同上",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-14",
+   "end_date_to": "2026-12-06",
+   "raw_n": 33,
+   "title_filtered_n": 29,
+   "filtered_n": 27,
+   "median": 11165,
+   "q1": 10670,
+   "q3": 12320,
+   "min": 8828,
+   "max": 14630,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:トマーティン|TOMATIN|Tomatin))(?=.*(?<!\\d)18\\s*年)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ケイデンヘッド|CADENHEAD|1994|シーバス|12年|レガシー",
+    "ml": [
+     700,
+     750
+    ]
+   }
+  }
+ }
+}

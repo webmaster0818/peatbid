@@ -214,7 +214,7 @@ export default function Tomatin12TeikaPage() {
                 <tr><td>ク・ボカン シグネチャー</td><td>46.0%</td><td>9,000円</td><td>+1,000円</td></tr>
                 <tr><td>トマーティン カスク・ストレングス</td><td>57.5%</td><td>12,000円</td><td>+4,000円</td></tr>
                 <tr><td>トマーティン 14年 ポート・カスク</td><td>46.0%</td><td>18,000円</td><td>+10,000円</td></tr>
-                <tr><td>トマーティン 18年</td><td>46.0%</td><td>25,000円</td><td>+17,000円</td></tr>
+                <tr><td><Link href="/articles/tomatin-18-teika/" className={linkCls}>トマーティン 18年</Link></td><td>46.0%</td><td>25,000円</td><td>+17,000円</td></tr>
                 <tr><td>トマーティン 30年</td><td>46.0%</td><td>100,000円</td><td>+92,000円</td></tr>
               </tbody>
             </table>

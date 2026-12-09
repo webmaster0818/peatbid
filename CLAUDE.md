@@ -1265,3 +1265,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip（queue に理由）: ベンロマック10年（JIS オープン）・グレンファークラス ヘリテージ（ミリオン商事に掲載なし）・グレンドーワン・ベンリアック10/12年・セクストン（アサヒ 403）・サゼラック・グレンゴイン10年・アードベッグ ユリーカ・グレンターナー12年・グレンスコシア ダブルカスク・ブルックラディ18年（朝に確認）。サーデイヴィス シグネチャーは新ページと重複扱い。
 - 導線: /articles/ 定価セクションに5本・glenfarclas-teika→トマーティン12/アンノック12・woodford-reserve-teika/buffalo-trace-teika→サーデイヴィス・iwai-tradition-wine-cask→マルス信州。track-record 639記事・3,100URL・解説/総合 129。sitemap 新規5 lastmod 12-10。
 - build（heap8192・共有ロック 02:18〜02:22）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,100）・trust-audit check_page 指摘0・ページ固有本文（リンク・FAQ 除く）1,155〜1,499字。
+
+### 2026-12-10 kw-expansion（whisky-lab queue・「定価」型）深夜04時の回: 新規5記事 ✅本番反映済み
+- 新規（手書き page.tsx＋data.json・02時の回と同じ定価型）: balblair-12-teika（三陽物産 商品ページ＝700ml・46%・希望小売 8,300円税別。15年14,500・18年24,000・25年130,000。ブランドページ＝1790年創業・ノンピート）／the-dubliner-teika（国分 7721274＝700ml・40%・参考売価 5,000円税抜・バーボン樽3年以上。同社アイリッシュ：オーク・デビル8,000・コッパー・アレイ12,000・デッド・ラビット8,000）／tomatin-18-teika（国分 7740102＝700ml・46%・25,000円税抜・最後の2年オロロソ）／dead-rabbit-teika（国分 7737095＝700ml・5年・8,000円税抜。度数は商品ページに記載なし＝書かない）／glenrothes-18-teika（三陽物産＝700ml・43%・27,000円税別。25年110,000円は税表記なし＝記載のまま）。
+- ヤフオク 12/10 取得・タイトル目視（/tmp/pb121004・s/run.py）。中央値: トマーティン18年 700/750合算 11,165(27・参考値)。n<20 は範囲のみ（バルブレア12年 5・ダブリナー 11・トマーティン18年 700ml 16/750ml 13・グレンロセス18年 4〔旧エルダーズ・リザーブ2件・DRAM MOR 除外〕）。デッド・ラビットは 318件中ウイスキーの落札0件。
+- skip（queue に理由）: グレンロセス 12年（三陽物産の掲載は18年・25年のみ＝朝に確認）。
+- 導線: /articles/ 定価セクションに5本・tomatin-12-teika 表の18年行→18年・tomatin-legacy-teika→18年・ancnoc-12-teika→バルブレア12年。track-record 644記事・3,105URL・解説/総合 134。sitemap 新規5 lastmod 12-10。
+- build（heap8192・共有ロック 04:10〜04:14）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,105）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,048〜1,239字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。計測 href a8 10,793→10,793。

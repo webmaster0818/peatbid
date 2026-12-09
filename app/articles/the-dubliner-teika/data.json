@@ -1,0 +1,36 @@
+{
+ "slug": "the-dubliner-teika",
+ "official": {
+  "kokubu_dubliner": "https://www.kokubu.co.jp/products/101/7721274.html",
+  "kokubu_copper_alley": "https://www.kokubu.co.jp/products/101/7721293.html",
+  "kokubu_oak_devil": "https://www.kokubu.co.jp/products/101/7721212.html",
+  "kokubu_dead_rabbit": "https://www.kokubu.co.jp/products/101/7737095.html",
+  "kokubu_whisky": "https://www.kokubu.co.jp/products/101/001/",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "ザ・ダブリナー（700ml・40%）",
+   "query": "ダブリナー ウイスキー／ザ・ダブリナー／dubliner whiskey",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-06-24",
+   "end_date_to": "2026-10-31",
+   "raw_n": 29,
+   "title_filtered_n": 11,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1000,
+   "max": 2899,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ダブリナー|DUBLINER|Dubliner))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ロー|バスカー|ポーグス|10年|マスター",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "dead-rabbit-teika",
+ "official": {
+  "kokubu_dead_rabbit": "https://www.kokubu.co.jp/products/101/7737095.html",
+  "kokubu_oak_devil": "https://www.kokubu.co.jp/products/101/7721212.html",
+  "kokubu_copper_alley": "https://www.kokubu.co.jp/products/101/7721293.html",
+  "kokubu_dubliner": "https://www.kokubu.co.jp/products/101/7721274.html",
+  "kokubu_whisky": "https://www.kokubu.co.jp/products/101/001/",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "none": {
+   "label": "デッド・ラビット（700ml）",
+   "query": "デッドラビット／デッド ラビット ウイスキー／dead rabbit whiskey",
+   "fetched_at": "2026-12-10",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 318,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true
+  }
+ }
+}

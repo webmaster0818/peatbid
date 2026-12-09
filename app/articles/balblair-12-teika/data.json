@@ -1,0 +1,36 @@
+{
+ "slug": "balblair-12-teika",
+ "official": {
+  "sanyo_balblair12": "https://sanyo-brands.jp/product/%e3%83%90%e3%83%ab%e3%83%96%e3%83%ac%e3%82%a212%e5%b9%b4/",
+  "sanyo_balblair15": "https://sanyo-brands.jp/product/%e3%83%90%e3%83%ab%e3%83%96%e3%83%ac%e3%82%a215%e5%b9%b4/",
+  "sanyo_balblair18": "https://sanyo-brands.jp/product/%e3%83%90%e3%83%ab%e3%83%96%e3%83%ac%e3%82%a218%e5%b9%b4/",
+  "sanyo_balblair25": "https://sanyo-brands.jp/product/%e3%83%90%e3%83%ab%e3%83%96%e3%83%ac%e3%82%a225%e5%b9%b4/",
+  "sanyo_brand": "https://sanyo-brands.jp/brand/%e3%83%90%e3%83%ab%e3%83%96%e3%83%ac%e3%82%a2/",
+  "checked_at": "2026-12-10"
+ },
+ "yahoo": {
+  "700": {
+   "label": "バルブレア 12年（700ml・46%）",
+   "query": "バルブレア 12年／バルブレア12年／balblair 12",
+   "fetched_at": "2026-12-10",
+   "end_date_from": "2026-07-16",
+   "end_date_to": "2026-10-20",
+   "raw_n": 18,
+   "title_filtered_n": 6,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3302,
+   "max": 3920,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:バルブレア|BALBLAIR|Balblair))(?=.*(?<!\\d)12\\s*(?:年|YEARS|years|Years|YO|yo|y\\b))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|トンプソン|Thompson|2011|グレンロセス|ハイランドパーク|スペイバーン|グレンフィディック|、",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

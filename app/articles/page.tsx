@@ -215,6 +215,11 @@ export default function ArticlesIndexPage() {
               { name: "トマーティン レガシー", slug: "tomatin-legacy-teika" },
               { name: "サーデイヴィス", slug: "sirdavis-teika" },
               { name: "マルスウイスキー 信州", slug: "mars-whisky-shinshu-teika" },
+              { name: "バルブレア 12年", slug: "balblair-12-teika" },
+              { name: "ザ・ダブリナー", slug: "the-dubliner-teika" },
+              { name: "トマーティン 18年", slug: "tomatin-18-teika" },
+              { name: "デッド・ラビット", slug: "dead-rabbit-teika" },
+              { name: "グレンロセス 18年", slug: "glenrothes-18-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価
