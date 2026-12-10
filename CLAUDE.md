@@ -1272,3 +1272,8 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip（queue に理由）: グレンロセス 12年（三陽物産の掲載は18年・25年のみ＝朝に確認）。
 - 導線: /articles/ 定価セクションに5本・tomatin-12-teika 表の18年行→18年・tomatin-legacy-teika→18年・ancnoc-12-teika→バルブレア12年。track-record 644記事・3,105URL・解説/総合 134。sitemap 新規5 lastmod 12-10。
 - build（heap8192・共有ロック 04:10〜04:14）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,105）・trust-audit check_page 指摘0・heading-lint 0・ページ固有本文（リンク・FAQ 除く）1,048〜1,239字 → rsync -anvc で deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）。計測 href a8 10,793→10,793。
+
+### 2026-12-10 朝ルーチン: tier2 東京 地元業者表からワンダーレックス行を外す（既定案 A）＋兵庫 バイセル7店を公式で照合
+- ワンダーレックス（12/6 判断待ち A 外す〈推〉→ 12/9 宣言 → 回答なしで 12/10 実行）: wonderrex.jp（/shop/tokyo/・浅草ROX・3G店／竹下通り店の店舗ページ・/sell/takuhai を 12/10 curl）＝都内2店とも「酒」「洋酒」「ウイスキー」の記載0・宅配買取ページにも0 → 東京51リーフ＋prefectures.py から行を削除（`scripts/patch-tier2-tokyo-wonderrex-1210.py`・冪等・2回目0）。東京リーフに件数・N選表記なし＝行のみ。参考: 全社共通の出張買取ページ（/sell/home）と買取品目一覧には「お酒」「洋酒」があるが、都内の出張対応エリアの記載はない。
+- バイセル兵庫（buysell-kaitori.com /area/liquor-hyogo/・店舗検索 API map_list・9店の店舗ページを 12/10 curl）: 営業中7店（神戸市5・明石市1・尼崎市1）・出張は兵庫県全域＝既存行と一致。ラソラ川西店 12/18・イズミヤSC小林店（宝塚）12/19 開店予定と、9店すべての「酒類の買取に関しては20歳以上のお客様のみ対象」、出典・確認日 12/10 を追記（`scripts/patch-tier2-hyogo-buysell-1210.py`）。⚠️12/19 以降は 9店（神戸市5・明石・尼崎・川西・宝塚）へ更新が必要。LIQUORJOY 神戸は判断待ちで触らず。
+- build（heap8192・共有ロック 09:58〜10:02・親の go ファイル後）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,105）→ rsync -anvc の deleting は旧 buildId のみ → フル rsync --delete（--exclude .git/_not-found/functions）→ git status --porcelain のパスだけ add。計測 href a8 5,410→5,410・rentracks 8,978→8,978。source 82b6ff5a9・18116e08e・deploy 6295b9377bd。trust-audit /author/ C3 は否定文＝誤検知・変更なし。
