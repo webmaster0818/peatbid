@@ -1,0 +1,33 @@
+{
+ "slug": "mars-twin-alps-teika",
+ "official": {
+  "hombo_twinalps": "https://www.hombo.co.jp/product/twin-alps/",
+  "hombo_marswhisky": "https://www.hombo.co.jp/item/whisky/marswhisky/",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "750": {
+   "label": "ツインアルプス（750ml・40%）",
+   "query": "ツインアルプス／TWIN ALPS",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-10-11",
+   "end_date_to": "2026-11-24",
+   "raw_n": 22,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 801,
+   "max": 1700,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ツイン\\s*アルプス|TWIN\\s*ALPS|TWINALPS))(?=.*(?:マルス|MARS|本坊))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|キースイッチ|スリー|3\\s*&\\s*7|越百|日置|HHAE|信州|岩井|アウトドア",
+    "ml": [
+     750
+    ]
+   }
+  }
+ }
+}

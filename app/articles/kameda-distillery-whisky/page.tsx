@@ -275,6 +275,7 @@ export default function KamedaDistilleryWhiskyPage() {
               <li><Link href="/articles/saburomaru-gyokuto/" className={linkCls}>三郎丸 玉兎（ぎょくと）の定価と落札額</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>シングルモルトあかしの定価と落札額</Link></li>
               <li><Link href="/articles/gaiaflow-blended-m/" className={linkCls}>ガイアフロー ブレンデッドMの定価と落札額</Link></li>
+              <li><Link href="/articles/shindo-whisky-teika/" className={linkCls}>SHINDO（新道蒸溜所）ウイスキーの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

@@ -246,6 +246,7 @@ export default function ArdbegUnicornsTalePage() {
               <li><Link href="/articles/ardbeg-dolce/" className={linkCls}>アードベッグ ドルチェの定価</Link></li>
               <li><Link href="/articles/ardbeg-spectacular/" className={linkCls}>アードベッグ スペクタキュラーの定価</Link></li>
               <li><Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグの買取価格</Link></li>
+              <li><Link href="/articles/ardbeg-15-teika/" className={linkCls}>アードベッグ 15年（アンソロジー 15年ほか）の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

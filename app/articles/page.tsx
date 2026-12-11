@@ -225,6 +225,11 @@ export default function ArticlesIndexPage() {
               { name: "グレンタレット トリプルウッド", slug: "glenturret-triple-wood-teika" },
               { name: "グレングラント 21年", slug: "glen-grant-21-teika" },
               { name: "SOGAINI", slug: "sogaini-whisky-teika" },
+              { name: "戸河内 MISTY", slug: "togouchi-misty-teika" },
+              { name: "マルス エクストラ", slug: "mars-extra-teika" },
+              { name: "ツインアルプス", slug: "mars-twin-alps-teika" },
+              { name: "アードベッグ 15年", slug: "ardbeg-15-teika" },
+              { name: "SHINDO（新道蒸溜所）", slug: "shindo-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -1,0 +1,33 @@
+{
+ "slug": "togouchi-misty-teika",
+ "official": {
+  "sakurao_misty": "https://www.sakuraobd.co.jp/2024/05/misty/",
+  "sakurao_blended": "https://www.sakuraobd.co.jp/blended/",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "700": {
+   "label": "戸河内 MISTY STILLMAN'S SELECTION（700ml・48%）",
+   "query": "戸河内 MISTY／戸河内 ミスティ",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-08-12",
+   "end_date_to": "2026-10-16",
+   "raw_n": 5,
+   "title_filtered_n": 4,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 65448,
+   "max": 67650,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*戸河内)(?=.*(?:MISTY|ミスティ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|桜尾",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

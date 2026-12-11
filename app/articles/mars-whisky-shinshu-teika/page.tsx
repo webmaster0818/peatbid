@@ -233,6 +233,8 @@ export default function MarsWhiskyShinshuTeikaPage() {
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス駒ヶ岳の買取価格</Link></li>
               <li><Link href="/articles/iwai-tradition-wine-cask/" className={linkCls}>岩井トラディション ワインカスク</Link></li>
               <li><Link href="/articles/sogaini-whisky-teika/" className={linkCls}>SOGAINI（ソガイニ）の定価</Link></li>
+              <li><Link href="/articles/mars-twin-alps-teika/" className={linkCls}>ツインアルプスの定価</Link></li>
+              <li><Link href="/articles/mars-extra-teika/" className={linkCls}>マルス エクストラの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

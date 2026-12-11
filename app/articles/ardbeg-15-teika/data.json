@@ -1,0 +1,57 @@
+{
+ "slug": "ardbeg-15-teika",
+ "official": {
+  "prtimes_anthology15": "https://prtimes.jp/main/html/rd/p/000000819.000006986.html",
+  "prtimes_trudernish": "https://prtimes.jp/main/html/rd/p/000000920.000006986.html",
+  "prtimes_rarecask": "https://prtimes.jp/main/html/rd/p/000000903.000006986.html",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "a15": {
+   "label": "アードベッグ アンソロジー 15年 ベヒルズ・テール（700ml・46%）",
+   "query": "アードベッグ ベヒルズ／アードベッグ アンソロジー 15／アードベッグ 15年",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-11-23",
+   "raw_n": 38,
+   "title_filtered_n": 20,
+   "filtered_n": 18,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 15510,
+   "max": 19030,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アードベッグ|ARDBEG|Ardbeg))(?=.*(?:ベヒルズ|ベイザーズ|アンソロジー.*15年|15年.*アンソロジー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|13年|レアカスク",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "rc": {
+   "label": "アードベッグ レアカスク No.20080（700ml・15年）",
+   "query": "同上",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-08-08",
+   "end_date_to": "2026-09-16",
+   "raw_n": 38,
+   "title_filtered_n": 5,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 113300,
+   "max": 125000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アードベッグ|ARDBEG|Ardbeg))(?=.*(?:レアカスク|Rare\\s*Cask))(?=.*20080)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

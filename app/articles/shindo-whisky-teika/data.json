@@ -1,0 +1,128 @@
+{
+ "slug": "shindo-whisky-teika",
+ "official": {
+  "prtimes_e01": "https://prtimes.jp/main/html/rd/p/000000007.000131349.html",
+  "prtimes_e02": "https://prtimes.jp/main/html/rd/p/000000008.000131349.html",
+  "prtimes_blended": "https://prtimes.jp/main/html/rd/p/000000009.000131349.html",
+  "prtimes_cross": "https://prtimes.jp/main/html/rd/p/000000010.000131349.html",
+  "prtimes_yearend": "https://prtimes.jp/main/html/rd/p/000000012.000131349.html",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "e01": {
+   "label": "SHINDO EXPERIMENTAL 01（700ml・50%）",
+   "query": "SHINDO ウイスキー／新道蒸溜所／SHINDO EXPERIMENTAL",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-19",
+   "end_date_to": "2026-11-08",
+   "raw_n": 152,
+   "title_filtered_n": 18,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6600,
+   "max": 9075,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:EXPERIMENTAL|Experimental|エクスペリメンタル))(?=.*(?<![\\dA-Z])01(?!\\d))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|KAMEDA\\s*85|OHTANI|大谷|阪神|岩田屋|カスクオーナー|CORES|Cores|コアーズ|(?<![\\dA-Z])02(?!\\d)",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "e02": {
+   "label": "SHINDO EXPERIMENTAL 02（700ml・48%）",
+   "query": "同上",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-15",
+   "end_date_to": "2026-12-02",
+   "raw_n": 152,
+   "title_filtered_n": 11,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7975,
+   "max": 8798,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:EXPERIMENTAL|Experimental|エクスペリメンタル))(?=.*(?<![\\dA-Z])02(?!\\d))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|KAMEDA\\s*85|OHTANI|大谷|阪神|岩田屋|カスクオーナー|CORES|Cores|コアーズ|(?<![\\dA-Z])01(?!\\d)",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "bl": {
+   "label": "SHINDO The Blended 2026 - Non Peated（700ml・46%）",
+   "query": "同上",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-10",
+   "raw_n": 152,
+   "title_filtered_n": 19,
+   "filtered_n": 19,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4070,
+   "max": 5940,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:SHINDO|新道))(?=.*(?:ブレンデッド|Blended|BLENDED))(?=.*(?:ノン|Non|NON))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|KAMEDA\\s*85|OHTANI|大谷|阪神|岩田屋|カスクオーナー|Cross|クロス",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "cd": {
+   "label": "SHINDO Cross Distillery 01（700ml・50%）",
+   "query": "同上",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-10-31",
+   "end_date_to": "2026-12-06",
+   "raw_n": 152,
+   "title_filtered_n": 27,
+   "filtered_n": 25,
+   "median": 9898,
+   "q1": 9315,
+   "q3": 10726,
+   "min": 7900,
+   "max": 12661,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:SHINDO|新道))(?=.*(?:Cross\\s*Distillery|クロス\\s*ディスティラリー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|KAMEDA\\s*85|OHTANI|大谷|阪神|岩田屋|カスクオーナー",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "yn": {
+   "label": "SHINDO YEAR-END NOTE 2026（700ml・46%）",
+   "query": "同上",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-11-22",
+   "end_date_to": "2026-11-22",
+   "raw_n": 152,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6930,
+   "max": 6930,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:YEAR-END|イヤーエンド))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|KAMEDA\\s*85|OHTANI|大谷|阪神|岩田屋|カスクオーナー",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

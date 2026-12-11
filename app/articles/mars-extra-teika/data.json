@@ -1,0 +1,33 @@
+{
+ "slug": "mars-extra-teika",
+ "official": {
+  "hombo_extra": "https://www.hombo.co.jp/product/marsextra/",
+  "hombo_marswhisky": "https://www.hombo.co.jp/item/whisky/marswhisky/",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "1800": {
+   "label": "マルス エクストラ（1800ml・37%）",
+   "query": "マルス エクストラ／マルスエクストラ",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-11-23",
+   "end_date_to": "2026-11-23",
+   "raw_n": 2,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2650,
+   "max": 2650,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:マルス|MARS))(?=.*(?:エクストラ|EXTRA))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種",
+    "ml": [
+     1800
+    ]
+   }
+  }
+ }
+}

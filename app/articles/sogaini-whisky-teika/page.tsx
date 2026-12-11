@@ -245,6 +245,7 @@ export default function SogainiWhiskyTeikaPage() {
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>あかし ウイスキーの定価</Link></li>
               <li><Link href="/articles/cutty-sark-prohibition-teika/" className={linkCls}>カティサーク プロヒビションの定価</Link></li>
+              <li><Link href="/articles/togouchi-misty-teika/" className={linkCls}>戸河内 MISTYの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>
