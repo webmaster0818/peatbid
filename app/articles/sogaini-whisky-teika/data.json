@@ -1,0 +1,33 @@
+{
+ "slug": "sogaini-whisky-teika",
+ "official": {
+  "pr_2025": "https://prtimes.jp/main/html/rd/p/000000008.000137214.html",
+  "pr_2026": "https://prtimes.jp/main/html/rd/p/000000017.000137214.html",
+  "checked_at": "2026-12-11"
+ },
+ "yahoo": {
+  "700": {
+   "label": "SOGAINI（700ml・40%）",
+   "query": "SOGAINI／ソガイニ",
+   "fetched_at": "2026-12-11",
+   "end_date_from": "2026-10-07",
+   "end_date_to": "2026-12-05",
+   "raw_n": 46,
+   "title_filtered_n": 8,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 780,
+   "max": 2350,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:SOGAINI|Sogaini|sogaini|ソガイニ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|缶|ハイボール|フロンティア|ディコン|deacon",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

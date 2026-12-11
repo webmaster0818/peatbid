@@ -244,6 +244,7 @@ export default function GlenGrantArboralisTeikaPage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/glen-grant-kaitori/" className={linkCls}>グレングラントの買取相場</Link></li>
               <li><Link href="/articles/glen-grant-arboralis-cask-strength/" className={linkCls}>アルボラリス カスクストレングスの価格と落札額</Link></li>
+              <li><Link href="/articles/glen-grant-21-teika/" className={linkCls}>グレングラント 21年の定価と落札額</Link></li>
               <li><Link href="/articles/glenfiddich-kaitori/" className={linkCls}>グレンフィディックの買取相場</Link></li>
               <li><Link href="/articles/old-parr-teika/" className={linkCls}>オールドパーの定価と落札相場</Link></li>
               <li><Link href="/articles/classic-laddie-teika/" className={linkCls}>ブルックラディ ザ・クラシック・ラディの定価と落札相場</Link></li>

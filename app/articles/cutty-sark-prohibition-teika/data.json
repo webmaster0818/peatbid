@@ -1,0 +1,33 @@
+{
+ "slug": "cutty-sark-prohibition-teika",
+ "official": {
+  "asahi_2023": "https://prtimes.jp/main/html/rd/p/000001022.000016166.html",
+  "sapporo_2015": "https://prtimes.jp/main/html/rd/p/000000011.000012361.html",
+  "checked_at": "2026-12-11"
+ },
+ "yahoo": {
+  "700": {
+   "label": "カティサーク プロヒビション（700ml・50%）",
+   "query": "カティサーク プロヒビション／cutty sark prohibition",
+   "fetched_at": "2026-12-11",
+   "end_date_from": "2026-07-07",
+   "end_date_to": "2026-10-15",
+   "raw_n": 157,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1214,
+   "max": 1442,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:カティ\\s*サーク|CUTTY\\s*SARK|Cutty\\s*Sark|cutty\\s*sark))(?=.*(?:プロヒビション|PROHIBITION|Prohibition|prohibition))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

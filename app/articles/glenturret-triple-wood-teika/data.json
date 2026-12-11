@@ -1,0 +1,35 @@
+{
+ "slug": "glenturret-triple-wood-teika",
+ "official": {
+  "toko_tw": "https://www.toko-t.co.jp/selection/whisky_singlemalt/2pzu4knzryqk/",
+  "toko_12": "https://www.toko-t.co.jp/selection/whisky_singlemalt/cc8q_1aauv/",
+  "toko_15": "https://www.toko-t.co.jp/selection/whisky_singlemalt/bwk-uazd2/",
+  "pr_2025": "https://prtimes.jp/main/html/rd/p/000000077.000145363.html",
+  "checked_at": "2026-12-11"
+ },
+ "yahoo": {
+  "700": {
+   "label": "ザ・グレンタレット トリプルウッド（700ml）",
+   "query": "グレンタレット トリプルウッド／glenturret triple wood／グレンタレット",
+   "fetched_at": "2026-12-11",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-08",
+   "raw_n": 107,
+   "title_filtered_n": 12,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2030,
+   "max": 6000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:タレット|TURRET|Turret|turret))(?=.*(?:トリプル\\s*ウッド|TRIPLE\\s*WOOD|Triple\\s*Wood|triple\\s*wood))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|12年|15年",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

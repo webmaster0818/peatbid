@@ -1,0 +1,37 @@
+{
+ "slug": "glen-grant-21-teika",
+ "official": {
+  "pr_21": "https://prtimes.jp/main/html/rd/p/000000089.000058608.html",
+  "pr_25": "https://prtimes.jp/main/html/rd/p/000000167.000058608.html",
+  "pr_30": "https://prtimes.jp/main/html/rd/p/000000208.000058608.html",
+  "pr_kaitei_2023": "https://prtimes.jp/main/html/rd/p/000000090.000058608.html",
+  "pr_kaitei_2024": "https://prtimes.jp/main/html/rd/p/000000147.000058608.html",
+  "pr_kaitei_2026": "https://prtimes.jp/main/html/rd/p/000000228.000058608.html",
+  "checked_at": "2026-12-11"
+ },
+ "yahoo": {
+  "700": {
+   "label": "グレングラント 21年（700ml・46%）",
+   "query": "グレングラント 21年／グレングラント21年／glen grant 21",
+   "fetched_at": "2026-12-11",
+   "end_date_from": "2026-08-03",
+   "end_date_to": "2026-11-29",
+   "raw_n": 12,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 19380,
+   "max": 27000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グレン\\s*グラント|GLEN\\s*GRANT|Glen\\s*Grant|glen\\s*grant))(?=.*(?<!\\d)21\\s*(?:年|YEARS|years|Years|YO|yo|y\\b))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ゴードン|マクファイル|G&M|ケイデンヘッド|シグナトリー|19[6-9]\\d|200\\d",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

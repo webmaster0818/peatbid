@@ -220,6 +220,11 @@ export default function ArticlesIndexPage() {
               { name: "トマーティン 18年", slug: "tomatin-18-teika" },
               { name: "デッド・ラビット", slug: "dead-rabbit-teika" },
               { name: "グレンロセス 18年", slug: "glenrothes-18-teika" },
+              { name: "グレンスコシア 10年", slug: "glen-scotia-10-teika" },
+              { name: "カティサーク プロヒビション", slug: "cutty-sark-prohibition-teika" },
+              { name: "グレンタレット トリプルウッド", slug: "glenturret-triple-wood-teika" },
+              { name: "グレングラント 21年", slug: "glen-grant-21-teika" },
+              { name: "SOGAINI", slug: "sogaini-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価
