@@ -1,0 +1,129 @@
+{
+ "slug": "mars-the-ya-teika",
+ "official": {
+  "hombo_brand": "https://www.hombo.co.jp/item/whisky/mars-the-ya/",
+  "hombo_ya01": "https://www.hombo.co.jp/product/mars-the-ya-01/",
+  "hombo_ya02": "https://www.hombo.co.jp/product/mars-the-ya-02/",
+  "hombo_ya03": "https://www.hombo.co.jp/product/mars-the-ya-03/",
+  "hombo_ya04": "https://www.hombo.co.jp/product/mars-the-ya-04/",
+  "hombo_ya05": "https://www.hombo.co.jp/product/mars-the-ya-05/",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "n01": {
+   "label": "MARS The Y.A. #01（700ml・52%）",
+   "query": "MARS The Y.A.／マルス Y.A.／マルス ワイエー",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-25",
+   "end_date_to": "2026-11-27",
+   "raw_n": 83,
+   "title_filtered_n": 9,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7313,
+   "max": 11800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:Y\\s*[\\.．]\\s*A|Ｙ\\s*[\\.．]\\s*Ａ|ワイエー))(?=.*(?:マルス|MARS|本坊|屋久島))(?=.*(?:[#＃♯]\\s*0?1(?!\\d)))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|after\\s*the\\s*rain|After|土屋|記念ボトル|駒ヶ岳|駒ケ岳|Starry|IPA|津貫\\s*(?:THE|シングル)|(?:[#＃♯]\\s*0?2(?!\\d))|(?:[#＃♯]\\s*0?3(?!\\d))|(?:[#＃♯]\\s*0?4(?!\\d))|(?:[#＃♯]\\s*0?5(?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "n02": {
+   "label": "MARS The Y.A. #02（700ml・49%）",
+   "query": "MARS The Y.A.／マルス Y.A.／マルス ワイエー",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-07-06",
+   "end_date_to": "2026-11-08",
+   "raw_n": 83,
+   "title_filtered_n": 8,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5000,
+   "max": 8525,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:Y\\s*[\\.．]\\s*A|Ｙ\\s*[\\.．]\\s*Ａ|ワイエー))(?=.*(?:マルス|MARS|本坊|屋久島))(?=.*(?:[#＃♯]\\s*0?2(?!\\d)))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|after\\s*the\\s*rain|After|土屋|記念ボトル|駒ヶ岳|駒ケ岳|Starry|IPA|津貫\\s*(?:THE|シングル)|(?:[#＃♯]\\s*0?1(?!\\d))|(?:[#＃♯]\\s*0?3(?!\\d))|(?:[#＃♯]\\s*0?4(?!\\d))|(?:[#＃♯]\\s*0?5(?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "n03": {
+   "label": "MARS The Y.A. #03（700ml・51%）",
+   "query": "MARS The Y.A.／マルス Y.A.／マルス ワイエー",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-07-06",
+   "end_date_to": "2026-12-09",
+   "raw_n": 83,
+   "title_filtered_n": 16,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6601,
+   "max": 8800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:Y\\s*[\\.．]\\s*A|Ｙ\\s*[\\.．]\\s*Ａ|ワイエー))(?=.*(?:マルス|MARS|本坊|屋久島))(?=.*(?:[#＃♯]\\s*0?3(?!\\d)))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|after\\s*the\\s*rain|After|土屋|記念ボトル|駒ヶ岳|駒ケ岳|Starry|IPA|津貫\\s*(?:THE|シングル)|(?:[#＃♯]\\s*0?1(?!\\d))|(?:[#＃♯]\\s*0?2(?!\\d))|(?:[#＃♯]\\s*0?4(?!\\d))|(?:[#＃♯]\\s*0?5(?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "n04": {
+   "label": "MARS The Y.A. #04（700ml・50%）",
+   "query": "MARS The Y.A.／マルス Y.A.／マルス ワイエー",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-29",
+   "end_date_to": "2026-11-29",
+   "raw_n": 83,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4400,
+   "max": 9600,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:Y\\s*[\\.．]\\s*A|Ｙ\\s*[\\.．]\\s*Ａ|ワイエー))(?=.*(?:マルス|MARS|本坊|屋久島))(?=.*(?:[#＃♯]\\s*0?4(?!\\d)))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|after\\s*the\\s*rain|After|土屋|記念ボトル|駒ヶ岳|駒ケ岳|Starry|IPA|津貫\\s*(?:THE|シングル)|(?:[#＃♯]\\s*0?1(?!\\d))|(?:[#＃♯]\\s*0?2(?!\\d))|(?:[#＃♯]\\s*0?3(?!\\d))|(?:[#＃♯]\\s*0?5(?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "n05": {
+   "label": "MARS The Y.A. #05（700ml・49%）",
+   "query": "MARS The Y.A.／マルス Y.A.／マルス ワイエー",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-18",
+   "end_date_to": "2026-10-28",
+   "raw_n": 83,
+   "title_filtered_n": 23,
+   "filtered_n": 23,
+   "median": 8400,
+   "q1": 7698,
+   "q3": 8690,
+   "min": 6985,
+   "max": 10000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:Y\\s*[\\.．]\\s*A|Ｙ\\s*[\\.．]\\s*Ａ|ワイエー))(?=.*(?:マルス|MARS|本坊|屋久島))(?=.*(?:[#＃♯]\\s*0?5(?!\\d)))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|after\\s*the\\s*rain|After|土屋|記念ボトル|駒ヶ岳|駒ケ岳|Starry|IPA|津貫\\s*(?:THE|シングル)|(?:[#＃♯]\\s*0?1(?!\\d))|(?:[#＃♯]\\s*0?2(?!\\d))|(?:[#＃♯]\\s*0?3(?!\\d))|(?:[#＃♯]\\s*0?4(?!\\d))",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

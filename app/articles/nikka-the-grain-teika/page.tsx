@@ -247,6 +247,7 @@ export default function NikkaTheGrainTeikaPage() {
               <li><Link href="/articles/yoichi-aromatic-yeast/" className={linkCls}>余市 アロマティックイーストの定価</Link></li>
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価</Link></li>
               <li><Link href="/articles/the-nikka-limited-2025/" className={linkCls}>ザ・ニッカ リミテッド 2025</Link></li>
+              <li><Link href="/articles/hinomaru-whisky-hitachino-teika/" className={linkCls}>日の丸ウイスキー 常陸野の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

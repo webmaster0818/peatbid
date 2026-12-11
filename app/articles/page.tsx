@@ -230,6 +230,11 @@ export default function ArticlesIndexPage() {
               { name: "ツインアルプス", slug: "mars-twin-alps-teika" },
               { name: "アードベッグ 15年", slug: "ardbeg-15-teika" },
               { name: "SHINDO（新道蒸溜所）", slug: "shindo-whisky-teika" },
+              { name: "MARS The Y.A.", slug: "mars-the-ya-teika" },
+              { name: "山鹿ザ・ファースト", slug: "yamaga-the-first-teika" },
+              { name: "山鹿ピーテッド", slug: "yamaga-peated-teika" },
+              { name: "ワイルドターキー アーカイブズ", slug: "wild-turkey-archives-teika" },
+              { name: "日の丸ウイスキー 常陸野", slug: "hinomaru-whisky-hitachino-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -263,6 +263,7 @@ export default function WildTurkeyMastersKeepPage() {
               <li><Link href="/articles/wild-turkey-kaitori/" className={linkCls}>ワイルドターキーの買取価格</Link></li>
               <li><Link href="/articles/wild-turkey-highball-can/" className={linkCls}>ワイルドターキー ハイボール缶の価格</Link></li>
               <li><Link href="/articles/buffalo-trace-teika/" className={linkCls}>バッファロートレースの定価</Link></li>
+              <li><Link href="/articles/wild-turkey-archives-teika/" className={linkCls}>ワイルドターキー アーカイブズ ゴールドフォイル エディションの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

@@ -1,0 +1,35 @@
+{
+ "slug": "hinomaru-whisky-hitachino-teika",
+ "official": {
+  "kiuchi_2027": "https://kiuchibrewery.co.jp/news/2026-11-05/",
+  "kiuchi_2026_rerelease": "https://kiuchibrewery.co.jp/news/2026-06-30/",
+  "kiuchi_2026_pdf": "https://kodawari.cc/img/news/20251105/20251105_1.pdf",
+  "kiuchi_lsc2025_pdf": "https://kodawari.cc/img/news/20250428/release.pdf",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "sh": {
+   "label": "日の丸ウイスキー 常陸野 シェリーカスク（700ml・48%）",
+   "query": "日の丸ウイスキー 常陸野／日の丸 常陸野／日の丸ウイスキー",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-18",
+   "end_date_to": "2026-07-18",
+   "raw_n": 88,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8800,
+   "max": 13000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*常陸野)(?=.*(?:シェリー|SHERRY|Sherry))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|さくら|サクラ|チェリー|CHERRY",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

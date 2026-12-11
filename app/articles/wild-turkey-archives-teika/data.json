@@ -1,0 +1,34 @@
+{
+ "slug": "wild-turkey-archives-teika",
+ "official": {
+  "prtimes_archives": "https://prtimes.jp/main/html/rd/p/000000233.000058608.html",
+  "prtimes_generations": "https://prtimes.jp/main/html/rd/p/000000138.000058608.html",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "gf": {
+   "label": "ワイルドターキー アーカイブズ ゴールドフォイル エディション（750ml・60%）",
+   "query": "ワイルドターキー アーカイブズ／ワイルドターキー ゴールドフォイル",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-07-06",
+   "end_date_to": "2026-12-08",
+   "raw_n": 164,
+   "title_filtered_n": 163,
+   "filtered_n": 147,
+   "median": 84000,
+   "q1": 80500,
+   "q3": 85470,
+   "min": 74690,
+   "max": 98500,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:ワイルド\\s*ターキー|WILD\\s*TURKEY|Wild\\s*Turkey))(?=.*(?:ゴールド\\s*フォイル|Gold\\s*Foil|GOLD\\s*FOIL))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ジェネレーション|マスターズ\\s*キープ|レアブリード|ラッセル|101|8年|12年(?!.*アーカイブ)",
+    "ml": [
+     750,
+     700
+    ]
+   }
+  }
+ }
+}

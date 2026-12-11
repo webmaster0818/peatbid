@@ -1,0 +1,34 @@
+{
+ "slug": "yamaga-peated-teika",
+ "official": {
+  "prtimes_first": "https://prtimes.jp/main/html/rd/p/000000002.000162423.html",
+  "prtimes_peated": "https://prtimes.jp/main/html/rd/p/000000013.000162423.html",
+  "prtimes_2026": "https://prtimes.jp/main/html/rd/p/000000014.000162423.html",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "peated": {
+   "label": "山鹿ピーテッド 2026 Edition（700ml・55%）",
+   "query": "山鹿 ピーテッド／山鹿 ウイスキー／山鹿蒸溜所",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-07-03",
+   "end_date_to": "2026-12-02",
+   "raw_n": 83,
+   "title_filtered_n": 30,
+   "filtered_n": 29,
+   "median": 9075,
+   "q1": 7756,
+   "q3": 9988,
+   "min": 5500,
+   "max": 11000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:山鹿|YAMAGA))(?=.*(?:ピーテッド|Peated|PEATED))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|山崎|マッカラン|ニューボーン|NEW\\s*BORN|ニューポット|375|ファースト|First|FIRST",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

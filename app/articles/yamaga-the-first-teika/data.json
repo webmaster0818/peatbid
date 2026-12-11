@@ -1,0 +1,34 @@
+{
+ "slug": "yamaga-the-first-teika",
+ "official": {
+  "prtimes_first": "https://prtimes.jp/main/html/rd/p/000000002.000162423.html",
+  "prtimes_peated": "https://prtimes.jp/main/html/rd/p/000000013.000162423.html",
+  "prtimes_2026": "https://prtimes.jp/main/html/rd/p/000000014.000162423.html",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "first": {
+   "label": "山鹿ザ・ファースト（700ml・58%）",
+   "query": "山鹿 ファースト／山鹿 ウイスキー／山鹿蒸溜所",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-12-09",
+   "raw_n": 83,
+   "title_filtered_n": 14,
+   "filtered_n": 13,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12100,
+   "max": 25000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:山鹿|YAMAGA))(?=.*(?:ファースト|First|FIRST))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|山崎|マッカラン|ニューボーン|NEW\\s*BORN|ニューポット|375|ピーテッド|Peated|PEATED",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

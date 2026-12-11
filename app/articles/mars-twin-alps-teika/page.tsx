@@ -234,6 +234,7 @@ export default function MarsTwinAlpsTeikaPage() {
               <li><Link href="/articles/mars-whisky-shinshu-teika/" className={linkCls}>マルスウイスキー 信州の定価</Link></li>
               <li><Link href="/articles/mars-extra-teika/" className={linkCls}>マルス エクストラの定価</Link></li>
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス駒ヶ岳の買取価格</Link></li>
+              <li><Link href="/articles/mars-the-ya-teika/" className={linkCls}>MARS The Y.A.（屋久島熟成）の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>
