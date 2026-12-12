@@ -1,0 +1,202 @@
+{
+ "slug": "tsunuki-whisky-teika",
+ "official": {
+  "brand": "https://www.hombo.co.jp/item/whisky/tsunuki/",
+  "p2026": "https://www.hombo.co.jp/product/mars-singlemalt-tsunuki-2026-edition/",
+  "p2025": "https://www.hombo.co.jp/product/mars-singlemalt-tsunuki-2025-edition/",
+  "p2024": "https://www.hombo.co.jp/product/mars-singlemalt-tsuniki-2024-edition/",
+  "p2023": "https://www.hombo.co.jp/product/mars-singlemalt-tsuniki-2023-edition/",
+  "p2022": "https://www.hombo.co.jp/product/mars-singlemalt-tsuniki-2022-edition/",
+  "pfirst": "https://www.hombo.co.jp/product/mars-singlemalt-tsuniki-the-first/",
+  "ppeated": "https://www.hombo.co.jp/product/mars-singlemalt-tsuniki-peated/",
+  "part04": "https://www.hombo.co.jp/product/mars-singlemalt-tsunuki-minami-satsuma-art-collection-04/",
+  "pt121": "https://www.hombo.co.jp/product/mars-singlecask-tsunuki-aged6-cask-t121/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "e2022": {
+   "label": "シングルモルト津貫 2022 エディション（700ml）",
+   "query": "シングルモルト津貫／津貫 ウイスキー／津貫 エディション",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-05",
+   "end_date_to": "2026-12-07",
+   "raw_n": 311,
+   "title_filtered_n": 24,
+   "filtered_n": 24,
+   "median": 5912,
+   "q1": 5291,
+   "q3": 6500,
+   "min": 4610,
+   "max": 7700,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?<!\\d)2022(?!\\d))(?=.*(?:エディション|EDITION|Edition))(?!.*20\\d\\d\\s*[-－〜~]\\s*20\\d\\d)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|2019|2020|2021|2023|2024|2025|2026|2027",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "e2023": {
+   "label": "シングルモルト津貫 2023 エディション（700ml）",
+   "query": "シングルモルト津貫／津貫 ウイスキー／津貫 エディション",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-05",
+   "end_date_to": "2026-12-12",
+   "raw_n": 311,
+   "title_filtered_n": 26,
+   "filtered_n": 22,
+   "median": 6050,
+   "q1": 5883,
+   "q3": 6323,
+   "min": 5060,
+   "max": 6873,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?<!\\d)2023(?!\\d))(?=.*(?:エディション|EDITION|Edition))(?!.*20\\d\\d\\s*[-－〜~]\\s*20\\d\\d)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|2019|2020|2021|2022|2024|2025|2026|2027",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "e2024": {
+   "label": "シングルモルト津貫 2024 エディション（700ml）",
+   "query": "シングルモルト津貫／津貫 ウイスキー／津貫 エディション",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-05",
+   "end_date_to": "2026-12-11",
+   "raw_n": 311,
+   "title_filtered_n": 38,
+   "filtered_n": 33,
+   "median": 5995,
+   "q1": 5610,
+   "q3": 6094,
+   "min": 4802,
+   "max": 6930,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?<!\\d)2024(?!\\d))(?=.*(?:エディション|EDITION|Edition))(?!.*20\\d\\d\\s*[-－〜~]\\s*20\\d\\d)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|2019|2020|2021|2022|2023|2025|2026|2027",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "e2025": {
+   "label": "シングルモルト津貫 2025 エディション（700ml）",
+   "query": "シングルモルト津貫／津貫 ウイスキー／津貫 エディション",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-06",
+   "end_date_to": "2026-12-12",
+   "raw_n": 311,
+   "title_filtered_n": 26,
+   "filtered_n": 26,
+   "median": 6407,
+   "q1": 5940,
+   "q3": 7000,
+   "min": 4948,
+   "max": 8000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?<!\\d)2025(?!\\d))(?=.*(?:エディション|EDITION|Edition))(?!.*20\\d\\d\\s*[-－〜~]\\s*20\\d\\d)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|2019|2020|2021|2022|2023|2024|2026|2027",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "e2026": {
+   "label": "シングルモルト津貫 2026 エディション（700ml）",
+   "query": "シングルモルト津貫／津貫 ウイスキー／津貫 エディション",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-08",
+   "end_date_to": "2026-12-09",
+   "raw_n": 311,
+   "title_filtered_n": 18,
+   "filtered_n": 18,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5116,
+   "max": 7000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?<!\\d)2026(?!\\d))(?=.*(?:エディション|EDITION|Edition))(?!.*20\\d\\d\\s*[-－〜~]\\s*20\\d\\d)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|2019|2020|2021|2022|2023|2024|2025|2027",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "first": {
+   "label": "シングルモルト津貫 THE FIRST（700ml・59%）",
+   "query": "津貫 THE FIRST",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-09",
+   "raw_n": 311,
+   "title_filtered_n": 9,
+   "filtered_n": 9,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12031,
+   "max": 17800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?:FIRST|First|ファースト))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|エディション|EDITION|Edition|PEATED|ピーテッド",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "peated": {
+   "label": "シングルモルト津貫 PEATED（700ml・50%）",
+   "query": "津貫 PEATED",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-22",
+   "end_date_to": "2026-12-08",
+   "raw_n": 311,
+   "title_filtered_n": 15,
+   "filtered_n": 15,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8275,
+   "max": 19250,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?:PEATED|Peated|ピーテッド))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|はえ|HHAE|ウイスキートーク|SAKAZ|アート|Art|ART|駒ヶ岳|嘉之助|厚岸|カムイ|屋久島|シングル\\s*カスク|ベビー|ミニ|カスク\\s*ストレングス|周年|Anniversary|ANNIVERSARY|寶常|宝常|ダブルカスク|デュオ|DUO|エディション|EDITION|Edition|FIRST|ファースト|ヘビ|HEAVILY|Heavily",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "art04": {
+   "label": "シングルモルト津貫 Minami-satsuma Art Collection #04（700ml・49%）",
+   "query": "津貫 ウイスキー／シングルモルト津貫",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-09-12",
+   "end_date_to": "2026-12-12",
+   "raw_n": 311,
+   "title_filtered_n": 9,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 18000,
+   "max": 18000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:津貫|TSUNUKI|Tsunuki))(?=.*(?:Art|ART|アート))(?=.*(?:04|＃4|#4|No\\.?\\s*4|４))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|屋久島|#0?[1-35-9](?!\\d)|＃0?[1-35-9](?!\\d)",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

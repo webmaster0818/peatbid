@@ -1,0 +1,33 @@
+{
+ "slug": "nagahama-fifth-batch-teika",
+ "official": {
+  "news_fifth": "https://www.romanbeer.com/news/20241224_id1780/",
+  "item_singlemalt": "https://www.romanbeer.com/item/singlemalt/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "fifth": {
+   "label": "シングルモルト長濱 ザ・フィフス バッチ（500ml・50%）",
+   "query": "長濱 フィフス／長濱 FIFTH／長濱 ザ・フィフス",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-11-05",
+   "raw_n": 14,
+   "title_filtered_n": 10,
+   "filtered_n": 10,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7425,
+   "max": 15500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:長濱|NAGAHAMA|Nagahama))(?=.*(?:フィフス|FIFTH|Fifth))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|Mont|モンペラ|SIXTH|シックス|SEVENTH",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

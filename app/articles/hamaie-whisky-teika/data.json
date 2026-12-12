@@ -1,0 +1,33 @@
+{
+ "slug": "hamaie-whisky-teika",
+ "official": {
+  "news_hamaie": "https://www.romanbeer.com/news/20241224_id1786/",
+  "item_artists": "https://www.romanbeer.com/item/artists/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "hm": {
+   "label": "ジャパニーズ コメディアン ウイスキー 濱家 ワールドモルト（700ml・47%）",
+   "query": "濱家 ウイスキー／濱家 ワールドモルト／コメディアン ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-03",
+   "end_date_to": "2026-09-27",
+   "raw_n": 4,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3850,
+   "max": 9700,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:濱家|HAMAIE))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

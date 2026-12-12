@@ -235,6 +235,7 @@ export default function MaltDuoTsunukiAkkeshiPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/akkeshi-kaitori/" className={linkCls}>厚岸の買取相場</Link></li>
+              <li><Link href="/articles/tsunuki-whisky-teika/" className={linkCls}>津貫 ウイスキーの定価</Link></li>
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>駒ヶ岳の買取相場</Link></li>
               <li><Link href="/articles/chichibu-the-first-kaitori/" className={linkCls}>秩父 ザ・ファーストの買取相場</Link></li>
               <li><Link href="/articles/iwai-tradition-wine-cask/" className={linkCls}>岩井トラディション ワインカスクフィニッシュの定価</Link></li>

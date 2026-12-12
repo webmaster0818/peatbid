@@ -1,0 +1,33 @@
+{
+ "slug": "nagahama-rum-cask-teika",
+ "official": {
+  "news_rum": "https://www.romanbeer.com/news/20250318_id1958/",
+  "item_singlemalt": "https://www.romanbeer.com/item/singlemalt/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "rum": {
+   "label": "シングルモルト長濱 ラムカスク カスクストレングス バッチ2524（500ml・57.1%）",
+   "query": "長濱 ラムカスク／長濱 ラム カスク／NAGAHAMA RUM CASK",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-11-22",
+   "end_date_to": "2026-11-22",
+   "raw_n": 150,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 10479,
+   "max": 10479,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:長濱|NAGAHAMA|Nagahama))(?=.*(?:ラム\\s*カスク|RUM\\s*CASK|Rum\\s*Cask))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

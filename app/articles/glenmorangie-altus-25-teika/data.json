@@ -1,0 +1,33 @@
+{
+ "slug": "glenmorangie-altus-25-teika",
+ "official": {
+  "prtimes_altus": "https://prtimes.jp/main/html/rd/p/000000852.000006986.html",
+  "prtimes_30": "https://prtimes.jp/main/html/rd/p/000000913.000006986.html",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "altus": {
+   "label": "グレンモーレンジィ アルタス 25年（700ml・43%）",
+   "query": "グレンモーレンジ アルタス／グレンモーレンジ 25年／glenmorangie altus",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-20",
+   "end_date_to": "2026-08-20",
+   "raw_n": 3,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 81400,
+   "max": 81400,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アルタス|ALTUS|Altus))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

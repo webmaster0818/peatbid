@@ -231,6 +231,7 @@ export default function Glenmorangie30TeikaPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/glenmorangie-original-12/" className={linkCls}>グレンモーレンジ 12年の定価</Link></li>
+              <li><Link href="/articles/glenmorangie-altus-25-teika/" className={linkCls}>グレンモーレンジィ アルタス 25年の定価</Link></li>
               <li><Link href="/articles/glenmorangie-kaitori/" className={linkCls}>グレンモーレンジ買取価格</Link></li>
               <li><Link href="/articles/ardbeg-15-teika/" className={linkCls}>アードベッグ 15年の定価</Link></li>
               <li><Link href="/articles/glenrothes-15-teika/" className={linkCls}>グレンロセス 15年の定価</Link></li>

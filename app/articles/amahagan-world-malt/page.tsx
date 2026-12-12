@@ -286,6 +286,8 @@ export default function AmahaganWorldMaltPage() {
               <li><Link href="/articles/tiger-mask-whisky/" className={linkCls}>タイガーマスク ウイスキーの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
               <li><Link href="/articles/nagahama-inazuma/" className={linkCls}>長濱 INAZUMA（イナズマ）の定価と落札額</Link></li>
+              <li><Link href="/articles/nagahama-fifth-batch-teika/" className={linkCls}>長濱 ザ・フィフス バッチの定価</Link></li>
+              <li><Link href="/articles/hamaie-whisky-teika/" className={linkCls}>濱家 ウイスキー（ジャパニーズ コメディアン ウイスキー）の定価</Link></li>
             </ul>
           </div>
         </article>

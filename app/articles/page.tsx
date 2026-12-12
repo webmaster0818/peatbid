@@ -240,6 +240,11 @@ export default function ArticlesIndexPage() {
               { name: "ハイウエスト バーボン", slug: "high-west-bourbon-teika" },
               { name: "グレンモーレンジィ 30年", slug: "glenmorangie-30-teika" },
               { name: "マルス モルテージ（越百）", slug: "mars-maltage-cosmo-teika" },
+              { name: "長濱 ラムカスク", slug: "nagahama-rum-cask-teika" },
+              { name: "長濱 ザ・フィフス バッチ", slug: "nagahama-fifth-batch-teika" },
+              { name: "グレンモーレンジィ アルタス 25年", slug: "glenmorangie-altus-25-teika" },
+              { name: "津貫 ウイスキー", slug: "tsunuki-whisky-teika" },
+              { name: "濱家 ウイスキー", slug: "hamaie-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価
