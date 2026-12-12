@@ -236,6 +236,7 @@ export default function HinomaruWhiskyHitachinoTeikaPage() {
               <li><Link href="/articles/nikka-the-grain-teika/" className={linkCls}>ニッカ ザ・グレーンの定価</Link></li>
               <li><Link href="/articles/yamaga-the-first-teika/" className={linkCls}>山鹿ザ・ファーストの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/hinomaru-whisky-kome-teika/" className={linkCls}>日の丸ウイスキー KOMEの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>
           </div>

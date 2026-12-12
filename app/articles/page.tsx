@@ -235,6 +235,11 @@ export default function ArticlesIndexPage() {
               { name: "山鹿ピーテッド", slug: "yamaga-peated-teika" },
               { name: "ワイルドターキー アーカイブズ", slug: "wild-turkey-archives-teika" },
               { name: "日の丸ウイスキー 常陸野", slug: "hinomaru-whisky-hitachino-teika" },
+              { name: "日の丸ウイスキー KOME", slug: "hinomaru-whisky-kome-teika" },
+              { name: "グレンロセス 15年", slug: "glenrothes-15-teika" },
+              { name: "ハイウエスト バーボン", slug: "high-west-bourbon-teika" },
+              { name: "グレンモーレンジィ 30年", slug: "glenmorangie-30-teika" },
+              { name: "マルス モルテージ（越百）", slug: "mars-maltage-cosmo-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

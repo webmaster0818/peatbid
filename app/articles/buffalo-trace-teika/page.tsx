@@ -256,6 +256,7 @@ export default function BuffaloTraceTeikaPage() {
               <li><Link href="/articles/jack-daniels-kaitori/" className={linkCls}>ジャックダニエルの買取価格</Link></li>
               <li><Link href="/articles/wild-turkey-highball-can/" className={linkCls}>ワイルドターキー ハイボール缶の定価</Link></li>
               <li><Link href="/articles/wild-turkey-masters-keep/" className={linkCls}>ワイルドターキー マスターズキープの定価</Link></li>
+              <li><Link href="/articles/high-west-bourbon-teika/" className={linkCls}>ハイウエスト バーボンの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
               <li><Link href="/articles/sirdavis-teika/" className={linkCls}>サーデイヴィスの定価と落札額</Link></li>
             </ul>

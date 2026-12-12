@@ -1,0 +1,33 @@
+{
+ "slug": "glenmorangie-30-teika",
+ "official": {
+  "prtimes_30": "https://prtimes.jp/main/html/rd/p/000000913.000006986.html",
+  "mhd_2024_0724": "https://prtimes.jp/main/html/rd/p/000000723.000006986.html",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "30": {
+   "label": "グレンモーレンジィ 30年（700ml・43%）",
+   "query": "グレンモーレンジ 30年／グレンモーレンジィ 30／glenmorangie 30",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-09-13",
+   "end_date_to": "2026-11-04",
+   "raw_n": 10,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 146311,
+   "max": 155320,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グレンモーレンジ|GLENMORANGIE|Glenmorangie))(?=.*(?<!\\d)30\\s*(?:年|Y|y|歳))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|オロロソ|OLOROSO|Oloroso|マラガ|MALAGA|Malaga|44\\.3",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

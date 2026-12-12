@@ -1,0 +1,35 @@
+{
+ "slug": "glenrothes-15-teika",
+ "official": {
+  "prtimes_15": "https://prtimes.jp/main/html/rd/p/000000009.000171077.html",
+  "sanyo_glenrothes18": "https://sanyo-brands.jp/product/%e3%82%b0%e3%83%ac%e3%83%b3%e3%83%ad%e3%82%bb%e3%82%b9%e3%80%8018%e5%b9%b4/",
+  "sanyo_glenrothes25": "https://sanyo-brands.jp/product/%e3%82%b0%e3%83%ac%e3%83%b3%e3%83%ad%e3%82%bb%e3%82%b925%e5%b9%b4/",
+  "sanyo_brand": "https://sanyo-brands.jp/brand/%e3%82%b0%e3%83%ac%e3%83%b3%e3%83%ad%e3%82%bb%e3%82%b9%e8%92%b8%e6%ba%9c%e6%89%80/",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "15": {
+   "label": "グレンロセス 15年（700ml・43%）",
+   "query": "グレンロセス 15／グレンロセス15／glenrothes 15",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-10-30",
+   "end_date_to": "2026-10-30",
+   "raw_n": 3,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 9685,
+   "max": 9685,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グレンロセス|GLENROTHES|Glenrothes))(?=.*(?<!\\d)15(?!\\d))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ボトラーズ|カスク\\s*ストレングス|DRAM|シングル\\s*カスク|1\\d{3}|20\\d\\d",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "mars-maltage-cosmo-teika",
+ "official": {
+  "hombo_cosmo": "https://www.hombo.co.jp/product/marsmaltage-cosmo/",
+  "hombo_3plus25": "https://www.hombo.co.jp/product/marsmaltage-3plus25/",
+  "hombo_brand": "https://www.hombo.co.jp/item/whisky/mars-maltage/",
+  "hombo_wine2023": "https://www.hombo.co.jp/product/marsmaltage-cosmo-wine-cask-finish-2023/",
+  "checked_at": "2026-12-12"
+ },
+ "yahoo": {
+  "cosmo": {
+   "label": "マルスモルテージ越百 モルトセレクション（700ml・43%）",
+   "query": "マルスモルテージ／マルス モルテージ／越百／mars maltage",
+   "fetched_at": "2026-12-12",
+   "end_date_from": "2026-06-16",
+   "end_date_to": "2026-12-11",
+   "raw_n": 157,
+   "title_filtered_n": 58,
+   "filtered_n": 56,
+   "median": 2343,
+   "q1": 1980,
+   "q3": 2750,
+   "min": 918,
+   "max": 3900,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:越百|COSMO|Cosmo|コスモ))(?=.*(?:マルス|MARS|Mars|モルテージ|MALTAGE))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ワイン|WINE|Wine|コーヒー|COFFEE|マンサニージャ|MANZANILLA|カスク\\s*フィニッシュ|FINISH|Finish|ミニ|ニッカ|フロンティア",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

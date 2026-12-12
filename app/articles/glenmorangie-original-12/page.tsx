@@ -244,6 +244,7 @@ export default function GlenmorangieOriginal12Page() {
               <li><Link href="/articles/glenmorangie-kaitori/" className={linkCls}>グレンモーレンジの買取価格（ラサンタ・キンタルバン・18年）</Link></li>
               <li><Link href="/articles/glenmorangie-harrison-ford/" className={linkCls}>グレンモーレンジィ ハリソン・フォードの定価と落札額</Link></li>
               <li><Link href="/articles/glenmorangie-signet-kaitori/" className={linkCls}>グレンモーレンジ シグネットの買取相場</Link></li>
+              <li><Link href="/articles/glenmorangie-30-teika/" className={linkCls}>グレンモーレンジィ 30年の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
               <li><Link href="/articles/whisky-sell-guide/" className={linkCls}>ウイスキーの売り方ガイド</Link></li>
             </ul>
