@@ -1,0 +1,81 @@
+{
+ "slug": "amahanyan-teika",
+ "official": {
+  "news_mizu": "https://www.romanbeer.com/news/20261006_id2986/",
+  "news_sakura": "https://www.romanbeer.com/news/20250828_id2317/",
+  "news_resale": "https://www.romanbeer.com/news/20251006_id2401/",
+  "item_others": "https://www.romanbeer.com/item/others/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "mizu": {
+   "label": "アマハニャン ミズナラカスクブレンド（200ml・47%）",
+   "query": "アマハニャン／ひこにゃん ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-10-11",
+   "end_date_to": "2026-12-01",
+   "raw_n": 34,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3980,
+   "max": 7500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アマハニャン|ｱﾏﾊﾆｬﾝ))(?=.*ミズナラ)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|おまとめ|福袋|各種|[２-９]\\s*本|及び|SNOW|ハンドフィル|ﾊﾝﾄﾞﾌｨﾙ|シェリー",
+    "ml": [
+     200
+    ]
+   }
+  },
+  "sherry": {
+   "label": "アマハニャン シェリー＆サクラカスクブレンド（47%）",
+   "query": "アマハニャン／アマハニャン 桜",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-29",
+   "end_date_to": "2026-11-12",
+   "raw_n": 34,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2200,
+   "max": 4050,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アマハニャン|ｱﾏﾊﾆｬﾝ))(?=.*シェリー)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|おまとめ|福袋|各種|[２-９]\\s*本|及び|SNOW|ハンドフィル|ﾊﾝﾄﾞﾌｨﾙ|ミズナラ|(?<!シェリー＆)(?<!シェリー&)桜カスク",
+    "ml": [
+     200
+    ]
+   }
+  },
+  "sakura": {
+   "label": "アマハニャン 桜カスクブレンド（200ml・47%）",
+   "query": "アマハニャン／アマハニャン 桜",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-24",
+   "end_date_to": "2026-07-24",
+   "raw_n": 34,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3300,
+   "max": 3300,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:アマハニャン|ｱﾏﾊﾆｬﾝ))(?=.*(?:桜|サクラ|SAKURA))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|おまとめ|福袋|各種|[２-９]\\s*本|及び|SNOW|ハンドフィル|ﾊﾝﾄﾞﾌｨﾙ|シェリー|ミズナラ|第[一二1２2]",
+    "ml": [
+     200
+    ]
+   }
+  }
+ }
+}

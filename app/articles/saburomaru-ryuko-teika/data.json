@@ -1,0 +1,56 @@
+{
+ "slug": "saburomaru-ryuko-teika",
+ "official": {
+  "pr_ryuko": "https://prtimes.jp/main/html/rd/p/000000186.000031708.html",
+  "pr_k01": "https://kyodonewsprwire.jp/release/202606110688",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "ryuko": {
+   "label": "三郎丸 龍虎 ～DOUBLE DISTILLERY～ SABUROMARU×KANOSUKE（700ml・50%）",
+   "query": "三郎丸 龍虎／龍虎 ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-12-06",
+   "raw_n": 131,
+   "title_filtered_n": 54,
+   "filtered_n": 53,
+   "median": 25800,
+   "q1": 22000,
+   "q3": 28000,
+   "min": 16014,
+   "max": 35000,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:龍虎|DOUBLE\\s*DISTILLERY|ダブル\\s*ディスティラリー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|おまとめ|福袋|各種|[２-９]\\s*本|及び|SNOW|ハンドフィル|ﾊﾝﾄﾞﾌｨﾙ|コラボレーション\\s*(?:シリーズ\\s*)?0?1|COLLABORATION\\s*SERIES|コラボ01",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "k01": {
+   "label": "嘉之助コラボレーションシリーズ01 KANOSUKE×SABUROMARU（700ml・50%）",
+   "query": "SABUROMARU KANOSUKE／嘉之助 三郎丸",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-02",
+   "raw_n": 131,
+   "title_filtered_n": 50,
+   "filtered_n": 49,
+   "median": 15999,
+   "q1": 13750,
+   "q3": 18216,
+   "min": 9350,
+   "max": 24200,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:嘉之助|KANOSUKE))(?=.*(?:三郎丸|SABUROMARU))(?=.*(?:0?1|ＣＯＬＬ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|[２-９]\\s*本|及び|SNOW|ハンドフィル|ﾊﾝﾄﾞﾌｨﾙ|龍虎|DOUBLE|ダブル|検索|シングルカスク|2019|2022",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

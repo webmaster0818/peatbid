@@ -1,0 +1,81 @@
+{
+ "slug": "yoshidadenzai-whisky-teika",
+ "official": {
+  "pr_sd2y": "https://prtimes.jp/main/html/rd/p/000000004.000147104.html",
+  "pr_1st": "https://prtimes.jp/main/html/rd/p/000000001.000147104.html",
+  "pr_2nd": "https://prtimes.jp/main/html/rd/p/000000003.000147104.html",
+  "site": "https://yoshidadenzai-distillery.com/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "sd2y": {
+   "label": "吉田電材蒸留所 シングルグレーン スターデルタ2Y（700ml・53%）",
+   "query": "吉田電材 ウイスキー／スターデルタ ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-09-15",
+   "end_date_to": "2026-11-21",
+   "raw_n": 25,
+   "title_filtered_n": 13,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4343,
+   "max": 5060,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*吉田電材)(?=.*(?:スターデルタ|STAR\\s*DELTA))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ミニ|110ml|シングルバレル|ラバーズ|古酒",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "g1y2": {
+   "label": "吉田電材蒸留所 シングルグレーン 1年 2nd（250ml・55%）",
+   "query": "吉田電材 ウイスキー／吉田電材 シングルグレーン",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-10-13",
+   "end_date_to": "2026-10-20",
+   "raw_n": 25,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1558,
+   "max": 3023,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*吉田電材)(?=.*(?:2nd|２nd|セカンド))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ミニ|110ml|シングルバレル|ラバーズ|古酒",
+    "ml": [
+     250
+    ]
+   }
+  },
+  "g1y1": {
+   "label": "吉田電材蒸留所 シングルグレーン 1year 1st（250ml・55%）",
+   "query": "吉田電材 ウイスキー／吉田電材 シングルグレーン",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-17",
+   "end_date_to": "2026-07-01",
+   "raw_n": 25,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1551,
+   "max": 3400,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*吉田電材)(?=.*(?:1st|１st|2024))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ミニ|110ml|シングルバレル|ラバーズ|古酒|2nd|スターデルタ",
+    "ml": [
+     250
+    ]
+   }
+  }
+ }
+}

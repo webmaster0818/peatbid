@@ -1,0 +1,61 @@
+{
+ "slug": "ryuka-whisky-teika",
+ "official": {
+  "pr_endless": "https://prtimes.jp/main/html/rd/p/000000001.000192821.html",
+  "nb2026": "https://www.shinzato-shuzo.co.jp/ryuka/newborn2026",
+  "news_nb2026": "https://shinzato-shuzo.co.jp/news/detail/6686/",
+  "shop_endless": "https://www.shinzato-shuzo.com/?pid=193747728",
+  "shop_nb2026": "https://www.shinzato-shuzo.com/?pid=191815295",
+  "shop_cat": "https://www.shinzato-shuzo.com/?mode=cate&cbid=2704761&csid=0",
+  "whisky": "https://www.shinzato-shuzo.co.jp/whisky/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "endless": {
+   "label": "琉歌 SINGLE MALT JAPANESE WHISKY 2026 ENDLESS SUMMER（700ml・58%）",
+   "query": "琉歌 ウイスキー／琉歌 シングルモルト／琉歌 ENDLESS",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-11-08",
+   "end_date_to": "2026-11-14",
+   "raw_n": 61,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 15000,
+   "max": 15500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:琉歌|RYUKA|Ryuka))(?=.*(?:ENDLESS|Endless|エンドレス))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|Ghost|GHOST|ゴースト|フェスティバル|周年|Higuchi|×|長濱|INAZUMA|イナズマ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "nb2026": {
+   "label": "琉歌 NEW BORN 2026 SINGLE MALT WHISKY（700ml・58%）",
+   "query": "琉歌 NEWBORN／琉歌 ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-26",
+   "end_date_to": "2026-08-21",
+   "raw_n": 61,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7700,
+   "max": 10000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:琉歌|RYUKA|Ryuka))(?=.*(?:NEW\\s*BORN|New\\s*Born|ニュー\\s*ボーン))(?=.*(?:(?<![\\d-])2026(?!\\d)|2024\\s*-\\s*2026))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|Ghost|GHOST|ゴースト|フェスティバル|周年|Higuchi|×|長濱|INAZUMA|イナズマ|2023(?!\\s*-)|2025(?!\\s*-)|2021|2022",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

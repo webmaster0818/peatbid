@@ -262,6 +262,7 @@ export default function NagahamaInazumaPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/amahagan-world-malt/" className={linkCls}>アマハガン ワールドモルトの定価</Link></li>
+              <li><Link href="/articles/ryuka-whisky-teika/" className={linkCls}>琉歌 ウイスキー（新里酒造）の定価</Link></li>
               <li><Link href="/articles/nagahama-rum-cask-teika/" className={linkCls}>長濱 ラムカスクの定価</Link></li>
               <li><Link href="/articles/tiger-mask-whisky/" className={linkCls}>タイガーマスク ウイスキーの定価</Link></li>
               <li><Link href="/articles/saburomaru-gyokuto/" className={linkCls}>三郎丸 玉兎の定価</Link></li>

@@ -245,6 +245,11 @@ export default function ArticlesIndexPage() {
               { name: "グレンモーレンジィ アルタス 25年", slug: "glenmorangie-altus-25-teika" },
               { name: "津貫 ウイスキー", slug: "tsunuki-whisky-teika" },
               { name: "濱家 ウイスキー", slug: "hamaie-whisky-teika" },
+              { name: "琉歌 ウイスキー", slug: "ryuka-whisky-teika" },
+              { name: "久住 ウイスキー", slug: "kuju-whisky-teika" },
+              { name: "吉田電材 ウイスキー", slug: "yoshidadenzai-whisky-teika" },
+              { name: "アマハニャン", slug: "amahanyan-teika" },
+              { name: "三郎丸 龍虎", slug: "saburomaru-ryuko-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -1,0 +1,159 @@
+{
+ "slug": "kuju-whisky-teika",
+ "official": {
+  "products": "https://kujudistillery.jp/products/",
+  "first": "https://kujudistillery.jp/products/kuju/",
+  "sora2025": "https://kujudistillery.jp/products/kuju/sora2025/",
+  "sorano2": "https://kujudistillery.jp/products/sora-no2/",
+  "smallbatch": "https://kujudistillery.jp/products/smallbatch01/",
+  "tabi": "https://kujudistillery.jp/products/tabi01/",
+  "michi": "https://kujudistillery.jp/products/michird26/",
+  "green": "https://kujudistillery.jp/products/greendram/",
+  "mg": "https://kujudistillery.jp/products/maltandgrain/",
+  "pr_tabi": "https://prtimes.jp/main/html/rd/p/000000014.000148265.html",
+  "pr_first": "https://prtimes.jp/main/html/rd/p/000000006.000148265.html",
+  "pr_green": "https://prtimes.jp/main/html/rd/p/000000003.000148265.html",
+  "pr_nb5": "https://prtimes.jp/main/html/rd/p/000000001.000148265.html",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "first": {
+   "label": "シングルモルト久住 THE FIRST（700ml・58%）",
+   "query": "久住 ウイスキー／シングルモルト久住",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-11-23",
+   "raw_n": 111,
+   "title_filtered_n": 18,
+   "filtered_n": 18,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6088,
+   "max": 14300,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:久住|KUJU|Kuju|kuju))(?=.*(?:FIRST|First|ファースト))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ウイスキートーク|Dragon|ドラゴン|JAL|ePo[w]?er|Higuchi|HARBOUR|TOKIWA|百世|HERITAGE|ニュー\\s*ボーン|津貫",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "sora25": {
+   "label": "シングルモルト久住 sora2025（700ml・50%）",
+   "query": "久住 sora／久住 ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-07-03",
+   "end_date_to": "2026-11-27",
+   "raw_n": 111,
+   "title_filtered_n": 10,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7370,
+   "max": 9570,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:久住|KUJU|Kuju|kuju))(?=.*(?:sora|SORA|ソラ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ウイスキートーク|Dragon|ドラゴン|JAL|ePo[w]?er|Higuchi|HARBOUR|TOKIWA|百世|HERITAGE|ニュー\\s*ボーン|津貫|no\\.?\\s*2|NO\\.?\\s*2",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "smallbatch": {
+   "label": "シングルモルト久住 SMALL BATCH #01（700ml・51%）",
+   "query": "久住 ウイスキー／シングルモルト久住",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-30",
+   "end_date_to": "2026-10-31",
+   "raw_n": 111,
+   "title_filtered_n": 13,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8811,
+   "max": 11555,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:久住|KUJU|Kuju|kuju))(?=.*(?:スモール\\s*バッチ|SMALL\\s*BATCH|Small\\s*Batch))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ウイスキートーク|Dragon|ドラゴン|JAL|ePo[w]?er|Higuchi|HARBOUR|TOKIWA|百世|HERITAGE|ニュー\\s*ボーン|津貫",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "tabi": {
+   "label": "シングルモルト久住 tabi#01（700ml・53%）",
+   "query": "久住 ウイスキー／シングルモルト久住",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-09-15",
+   "end_date_to": "2026-12-06",
+   "raw_n": 111,
+   "title_filtered_n": 14,
+   "filtered_n": 14,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7700,
+   "max": 11658,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:久住|KUJU|Kuju|kuju))(?=.*(?:tabi|Tabi|TABI))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ウイスキートーク|Dragon|ドラゴン|JAL|ePo[w]?er|Higuchi|HARBOUR|TOKIWA|百世|HERITAGE|ニュー\\s*ボーン|津貫",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "michi": {
+   "label": "シングルモルト久住 michi RD.26（700ml・50%）",
+   "query": "久住 ウイスキー／シングルモルト久住",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-23",
+   "end_date_to": "2026-12-02",
+   "raw_n": 111,
+   "title_filtered_n": 16,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 7370,
+   "max": 9680,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:久住|KUJU|Kuju|kuju))(?=.*(?:michi|MICHI|ミチ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ウイスキートーク|Dragon|ドラゴン|JAL|ePo[w]?er|Higuchi|HARBOUR|TOKIWA|百世|HERITAGE|ニュー\\s*ボーン|津貫",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "green": {
+   "label": "グリーンドラム（700ml・46%）",
+   "query": "グリーンドラム ウイスキー／久住蒸溜所",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-26",
+   "end_date_to": "2026-11-18",
+   "raw_n": 111,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3300,
+   "max": 4961,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:グリーン\\s*ドラム|Green\\s*Dram|GREEN\\s*DRAM))(?=.*(?:久住|KUJU|ワールド|46))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|ウイスキートーク|Dragon|ドラゴン|JAL|ePo[w]?er|Higuchi|HARBOUR|TOKIWA|百世|HERITAGE|ニュー\\s*ボーン|津貫|ジョニー",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
