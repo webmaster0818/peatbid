@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "count": 41,
   "brands": [
     {
@@ -10,9 +10,9 @@
       "rarity": "common",
       "median": 10175,
       "sample_n": 268,
-      "prev_median": 10065,
-      "change_1w": 1.1,
-      "change_2w": 0.0
+      "prev_median": 10175,
+      "change_1w": 0.0,
+      "change_2w": 1.1
     },
     {
       "slug": "yamazaki-12",
@@ -20,11 +20,11 @@
       "category": "ジャパニーズ",
       "origin": "山崎蒸溜所",
       "rarity": "mid",
-      "median": 20899,
-      "sample_n": 228,
-      "prev_median": 20900,
-      "change_1w": -0.0,
-      "change_2w": 2.7
+      "median": 21500,
+      "sample_n": 268,
+      "prev_median": 20899,
+      "change_1w": 2.9,
+      "change_2w": 2.9
     },
     {
       "slug": "yamazaki-18",
@@ -32,11 +32,11 @@
       "category": "ジャパニーズ",
       "origin": "山崎蒸溜所",
       "rarity": "high",
-      "median": 92400,
-      "sample_n": 258,
-      "prev_median": 91298,
+      "median": 93512,
+      "sample_n": 254,
+      "prev_median": 92400,
       "change_1w": 1.2,
-      "change_2w": 0.2
+      "change_2w": 2.4
     },
     {
       "slug": "yamazaki-25",
@@ -44,11 +44,11 @@
       "category": "ジャパニーズ",
       "origin": "山崎蒸溜所",
       "rarity": "ultra",
-      "median": 849748,
+      "median": 857199,
       "sample_n": 30,
-      "prev_median": 849198,
-      "change_1w": 0.1,
-      "change_2w": 0.1
+      "prev_median": 849748,
+      "change_1w": 0.9,
+      "change_2w": 0.9
     },
     {
       "slug": "hibiki-nv",
@@ -56,11 +56,11 @@
       "category": "ジャパニーズ",
       "origin": "サントリー",
       "rarity": "common",
-      "median": 10893,
-      "sample_n": 282,
-      "prev_median": 10725,
-      "change_1w": 1.6,
-      "change_2w": 3.7
+      "median": 11013,
+      "sample_n": 286,
+      "prev_median": 10893,
+      "change_1w": 1.1,
+      "change_2w": 2.7
     },
     {
       "slug": "hibiki-17",
@@ -70,8 +70,8 @@
       "rarity": "high",
       "median": 45000,
       "sample_n": 268,
-      "prev_median": 44000,
-      "change_1w": 2.3,
+      "prev_median": 45000,
+      "change_1w": 0.0,
       "change_2w": 2.3
     },
     {
@@ -80,11 +80,11 @@
       "category": "ジャパニーズ",
       "origin": "サントリー",
       "rarity": "high",
-      "median": 69400,
-      "sample_n": 220,
-      "prev_median": 69848,
-      "change_1w": -0.6,
-      "change_2w": -0.1
+      "median": 70000,
+      "sample_n": 226,
+      "prev_median": 69400,
+      "change_1w": 0.9,
+      "change_2w": 0.2
     },
     {
       "slug": "hibiki-30",
@@ -92,11 +92,11 @@
       "category": "ジャパニーズ",
       "origin": "サントリー",
       "rarity": "ultra",
-      "median": 535125,
+      "median": 536525,
       "sample_n": 160,
       "prev_median": 535125,
-      "change_1w": 0.0,
-      "change_2w": 0.2
+      "change_1w": 0.3,
+      "change_2w": 0.3
     },
     {
       "slug": "hakushu-nv",
@@ -105,7 +105,7 @@
       "origin": "白州蒸溜所",
       "rarity": "common",
       "median": 10010,
-      "sample_n": 226,
+      "sample_n": 246,
       "prev_median": 10010,
       "change_1w": 0.0,
       "change_2w": 0.0
@@ -117,9 +117,9 @@
       "origin": "白州蒸溜所",
       "rarity": "mid",
       "median": 20900,
-      "sample_n": 246,
-      "prev_median": 20801,
-      "change_1w": 0.5,
+      "sample_n": 242,
+      "prev_median": 20900,
+      "change_1w": 0.0,
       "change_2w": 0.5
     },
     {
@@ -128,11 +128,11 @@
       "category": "ジャパニーズ",
       "origin": "白州蒸溜所",
       "rarity": "high",
-      "median": 71150,
-      "sample_n": 224,
-      "prev_median": 71499,
-      "change_1w": -0.5,
-      "change_2w": 0.2
+      "median": 71498,
+      "sample_n": 236,
+      "prev_median": 71150,
+      "change_1w": 0.5,
+      "change_2w": -0.0
     },
     {
       "slug": "taketsuru-pure",
@@ -141,10 +141,10 @@
       "origin": "ニッカ",
       "rarity": "common",
       "median": 5443,
-      "sample_n": 61,
-      "prev_median": 5250,
-      "change_1w": 3.7,
-      "change_2w": 7.6
+      "sample_n": 75,
+      "prev_median": 5443,
+      "change_1w": 0.0,
+      "change_2w": 3.7
     },
     {
       "slug": "taketsuru-17",
@@ -152,10 +152,10 @@
       "category": "ジャパニーズ",
       "origin": "ニッカ",
       "rarity": "high",
-      "median": 30690,
-      "sample_n": 268,
-      "prev_median": 30569,
-      "change_1w": 0.4,
+      "median": 30689,
+      "sample_n": 260,
+      "prev_median": 30690,
+      "change_1w": -0.0,
       "change_2w": 0.4
     },
     {
@@ -166,9 +166,9 @@
       "rarity": "high",
       "median": 64273,
       "sample_n": 252,
-      "prev_median": 64000,
-      "change_1w": 0.4,
-      "change_2w": 0.7
+      "prev_median": 64273,
+      "change_1w": 0.0,
+      "change_2w": 0.4
     },
     {
       "slug": "taketsuru-25",
@@ -177,7 +177,7 @@
       "origin": "ニッカ",
       "rarity": "ultra",
       "median": 194450,
-      "sample_n": 48,
+      "sample_n": 56,
       "prev_median": 194450,
       "change_1w": 0.0,
       "change_2w": 0.0
@@ -188,11 +188,11 @@
       "category": "ジャパニーズ",
       "origin": "余市蒸溜所",
       "rarity": "mid",
-      "median": 25300,
-      "sample_n": 242,
-      "prev_median": 25150,
-      "change_1w": 0.6,
-      "change_2w": 7.2
+      "median": 25000,
+      "sample_n": 246,
+      "prev_median": 25300,
+      "change_1w": -1.2,
+      "change_2w": -0.6
     },
     {
       "slug": "yoichi-15",
@@ -200,11 +200,11 @@
       "category": "ジャパニーズ",
       "origin": "余市蒸溜所",
       "rarity": "high",
-      "median": 79426,
-      "sample_n": 92,
-      "prev_median": 78099,
-      "change_1w": 1.7,
-      "change_2w": -0.7
+      "median": 77000,
+      "sample_n": 98,
+      "prev_median": 79426,
+      "change_1w": -3.1,
+      "change_2w": -1.4
     },
     {
       "slug": "yoichi-20",
@@ -212,11 +212,11 @@
       "category": "ジャパニーズ",
       "origin": "余市蒸溜所",
       "rarity": "ultra",
-      "median": 241450,
-      "sample_n": 72,
-      "prev_median": 231000,
-      "change_1w": 4.5,
-      "change_2w": 4.5
+      "median": 246000,
+      "sample_n": 68,
+      "prev_median": 241450,
+      "change_1w": 1.9,
+      "change_2w": 6.5
     },
     {
       "slug": "miyagikyo-nv",
@@ -224,11 +224,11 @@
       "category": "ジャパニーズ",
       "origin": "宮城峡蒸溜所",
       "rarity": "common",
-      "median": 4510,
-      "sample_n": 248,
-      "prev_median": 5500,
-      "change_1w": -18.0,
-      "change_2w": null
+      "median": 5490,
+      "sample_n": 268,
+      "prev_median": 4510,
+      "change_1w": 21.7,
+      "change_2w": -0.2
     },
     {
       "slug": "miyagikyo-12",
@@ -237,10 +237,10 @@
       "origin": "宮城峡蒸溜所",
       "rarity": "mid",
       "median": 35599,
-      "sample_n": 20,
-      "prev_median": 37399,
-      "change_1w": -4.8,
-      "change_2w": -3.0
+      "sample_n": 24,
+      "prev_median": 35599,
+      "change_1w": 0.0,
+      "change_2w": -4.8
     },
     {
       "slug": "miyagikyo-15",
@@ -250,9 +250,9 @@
       "rarity": "high",
       "median": 63800,
       "sample_n": 22,
-      "prev_median": 64899,
-      "change_1w": -1.7,
-      "change_2w": 0.0
+      "prev_median": 63800,
+      "change_1w": 0.0,
+      "change_2w": -1.7
     },
     {
       "slug": "ichirosu-double-distilleries",
@@ -261,10 +261,10 @@
       "origin": "ベンチャーウイスキー",
       "rarity": "high",
       "median": 7150,
-      "sample_n": 258,
-      "prev_median": 7258,
-      "change_1w": -1.5,
-      "change_2w": -2.3
+      "sample_n": 254,
+      "prev_median": 7150,
+      "change_1w": 0.0,
+      "change_2w": -1.5
     },
     {
       "slug": "ichirosu-mwr",
@@ -272,11 +272,11 @@
       "category": "ジャパニーズ",
       "origin": "ベンチャーウイスキー",
       "rarity": "high",
-      "median": 6875,
-      "sample_n": 280,
-      "prev_median": 6880,
-      "change_1w": -0.1,
-      "change_2w": -3.8
+      "median": 6600,
+      "sample_n": 268,
+      "prev_median": 6875,
+      "change_1w": -4.0,
+      "change_2w": -4.1
     },
     {
       "slug": "karuizawa-12",
@@ -284,11 +284,11 @@
       "category": "ジャパニーズ",
       "origin": "軽井沢蒸溜所",
       "rarity": "ultra-rare",
-      "median": 80000,
-      "sample_n": 96,
-      "prev_median": 80700,
-      "change_1w": -0.9,
-      "change_2w": -2.3
+      "median": 76998,
+      "sample_n": 98,
+      "prev_median": 80000,
+      "change_1w": -3.8,
+      "change_2w": -4.6
     },
     {
       "slug": "macallan-12",
@@ -296,11 +296,11 @@
       "category": "スコッチ",
       "origin": "スペイサイド",
       "rarity": "common",
-      "median": 9900,
+      "median": 9823,
       "sample_n": 284,
-      "prev_median": 9075,
-      "change_1w": 9.1,
-      "change_2w": 5.9
+      "prev_median": 9900,
+      "change_1w": -0.8,
+      "change_2w": 8.2
     },
     {
       "slug": "macallan-18",
@@ -308,11 +308,11 @@
       "category": "スコッチ",
       "origin": "スペイサイド",
       "rarity": "mid",
-      "median": 49800,
-      "sample_n": 202,
+      "median": 49250,
+      "sample_n": 232,
       "prev_median": 49800,
-      "change_1w": 0.0,
-      "change_2w": 0.3
+      "change_1w": -1.1,
+      "change_2w": -1.1
     },
     {
       "slug": "macallan-25",
@@ -320,11 +320,11 @@
       "category": "スコッチ",
       "origin": "スペイサイド",
       "rarity": "high",
-      "median": 200000,
-      "sample_n": 188,
+      "median": 199999,
+      "sample_n": 202,
       "prev_median": 200000,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "change_1w": -0.0,
+      "change_2w": -0.0
     },
     {
       "slug": "macallan-30",
@@ -332,11 +332,11 @@
       "category": "スコッチ",
       "origin": "スペイサイド",
       "rarity": "ultra",
-      "median": 375994,
+      "median": 366725,
       "sample_n": 60,
       "prev_median": 375994,
-      "change_1w": 0.0,
-      "change_2w": 4.1
+      "change_1w": -2.5,
+      "change_2w": -2.5
     },
     {
       "slug": "bowmore-18",
@@ -344,11 +344,11 @@
       "category": "スコッチ",
       "origin": "アイラ",
       "rarity": "mid",
-      "median": 10740,
-      "sample_n": 252,
-      "prev_median": 10834,
-      "change_1w": -0.9,
-      "change_2w": -1.4
+      "median": 10670,
+      "sample_n": 228,
+      "prev_median": 10740,
+      "change_1w": -0.7,
+      "change_2w": -1.5
     },
     {
       "slug": "bowmore-25",
@@ -356,11 +356,11 @@
       "category": "スコッチ",
       "origin": "アイラ",
       "rarity": "high",
-      "median": 62000,
+      "median": 55660,
       "sample_n": 46,
-      "prev_median": 66000,
-      "change_1w": -6.1,
-      "change_2w": 1.9
+      "prev_median": 62000,
+      "change_1w": -10.2,
+      "change_2w": -15.7
     },
     {
       "slug": "springbank-15",
@@ -370,8 +370,8 @@
       "rarity": "mid",
       "median": 36298,
       "sample_n": 158,
-      "prev_median": 36000,
-      "change_1w": 0.8,
+      "prev_median": 36298,
+      "change_1w": 0.0,
       "change_2w": 0.8
     },
     {
@@ -381,10 +381,10 @@
       "origin": "キャンベルタウン",
       "rarity": "high",
       "median": 99900,
-      "sample_n": 48,
-      "prev_median": 99800,
-      "change_1w": 0.1,
-      "change_2w": -0.1
+      "sample_n": 52,
+      "prev_median": 99900,
+      "change_1w": 0.0,
+      "change_2w": 0.1
     },
     {
       "slug": "laphroaig-25",
@@ -392,11 +392,11 @@
       "category": "スコッチ",
       "origin": "アイラ",
       "rarity": "mid",
-      "median": 67100,
-      "sample_n": 52,
+      "median": 66550,
+      "sample_n": 56,
       "prev_median": 67100,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "change_1w": -0.8,
+      "change_2w": -0.8
     },
     {
       "slug": "ardbeg-uigeadail",
@@ -404,11 +404,11 @@
       "category": "スコッチ",
       "origin": "アイラ",
       "rarity": "common",
-      "median": 7703,
+      "median": 7750,
       "sample_n": 114,
       "prev_median": 7703,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "change_1w": 0.6,
+      "change_2w": 0.6
     },
     {
       "slug": "ardbeg-corryvreckan",
@@ -418,9 +418,9 @@
       "rarity": "common",
       "median": 7775,
       "sample_n": 66,
-      "prev_median": 7931,
-      "change_1w": -2.0,
-      "change_2w": -1.1
+      "prev_median": 7775,
+      "change_1w": 0.0,
+      "change_2w": -2.0
     },
     {
       "slug": "glenfiddich-30",
@@ -430,8 +430,8 @@
       "rarity": "high",
       "median": 63580,
       "sample_n": 42,
-      "prev_median": 62900,
-      "change_1w": 1.1,
+      "prev_median": 63580,
+      "change_1w": 0.0,
       "change_2w": 1.1
     },
     {
@@ -440,11 +440,11 @@
       "category": "スコッチ",
       "origin": "スペイサイド",
       "rarity": "mid",
-      "median": 21723,
-      "sample_n": 74,
-      "prev_median": 21000,
-      "change_1w": 3.4,
-      "change_2w": 0.3
+      "median": 21000,
+      "sample_n": 66,
+      "prev_median": 21723,
+      "change_1w": -3.3,
+      "change_2w": 0.0
     },
     {
       "slug": "talisker-25",
@@ -454,9 +454,9 @@
       "rarity": "mid",
       "median": 48808,
       "sample_n": 30,
-      "prev_median": 48903,
-      "change_1w": -0.2,
-      "change_2w": 1.6
+      "prev_median": 48808,
+      "change_1w": 0.0,
+      "change_2w": -0.2
     },
     {
       "slug": "glenmorangie-signet",
@@ -465,7 +465,7 @@
       "origin": "ハイランド",
       "rarity": "mid",
       "median": 19999,
-      "sample_n": 96,
+      "sample_n": 98,
       "prev_median": 19999,
       "change_1w": 0.0,
       "change_2w": 0.0
@@ -476,11 +476,11 @@
       "category": "ジャパニーズ",
       "origin": "信州マルス蒸溜所",
       "rarity": "common",
-      "median": 8125,
+      "median": 7349,
       "sample_n": 284,
-      "prev_median": 8000,
-      "change_1w": 1.6,
-      "change_2w": 1.9
+      "prev_median": 8125,
+      "change_1w": -9.6,
+      "change_2w": -8.1
     },
     {
       "slug": "glenfarclas-105",
@@ -490,9 +490,9 @@
       "rarity": "common",
       "median": 9878,
       "sample_n": 32,
-      "prev_median": 10681,
-      "change_1w": -7.5,
-      "change_2w": 8.8
+      "prev_median": 9878,
+      "change_1w": 0.0,
+      "change_2w": -7.5
     }
   ]
 }

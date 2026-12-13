@@ -64,10 +64,16 @@
       "median_jpy": 9878,
       "sample_n": 32,
       "raw_n": 34
+    },
+    {
+      "date": "2026-12-14",
+      "median_jpy": 9878,
+      "sample_n": 32,
+      "raw_n": 34
     }
   ],
   "latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "median_jpy": 9878,
     "sample_n": 32,
     "raw_n": 34,

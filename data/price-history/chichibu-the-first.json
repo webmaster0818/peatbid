@@ -6,10 +6,10 @@
   "query_used": "秩父 ザファースト 700ml",
   "history": [],
   "latest": {
-    "date": "2026-12-07",
-    "median_jpy": 48999,
-    "sample_n": 3,
-    "raw_n": 15,
+    "date": "2026-12-14",
+    "median_jpy": 50270,
+    "sample_n": 7,
+    "raw_n": 17,
     "insufficient": true
   },
   "note": "週次自動更新で履歴を蓄積中。詳細は /methodology/ を参照。"

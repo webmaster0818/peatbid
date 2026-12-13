@@ -1,11 +1,11 @@
 {
   "slug": "ichirosu-mwr",
   "label": "イチローズMWR",
-  "fetched_at": "2026-12-04T09:01:20",
+  "fetched_at": "2026-12-11T09:01:23",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%A4%E3%83%81%E3%83%AD%E3%83%BC%E3%82%BA%E3%83%A2%E3%83%AB%E3%83%88%20MWR",
-  "avg": 9031,
-  "max": 38000,
+  "avg": 9267,
+  "max": 43950,
   "min": null,
-  "count": 395,
+  "count": 401,
   "ok": true
 }

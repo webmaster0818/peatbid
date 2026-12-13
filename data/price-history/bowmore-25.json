@@ -178,11 +178,17 @@
       "median_jpy": 62000,
       "sample_n": 46,
       "raw_n": 52
+    },
+    {
+      "date": "2026-12-14",
+      "median_jpy": 55660,
+      "sample_n": 46,
+      "raw_n": 52
     }
   ],
   "latest": {
-    "date": "2026-12-07",
-    "median_jpy": 62000,
+    "date": "2026-12-14",
+    "median_jpy": 55660,
     "sample_n": 46,
     "raw_n": 52,
     "insufficient": false

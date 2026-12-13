@@ -1,11 +1,11 @@
 {
   "slug": "mars-komagatake",
   "label": "マルス駒ヶ岳",
-  "fetched_at": "2026-12-04T09:01:23",
+  "fetched_at": "2026-12-11T09:01:25",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%9E%E3%83%AB%E3%82%B9%20%E9%A7%92%E3%83%B6%E5%B2%B3",
-  "avg": 17226,
+  "avg": 17393,
   "max": 299310,
   "min": null,
-  "count": 581,
+  "count": 583,
   "ok": true
 }
