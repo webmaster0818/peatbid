@@ -1,0 +1,56 @@
+{
+ "slug": "saburomaru-chariot-teika",
+ "official": {
+  "news": "https://www.wakatsuru.co.jp/saburomaru/information/saburomaru7_2025/",
+  "pr8": "https://prtimes.jp/main/html/rd/p/000000183.000031708.html",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "std": {
+   "label": "三郎丸Ⅶ THE CHARIOT 通常版（700ml・48%）",
+   "query": "三郎丸 チャリオット／三郎丸 CHARIOT／三郎丸 Ⅶ",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-25",
+   "end_date_to": "2026-10-19",
+   "raw_n": 29,
+   "title_filtered_n": 19,
+   "filtered_n": 18,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 11138,
+   "max": 17000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*三郎丸)(?=.*(?:Ⅶ|VII|CHARIOT|チャリオット))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|一口樽|オーナー|シングルカスク|高島屋|Ⅵ|\\bVI\\b|Ⅴ|\\bV\\b|I〜|スプリングバンク|カスク|59\\s*[%％]|60\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "cs": {
+   "label": "三郎丸Ⅶ THE CHARIOT カスクストレングス（700ml・59%）",
+   "query": "三郎丸 チャリオット／三郎丸 CHARIOT／三郎丸 Ⅶ",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-10-02",
+   "end_date_to": "2026-10-02",
+   "raw_n": 29,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 49608,
+   "max": 49608,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*三郎丸)(?=.*(?:Ⅶ|VII|CHARIOT|チャリオット))(?=.*(?:カスクストレングス|59\\s*[%％]))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|一口樽|オーナー|シングルカスク|高島屋|Ⅵ|\\bVI\\b|Ⅴ|\\bV\\b|I〜|スプリングバンク|48\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "kanosuke-highball-teika",
+ "official": {
+  "pr": "https://kyodonewsprwire.jp/release/202604147424",
+  "home": "https://kanosuke.com/",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "mini": {
+   "label": "嘉之助 シングルモルト 200ml（48%）",
+   "query": "嘉之助 200ml／嘉之助 ハイボール",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-19",
+   "end_date_to": "2026-12-12",
+   "raw_n": 67,
+   "title_filtered_n": 5,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1100,
+   "max": 2000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:嘉之助|kanosuke))(?=.*(?:シングルモルト|single\\s*malt))(?=.*200\\s*ml)(?=.*48\\s*[%％])",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|限定|ニュー|コンポーネント|エクスクルーシ|[#＃]\\s*\\d",
+    "ml": [
+     200
+    ]
+   }
+  }
+ }
+}

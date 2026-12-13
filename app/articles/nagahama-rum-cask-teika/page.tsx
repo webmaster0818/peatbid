@@ -237,6 +237,7 @@ export default function NagahamaRumCaskTeikaPage() {
               <li><Link href="/articles/nagahama-fifth-batch-teika/" className={linkCls}>長濱 ザ・フィフス バッチの定価</Link></li>
               <li><Link href="/articles/amahagan-world-malt/" className={linkCls}>アマハガン ワールドモルトの定価</Link></li>
               <li><Link href="/articles/nagahama-inazuma/" className={linkCls}>長濱 イナズマの定価</Link></li>
+              <li><Link href="/articles/nagahama-coffee-cask-teika/" className={linkCls}>長濱 コーヒーカスクの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
           </div>

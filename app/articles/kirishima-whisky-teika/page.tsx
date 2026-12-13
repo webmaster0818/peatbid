@@ -240,6 +240,7 @@ export default function KirishimaWhiskyTeikaPage() {
               <li><Link href="/articles/ontake-whisky-teika/" className={linkCls}>御岳 ウイスキー（西酒造）の定価</Link></li>
               <li><Link href="/articles/tsunuki-whisky-teika/" className={linkCls}>津貫 ウイスキー（本坊酒造）の定価</Link></li>
               <li><Link href="/articles/kanosuke-kaitori/" className={linkCls}>嘉之助の買取相場</Link></li>
+              <li><Link href="/articles/osuzuyama-whisky-teika/" className={linkCls}>尾鈴山 ウイスキー（OSUZU MALT）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
           </div>

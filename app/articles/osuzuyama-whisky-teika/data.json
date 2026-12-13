@@ -1,0 +1,153 @@
+{
+ "slug": "osuzuyama-whisky-teika",
+ "official": {
+  "ec_cb46": "https://osuzuyama-ec.jp/products/detail/148",
+  "ec_cb59": "https://osuzuyama-ec.jp/products/detail/81",
+  "ec_aob": "https://osuzuyama-ec.jp/products/detail/131",
+  "ec_sak": "https://osuzuyama-ec.jp/products/detail/110",
+  "ec_ced": "https://osuzuyama-ec.jp/products/detail/89",
+  "ec_tw": "https://osuzuyama-ec.jp/products/detail/142",
+  "ec_nb": "https://osuzuyama-ec.jp/products/detail/48",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "cb46": {
+   "label": "OSUZU MALT Chestnut Barrel（700ml・46%）",
+   "query": "尾鈴山 ウイスキー／OSUZU MALT／オスズモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-23",
+   "end_date_to": "2026-11-11",
+   "raw_n": 120,
+   "title_filtered_n": 35,
+   "filtered_n": 33,
+   "median": 14300,
+   "q1": 13640,
+   "q3": 14851,
+   "min": 12000,
+   "max": 15840,
+   "insufficient": false,
+   "regex": {
+    "require": "(?i)(?=.*(?:尾鈴|osuzu|オスズ))(?=.*(?:チェスナット|チェストナット|chestnut|chesnut|栗))(?=.*46\\s*(?:%|％|度))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|200\\s*ml|フェスティバル|Festival|百人一首|NEW\\s*BORN|ニューボーン|ニューメイク|NEW\\s*MAKE|59",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "cb59": {
+   "label": "OSUZU MALT Chestnut Barrel カスクストレングス（700ml・59%）",
+   "query": "尾鈴山 ウイスキー／OSUZU MALT／オスズモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-26",
+   "end_date_to": "2026-12-09",
+   "raw_n": 120,
+   "title_filtered_n": 9,
+   "filtered_n": 9,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 13530,
+   "max": 23800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:尾鈴|osuzu|オスズ))(?=.*(?:チェスナット|チェストナット|chestnut|chesnut|栗))(?=.*59\\s*(?:%|％|度))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|200\\s*ml|フェスティバル|Festival|百人一首|NEW\\s*BORN|ニューボーン|ニューメイク|NEW\\s*MAKE|46",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "aob": {
+   "label": "OSUZU MALT American Oak Barrel（700ml・46%）",
+   "query": "尾鈴山 ウイスキー／OSUZU MALT／オスズモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-30",
+   "end_date_to": "2026-11-21",
+   "raw_n": 120,
+   "title_filtered_n": 10,
+   "filtered_n": 10,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12000,
+   "max": 13748,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:尾鈴|osuzu|オスズ))(?=.*(?:アメリカン\\s*オーク|american\\s*oak))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|200\\s*ml|フェスティバル|Festival|百人一首|NEW\\s*BORN|ニューボーン|ニューメイク|NEW\\s*MAKE|チェスナット|Chestnut|栗",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "sak": {
+   "label": "OSUZU MALT Sakura Barrel（700ml・46%）",
+   "query": "尾鈴山 ウイスキー／OSUZU MALT／オスズモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-07",
+   "end_date_to": "2026-11-04",
+   "raw_n": 120,
+   "title_filtered_n": 14,
+   "filtered_n": 14,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 14000,
+   "max": 16610,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:尾鈴|osuzu|オスズ))(?=.*(?:サクラ|桜|sakura))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|200\\s*ml|フェスティバル|Festival|百人一首|NEW\\s*BORN|ニューボーン|ニューメイク|NEW\\s*MAKE",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "ced": {
+   "label": "OSUZU MALT Cedar Barrel（700ml・46%）",
+   "query": "尾鈴山 ウイスキー／OSUZU MALT／オスズモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-29",
+   "end_date_to": "2026-11-30",
+   "raw_n": 120,
+   "title_filtered_n": 9,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 14190,
+   "max": 15957,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:尾鈴|osuzu|オスズ))(?=.*(?:シダー|セダー|シーダー|cedar|杉))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|200\\s*ml|フェスティバル|Festival|百人一首|NEW\\s*BORN|ニューボーン|ニューメイク|NEW\\s*MAKE",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "tw": {
+   "label": "26 Twenty-Six 2025 edition（700ml・43%）",
+   "query": "尾鈴山 ウイスキー／OSUZU MALT／オスズモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-25",
+   "end_date_to": "2026-11-29",
+   "raw_n": 120,
+   "title_filtered_n": 8,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 9275,
+   "max": 17050,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:尾鈴|osuzu|オスズ))(?=.*(?:twenty|パク))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|200\\s*ml|フェスティバル|Festival|百人一首|NEW\\s*BORN|ニューボーン|ニューメイク|NEW\\s*MAKE",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "slug": "nagahama-coffee-cask-teika",
+ "official": {
+  "pr": "https://prtimes.jp/main/html/rd/p/000000075.000039741.html",
+  "home": "https://www.romanbeer.com/whisky/",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "np": {
+   "label": "シングルモルト長濱 コーヒーカスク ノンピート（500ml・57.6%）",
+   "query": "長濱 コーヒーカスク／長濱 コーヒー",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-11-13",
+   "raw_n": 3,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 14851,
+   "max": 18480,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*長濱)(?=.*コーヒーカスク)(?=.*ノンピート)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "pt": {
+   "label": "シングルモルト長濱 コーヒーカスク ピーテッド（500ml・55.9%）",
+   "query": "長濱 コーヒーカスク／長濱 コーヒー",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 3,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*長濱)(?=.*コーヒーカスク)(?=.*(?<!ノン)ピーテッド)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ノンピート",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

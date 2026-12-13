@@ -255,6 +255,7 @@ export default function KanosukeArtistEditionPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/kanosuke-kaitori/" className={linkCls}>シングルモルト嘉之助の買取相場</Link></li>
+              <li><Link href="/articles/kanosuke-highball-teika/" className={linkCls}>嘉之助 ハイボール缶の価格</Link></li>
               <li><Link href="/articles/kameda-distillery-whisky/" className={linkCls}>新潟亀田蒸溜所のウイスキーの価格</Link></li>
               <li><Link href="/articles/far-east-of-peat/" className={linkCls}>ファーイーストオブピートの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
