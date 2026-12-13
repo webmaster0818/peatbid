@@ -6,7 +6,7 @@ import data from "./data.json";
 // ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
 //    旧ボトル（〜2004年）と 2024年の復刻版は、出品タイトルの表記（旧ボトル／オールドボトル、コミッティ／The Legend Returns／帰ってきた）で分けた。
-//    どちらの表記もない出品は別区分。3区分とも n<20 のため中央値は出さない。
+//    どちらの表記もない出品は別区分。旧・復刻は n<20、表記なしは両者が混在するため（12/13 取り直しで n=25）中央値は出さない。
 //    13年 バッチ17・ドルチェ・8年・10年・ミニボトル・箱のみ・空瓶・セットは除外。
 // 製品情報は発表元（MHD モエ ヘネシー ディアジオ）の PR TIMES リリースのみ（ardbegjp.com は製品ページが 429）。
 
@@ -44,7 +44,7 @@ const fetchedAt = yRev?.fetched_at ?? "2026-11-14";
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: "アードベッグ17年の買取相場【2026年11月】旧ボトルと2024年復刻版のヤフオク落札額",
+  title: "アードベッグ17年の買取相場【2026年12月】旧ボトルと2024年復刻版のヤフオク落札額",
   description: `アードベッグ17年の買取相場を、ヤフオクの落札データで掲載しています。2004年に販売を終えた旧ボトルと、2024年9月に約20年ぶりに復活した復刻版（希望小売価格30,800円・税込）を分けて、落札額の範囲と件数をまとめています。`,
   alternates: { canonical: "/articles/ardbeg-17-kaitori/" },
 };
@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "旧ボトルと2024年の復刻版はどちらが高いですか？",
-    a: `今回の集計では、旧ボトルと明記された出品（${range(yOld)}）が、復刻版と明記された出品（${range(yRev)}）の約2倍の価格で落札されていました。どちらの表記もない出品も、${bands.map((b) => `${range(b)}（${b.n}件）`).join("と")}の2つの価格帯に分かれていました。`,
+    a: `今回の集計では、旧ボトルと明記された出品（${range(yOld)}）が、復刻版と明記された出品（${range(yRev)}）の約2倍の価格で落札されていました。どちらの表記もない出品も、${bands.map((b) => `${range(b)}（${b.n}件）`).join("と")}の${bands.length}つの価格帯に分かれていました。`,
   },
   {
     q: "2024年の復刻版の定価はいくらですか？",
@@ -149,7 +149,7 @@ export default function Ardbeg17KaitoriPage() {
             ヤフオクの落札済みオークションを「{yRev?.query}」で検索し、重複を除いた{yRev?.raw_n}件の出品タイトルを1件ずつ確認しました。
             旧ボトルと2024年の復刻版は、出品タイトルの表記で分けています。どちらの表記もない出品は、別の区分にしました。
             アードベッグ13年（バッチ17）・ドルチェ・8年・10年などの別ボトル、ミニボトル、箱のみ・空き瓶、セット出品は除いています。
-            <strong>3区分とも件数（n）が20件未満のため、中央値は掲載せず、落札額の範囲と件数のみを示しています。</strong>
+            <strong>旧ボトルと復刻版の区分は件数（n）が20件未満のため、どちらの表記もない区分は旧ボトルと復刻版が混在しているため、中央値は掲載していません。落札額の範囲と件数のみを示しています。</strong>
           </p>
           <div className="table-wrapper">
             <table>
@@ -182,7 +182,7 @@ export default function Ardbeg17KaitoriPage() {
               {bands.map((b, i) => (
                 <span key={b.note}>{i > 0 ? "と、" : ""}{b.note}{b.n}件（{range(b)}）</span>
               ))}
-              に分かれていました。前者は旧ボトル、後者は復刻版と同じ価格帯ですが、タイトルからはどちらか判別できないため、区分には含めていません。
+              に分かれていました。45,000円以上は旧ボトル、30,000円以下は復刻版に近い価格帯で、40,000円台はどちらの価格帯にも当たりません。いずれもタイトルからは旧ボトルか復刻版かを判別できないため、区分には含めていません。
             </p>
           )}
 
@@ -236,7 +236,7 @@ export default function Ardbeg17KaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>MHD モエ ヘネシー ディアジオ「<a href={off.prtimes} className={linkCls} rel="noopener" target="_blank">1997年、アードベッグ蒸留所の操業再開後初めてリリースされた伝説のウイスキー「アードベッグ 17年」四半世紀の時を経て復活！</a>」（PR TIMES・2024年9月12日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yRev?.query}」。タイトルを目視で確認し、IQRで外れ値を確認。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yRev?.query}」。タイトルを目視で確認し、IQRで外れ値を確認。n&lt;20の区分と、旧ボトル・復刻版が混在する区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

@@ -4,11 +4,11 @@
     "17-old": {
       "label": "アードベッグ 17年（出品タイトルに旧ボトル・オールドボトルと明記）",
       "query": "アードベッグ 17年／ARDBEG 17",
-      "fetched_at": "2026-11-14",
+      "fetched_at": "2026-12-13",
       "end_date_from": "2026-06-28",
       "end_date_to": "2026-09-15",
-      "raw_n": 43,
-      "title_filtered_n": 3,
+      "raw_n": 55,
+      "title_filtered_n": 4,
       "filtered_n": 3,
       "median": null,
       "q1": null,
@@ -27,16 +27,16 @@
     "17-revival": {
       "label": "アードベッグ 17年（出品タイトルにコミッティ等と明記＝2024年の復刻版）",
       "query": "アードベッグ 17年／ARDBEG 17",
-      "fetched_at": "2026-11-14",
+      "fetched_at": "2026-12-13",
       "end_date_from": "2026-07-26",
-      "end_date_to": "2026-11-08",
-      "raw_n": 43,
-      "title_filtered_n": 12,
-      "filtered_n": 12,
+      "end_date_to": "2026-12-11",
+      "raw_n": 55,
+      "title_filtered_n": 15,
+      "filtered_n": 15,
       "median": null,
       "q1": null,
       "q3": null,
-      "min": 19500,
+      "min": 19000,
       "max": 25300,
       "insufficient": true,
       "regex": {
@@ -50,21 +50,21 @@
     "17-unmarked": {
       "label": "アードベッグ 17年（旧・復刻の表記なし）",
       "query": "アードベッグ 17年／ARDBEG 17",
-      "fetched_at": "2026-11-14",
-      "end_date_from": "2026-05-21",
-      "end_date_to": "2026-11-03",
-      "raw_n": 43,
-      "title_filtered_n": 18,
-      "filtered_n": 18,
+      "fetched_at": "2026-12-13",
+      "end_date_from": "2026-06-19",
+      "end_date_to": "2026-12-06",
+      "raw_n": 55,
+      "title_filtered_n": 25,
+      "filtered_n": 25,
       "median": null,
       "q1": null,
       "q3": null,
       "min": 20500,
-      "max": 52800,
-      "insufficient": true,
+      "max": 54000,
+      "insufficient": false,
       "regex": {
         "require": "(?:17|１７)\\s*年|17\\s*YEARS?",
-        "exclude": "難あり|ジャンク|目減り|液量減少|液面低下|コルク\\s*(?:破損|折れ)|訳\\s*ア\\s*リ|訳あり|ラベル不良|中身無し|バランタイン|空瓶|旧ボトル|オールドボトル|コミッティ|Legend\\s*Returns|帰ってきた|13\\s*年|バッチ|ドルチェ|DOLCE",
+        "exclude": "難あり|ジャンク|目減り|液量減少|液面低下|コルク\\s*(?:破損|折れ)|訳\\s*ア\\s*リ|訳あり|ラベル不良|中身無し|バランタイン|空瓶|旧ボトル|オールドボトル|コミッティ|Legend\\s*Returns|帰ってきた|13\\s*年|バッチ|ドルチェ|DOLCE|ボウモア|BOWMORE",
         "ml": [
           700
         ]
@@ -73,20 +73,27 @@
         {
           "note": "45,000円以上で落札された出品",
           "n": 5,
-          "min": 45650,
-          "max": 52800
+          "min": 47740,
+          "max": 54000
+        },
+        {
+          "note": "40,000円台で落札された出品",
+          "n": 5,
+          "min": 40700,
+          "max": 40700
         },
         {
           "note": "30,000円以下で落札された出品",
-          "n": 13,
+          "n": 15,
           "min": 20500,
           "max": 30000
         }
-      ]
+      ],
+      "median_note": "旧ボトルと復刻版が混在する区分のため、件数が20件以上でも中央値は出さない"
     }
   },
   "official": {
     "prtimes": "https://prtimes.jp/main/html/rd/p/000000739.000006986.html",
-    "checked_at": "2026-11-14"
+    "checked_at": "2026-12-13"
   }
 }
