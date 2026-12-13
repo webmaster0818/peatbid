@@ -1,0 +1,131 @@
+{
+ "slug": "rintaro-whisky-teika",
+ "official": {
+  "heavychar": "https://www.chiyomusubi.co.jp/products/detail/348",
+  "mizunara": "https://www.chiyomusubi.co.jp/products/detail/376",
+  "sherry": "https://www.chiyomusubi.co.jp/products/detail/392",
+  "chestnut": "https://www.chiyomusubi.co.jp/products/detail/409",
+  "chestnut_cs": "https://www.chiyomusubi.co.jp/products/detail/410",
+  "madeira": "https://www.chiyomusubi.co.jp/products/detail/415",
+  "madeira_cs": "https://www.chiyomusubi.co.jp/products/detail/416",
+  "cat": "https://www.chiyomusubi.co.jp/products/list?category_id=36",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "mizunara": {
+   "label": "林太郎 Mizunara 3年（700ml・50%）",
+   "query": "林太郎 ウイスキー／林太郎 シングルモルト／千代むすび ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-06-25",
+   "end_date_to": "2026-11-23",
+   "raw_n": 273,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 19000,
+   "max": 20000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:林太郎|RINTARO|Rintaro))(?=.*(?:ミズナラ|Mizunara|MIZUNARA))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "heavychar": {
+   "label": "林太郎 Heavy Char 3年（700ml・50%）",
+   "query": "林太郎 ウイスキー／林太郎 シングルモルト",
+   "fetched_at": "2026-12-13",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 273,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:林太郎|RINTARO|Rintaro))(?=.*(?:Heavy|HEAVY|ヘビー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "sherry": {
+   "label": "林太郎 Sherry 3年（700ml・50%）",
+   "query": "林太郎 ウイスキー／林太郎 シングルモルト",
+   "fetched_at": "2026-12-13",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 273,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:林太郎|RINTARO|Rintaro))(?=.*(?:Sherry|SHERRY|シェリー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "chestnut": {
+   "label": "林太郎 Chestnut 3年（700ml・50%／CS 59.8%）",
+   "query": "林太郎 ウイスキー／林太郎 シングルモルト",
+   "fetched_at": "2026-12-13",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 273,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:林太郎|RINTARO|Rintaro))(?=.*(?:Chestnut|CHESTNUT|チェスナット|栗))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "madeira": {
+   "label": "林太郎 Madeira Wine 3年（700ml・50%／CS 55.8%）",
+   "query": "林太郎 ウイスキー／林太郎 シングルモルト",
+   "fetched_at": "2026-12-13",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 273,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:林太郎|RINTARO|Rintaro))(?=.*(?:Madeira|MADEIRA|マデイラ|マディラ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

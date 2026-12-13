@@ -1,0 +1,35 @@
+{
+ "slug": "yabu-whisky-teika",
+ "official": {
+  "pr": "https://prtimes.jp/main/html/rd/p/000000004.000152703.html",
+  "shop": "https://shop.yabu-distillery.co.jp/products/yabu-single-malt",
+  "top": "https://yabu-distillery.co.jp/",
+  "news_shop": "https://yabu-distillery.co.jp/blogs/news",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "yabu": {
+   "label": "養父シングルモルトウイスキー（700ml・48%）",
+   "query": "養父 ウイスキー／養父 シングルモルト",
+   "fetched_at": "2026-12-13",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 145,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:養父|YABU|Yabu))(?=.*(?:シングルモルト|Single\\s*Malt|SINGLE\\s*MALT))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|New\\s*Born|NEW\\s*BORN|ニューボーン|Festival|フェスティバル",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

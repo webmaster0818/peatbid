@@ -250,6 +250,11 @@ export default function ArticlesIndexPage() {
               { name: "吉田電材 ウイスキー", slug: "yoshidadenzai-whisky-teika" },
               { name: "アマハニャン", slug: "amahanyan-teika" },
               { name: "三郎丸 龍虎", slug: "saburomaru-ryuko-teika" },
+              { name: "養父 ウイスキー", slug: "yabu-whisky-teika" },
+              { name: "林太郎 ウイスキー", slug: "rintaro-whisky-teika" },
+              { name: "小牧 ウイスキー", slug: "komaki-whisky-teika" },
+              { name: "ヤズーカ ウイスキー", slug: "yazuka-whisky-teika" },
+              { name: "八海山 ウイスキー", slug: "hakkaisan-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

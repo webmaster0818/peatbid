@@ -1,0 +1,79 @@
+{
+ "slug": "hakkaisan-whisky-teika",
+ "official": {
+  "lp": "https://www.hakkaisan.co.jp/uonuma-whisky/",
+  "ec_blog": "https://ec-hakkaisan.com/blogs/pickup/hakkaisan-ricewhisky-2026-limited",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "l2026": {
+   "label": "Hakkaisan シングルグレーン 魚沼8年 ライスウイスキー 2026LIMITED（700ml・52%）",
+   "query": "八海山 ウイスキー／魚沼 ライスウイスキー／Hakkaisan 魚沼",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-20",
+   "end_date_to": "2026-12-06",
+   "raw_n": 20,
+   "title_filtered_n": 6,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 18300,
+   "max": 18500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:魚沼|UONUMA))(?=.*(?:8年|8\\s*years|８年))(?=.*2026)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|2025",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "l2025": {
+   "label": "Hakkaisan シングルグレーン 魚沼8年 ライスウイスキー 2025LIMITED（700ml・52%）",
+   "query": "八海山 ウイスキー／魚沼 ライスウイスキー／Hakkaisan 魚沼",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-02",
+   "end_date_to": "2026-11-09",
+   "raw_n": 20,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 14000,
+   "max": 18700,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:魚沼|UONUMA))(?=.*(?:8年|8\\s*years|８年))(?=.*2025)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|2026",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "none": {
+   "label": "魚沼8年（年版の表記なし）",
+   "query": "八海山 ウイスキー／魚沼 ライスウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-09-25",
+   "end_date_to": "2026-12-08",
+   "raw_n": 20,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 14999,
+   "max": 21800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:魚沼|UONUMA))(?=.*(?:8年|8\\s*years|８年))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|2025|2026",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

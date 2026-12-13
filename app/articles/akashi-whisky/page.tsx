@@ -247,6 +247,7 @@ export default function AkashiWhiskyPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/komaki-whisky-teika/" className={linkCls}>小牧 ウイスキー（酒呑・産霊）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
               <li><Link href="/articles/nikka-frontier-teika/" className={linkCls}>ニッカ フロンティアの定価と落札額</Link></li>
               <li><Link href="/articles/madoromi-bartender-amahagan/" className={linkCls}>アマハガン まどろみバーメイドボトルの価格と落札額</Link></li>

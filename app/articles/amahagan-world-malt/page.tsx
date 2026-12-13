@@ -279,6 +279,7 @@ export default function AmahaganWorldMaltPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/yazuka-whisky-teika/" className={linkCls}>YAZŪKA（ヤズーカ）の定価</Link></li>
               <li><Link href="/articles/madoromi-bartender-amahagan/" className={linkCls}>まどろみバーメイドボトルの定価と落札額</Link></li>
               <li><Link href="/articles/amahanyan-teika/" className={linkCls}>アマハニャン（ひこにゃんコラボ）の定価</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>シングルモルトあかしの定価と落札額</Link></li>

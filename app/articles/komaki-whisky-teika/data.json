@@ -1,0 +1,60 @@
+{
+ "slug": "komaki-whisky-teika",
+ "official": {
+  "syuten": "https://www.komakiwhisky.com/products/syuten/",
+  "musubi": "https://www.komakiwhisky.com/products/musubi/",
+  "products": "https://www.komakiwhisky.com/products/",
+  "news_yoyaku": "https://www.komakiwhisky.com/news/yoyaku/",
+  "news_musubi2": "https://www.komakiwhisky.com/news/musubi-tyuusen/",
+  "news_launch": "https://www.komakiwhisky.com/news/launch-1st/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "syuten": {
+   "label": "小牧ウイスキー 酒呑 Syuten / Signature First Edition（700ml・46%）",
+   "query": "小牧 ウイスキー／小牧 酒呑／小牧醸造 ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-12-12",
+   "end_date_to": "2026-12-12",
+   "raw_n": 285,
+   "title_filtered_n": 6,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6325,
+   "max": 6348,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:酒呑|Syuten|SYUTEN))(?=.*(?:小牧|KOMAKI|Komaki))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|産霊|Musubi",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "musubi": {
+   "label": "小牧ウイスキー 産霊 Musubi / Prestige First Edition（700ml・48%）",
+   "query": "小牧 産霊／小牧 ウイスキー",
+   "fetched_at": "2026-12-13",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 285,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:産霊|Musubi|MUSUBI))(?=.*(?:小牧|KOMAKI|Komaki))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|酒呑|Syuten",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

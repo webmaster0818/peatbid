@@ -242,6 +242,7 @@ export default function ShindoWhiskyTeikaPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/rintaro-whisky-teika/" className={linkCls}>林太郎 ウイスキー（千代むすび酒造）の定価</Link></li>
               <li><Link href="/articles/kameda-distillery-whisky/" className={linkCls}>新潟亀田蒸溜所のウイスキー</Link></li>
               <li><Link href="/articles/togouchi-misty-teika/" className={linkCls}>戸河内 MISTYの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>

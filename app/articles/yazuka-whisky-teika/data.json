@@ -1,0 +1,101 @@
+{
+ "slug": "yazuka-whisky-teika",
+ "official": {
+  "artists": "https://www.romanbeer.com/item/artists/",
+  "checked_at": "2026-12-13"
+ },
+ "yahoo": {
+  "father": {
+   "label": "YAZŪKA Father Ride on AMAHAGAN（700ml・47%）",
+   "query": "ヤズーカ／YAZUKA",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-10-15",
+   "end_date_to": "2026-10-15",
+   "raw_n": 15,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6000,
+   "max": 6000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ヤズーカ|YAZUKA|YAZŪKA))(?=.*(?:Father|FATHER|ファザー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|、|BEAUTIFUL|Beautiful|ビューティフル|BURN|バーン|TALI|タリ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "beautiful": {
+   "label": "YAZŪKA BEAUTIFUL Ride on AMAHAGAN（700ml・47%）",
+   "query": "ヤズーカ／YAZUKA",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-14",
+   "end_date_to": "2026-11-04",
+   "raw_n": 15,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3595,
+   "max": 7000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ヤズーカ|YAZUKA|YAZŪKA))(?=.*(?:BEAUTIFUL|Beautiful|ビューティフル))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|、|Father|FATHER|ファザー|BURN|バーン|TALI|タリ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "burn": {
+   "label": "YAZŪKA ワールド ブレンデッド “BURN”（700ml・47%）",
+   "query": "ヤズーカ／YAZUKA",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-05",
+   "end_date_to": "2026-11-04",
+   "raw_n": 15,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3925,
+   "max": 4950,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ヤズーカ|YAZUKA|YAZŪKA))(?=.*(?:BURN|バーン))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|、|Father|FATHER|ファザー|BEAUTIFUL|ビューティフル|TALI|タリ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "tali": {
+   "label": "YAZŪKA ワールドモルト “TALI”（700ml・47%）",
+   "query": "ヤズーカ／YAZUKA",
+   "fetched_at": "2026-12-13",
+   "end_date_from": "2026-08-27",
+   "end_date_to": "2026-10-28",
+   "raw_n": 15,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3421,
+   "max": 4510,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ヤズーカ|YAZUKA|YAZŪKA))(?=.*(?:TALI|タリ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|、|Father|FATHER|ファザー|BEAUTIFUL|ビューティフル|BURN|バーン",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

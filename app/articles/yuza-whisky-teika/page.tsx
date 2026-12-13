@@ -260,6 +260,7 @@ export default function YuzaWhiskyTeikaPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/yabu-whisky-teika/" className={linkCls}>養父 ウイスキー（養父蒸溜所）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
               <li><Link href="/articles/kameda-distillery-whisky/" className={linkCls}>新潟亀田蒸溜所のウイスキーの価格と落札額</Link></li>
               <li><Link href="/articles/kuju-whisky-teika/" className={linkCls}>久住 ウイスキー（久住蒸溜所）の定価一覧</Link></li>

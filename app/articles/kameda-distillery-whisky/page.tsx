@@ -270,6 +270,7 @@ export default function KamedaDistilleryWhiskyPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/hakkaisan-whisky-teika/" className={linkCls}>八海山 ウイスキー（魚沼8年 ライスウイスキー）の定価</Link></li>
               <li><Link href="/articles/yuza-whisky-teika/" className={linkCls}>遊佐 ウイスキー（YUZA）の定価一覧と落札額</Link></li>
               <li><Link href="/articles/yoshidadenzai-whisky-teika/" className={linkCls}>吉田電材蒸留所（新潟県村上市）のウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link></li>
