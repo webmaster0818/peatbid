@@ -282,6 +282,7 @@ export default function AmahaganWorldMaltPage() {
               <li><Link href="/articles/yazuka-whisky-teika/" className={linkCls}>YAZŪKA（ヤズーカ）の定価</Link></li>
               <li><Link href="/articles/madoromi-bartender-amahagan/" className={linkCls}>まどろみバーメイドボトルの定価と落札額</Link></li>
               <li><Link href="/articles/amahanyan-teika/" className={linkCls}>アマハニャン（ひこにゃんコラボ）の定価</Link></li>
+              <li><Link href="/articles/samachagan-teika/" className={linkCls}>サマチャガン（sAMAcHAGAN）の定価</Link></li>
               <li><Link href="/articles/akashi-whisky/" className={linkCls}>シングルモルトあかしの定価と落札額</Link></li>
               <li><Link href="/articles/gaiaflow-blended-m/" className={linkCls}>ガイアフロー ブレンデッドMの定価と落札額</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取価格</Link></li>

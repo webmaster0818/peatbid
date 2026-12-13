@@ -1,0 +1,130 @@
+{
+ "slug": "ontake-whisky-teika",
+ "official": {
+  "pr_first": "https://prtimes.jp/main/html/rd/p/000000022.000036237.html",
+  "pr_bourbon": "https://prtimes.jp/main/html/rd/p/000000026.000036237.html",
+  "pr_2025": "https://prtimes.jp/main/html/rd/p/000000028.000036237.html",
+  "pr_isc": "https://prtimes.jp/main/html/rd/p/000000046.000036237.html",
+  "pr_mizunara": "https://prtimes.jp/main/html/rd/p/000000037.000036237.html",
+  "pr_no18": "https://prtimes.jp/main/html/rd/p/000000040.000036237.html",
+  "pr_hioki": "https://prtimes.jp/main/html/rd/p/000000039.000036237.html",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "o2025": {
+   "label": "JAPANESE SINGLE MALT WHISKY 御岳 2025（700ml・43%）",
+   "query": "御岳 ウイスキー／御岳 シングルモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-18",
+   "end_date_to": "2026-12-13",
+   "raw_n": 241,
+   "title_filtered_n": 133,
+   "filtered_n": 126,
+   "median": 7480,
+   "q1": 7150,
+   "q3": 7698,
+   "min": 6250,
+   "max": 8580,
+   "insufficient": false,
+   "regex": {
+    "require": "(?=.*(?:御岳|ONTAKE|NTAKE))(?=.*2025)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|日置|Hioki|HIOKI|CRAZY|ぐらんぶる|菱刈|HISHIKARI|掛け軸|掛軸|百世不磨|TOYAMA|粋撰|BaPhare|S&W|シングルカスク\\s*3年|オーナーズ|2023|2024|BOURBON|Bourbon|バーボン|MIZUNARA|ミズナラ|FIRST|ファースト\\s*エディション",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "f2023": {
+   "label": "御岳 THE FIRST EDITION 2023（700ml・43%）",
+   "query": "御岳 ウイスキー／御岳 シングルモルト／ONTAKE ウイスキー",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-12",
+   "end_date_to": "2026-12-10",
+   "raw_n": 241,
+   "title_filtered_n": 20,
+   "filtered_n": 17,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6490,
+   "max": 8288,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:御岳|ONTAKE|NTAKE))(?=.*2023)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|日置|Hioki|HIOKI|CRAZY|ぐらんぶる|菱刈|HISHIKARI|掛け軸|掛軸|百世不磨|TOYAMA|粋撰|BaPhare|S&W|シングルカスク\\s*3年|オーナーズ|2024|2025|BOURBON|Bourbon|バーボン|MIZUNARA|ミズナラ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "b2024": {
+   "label": "御岳 THE FIRST EDITION BOURBON BARRELS（700ml・43%）",
+   "query": "御岳 ウイスキー／御岳 シングルモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-11-12",
+   "end_date_to": "2026-11-27",
+   "raw_n": 241,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8000,
+   "max": 9900,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:御岳|ONTAKE|NTAKE))(?=.*(?:BOURBON|Bourbon|バーボン))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|日置|Hioki|HIOKI|CRAZY|ぐらんぶる|菱刈|HISHIKARI|掛け軸|掛軸|百世不磨|TOYAMA|粋撰|BaPhare|S&W|シングルカスク\\s*3年|オーナーズ|2023|2025|MIZUNARA|ミズナラ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "mz2025": {
+   "label": "御岳 THE FIRST EDITION 2025 MIZUNARA（700ml・43%）",
+   "query": "御岳 ウイスキー／御岳 シングルモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 241,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:御岳|ONTAKE|NTAKE))(?=.*(?:MIZUNARA|ミズナラ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|日置|Hioki|HIOKI|CRAZY|ぐらんぶる|菱刈|HISHIKARI|掛け軸|掛軸|百世不磨|TOYAMA|粋撰|BaPhare|S&W|シングルカスク\\s*3年|オーナーズ",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "no18": {
+   "label": "SINGLE CASK STRENGTH JAPANESE WHISKY 御岳 No.18（700ml・55%）",
+   "query": "御岳 ウイスキー／御岳 シングルモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 241,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:御岳|ONTAKE|NTAKE))(?=.*(?:No\\.?\\s*18|NO\\.?\\s*18))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|日置|Hioki|HIOKI|CRAZY|ぐらんぶる|菱刈|HISHIKARI|掛け軸|掛軸|百世不磨|TOYAMA|粋撰|BaPhare|S&W|シングルカスク\\s*3年|オーナーズ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

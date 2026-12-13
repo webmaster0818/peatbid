@@ -255,6 +255,11 @@ export default function ArticlesIndexPage() {
               { name: "小牧 ウイスキー", slug: "komaki-whisky-teika" },
               { name: "ヤズーカ ウイスキー", slug: "yazuka-whisky-teika" },
               { name: "八海山 ウイスキー", slug: "hakkaisan-whisky-teika" },
+              { name: "御岳 ウイスキー", slug: "ontake-whisky-teika" },
+              { name: "サマチャガン", slug: "samachagan-teika" },
+              { name: "三郎丸 エンペラー", slug: "saburomaru-emperor-teika" },
+              { name: "霧島 ウイスキー", slug: "kirishima-whisky-teika" },
+              { name: "羽生 ジェネシス", slug: "hanyu-genesis-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

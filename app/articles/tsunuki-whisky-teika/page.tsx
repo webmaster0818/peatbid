@@ -251,6 +251,7 @@ export default function TsunukiWhiskyTeikaPage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/malt-duo-tsunuki-akkeshi/" className={linkCls}>マルス モルトデュオ 津貫×厚岸の定価</Link></li>
               <li><Link href="/articles/mars-the-ya-teika/" className={linkCls}>マルス The Y.A.の定価</Link></li>
+              <li><Link href="/articles/ontake-whisky-teika/" className={linkCls}>御岳 ウイスキー（西酒造 御岳蒸留所）の定価</Link></li>
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス駒ヶ岳の買取価格</Link></li>
               <li><Link href="/articles/shindo-whisky-teika/" className={linkCls}>SHINDO ウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>

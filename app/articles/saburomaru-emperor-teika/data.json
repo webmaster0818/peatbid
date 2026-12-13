@@ -1,0 +1,56 @@
+{
+ "slug": "saburomaru-emperor-teika",
+ "official": {
+  "pr": "https://kyodonewsprwire.jp/release/202406212524",
+  "saburomaru": "https://www.wakatsuru.co.jp/saburomaru/",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "std": {
+   "label": "三郎丸Ⅳ THE EMPEROR 通常版（700ml・48%）",
+   "query": "三郎丸 エンペラー／三郎丸Ⅳ／三郎丸 EMPEROR／三郎丸 IV",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-01",
+   "end_date_to": "2026-12-02",
+   "raw_n": 32,
+   "title_filtered_n": 20,
+   "filtered_n": 19,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12001,
+   "max": 16313,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*三郎丸)(?=.*(?:Ⅳ|IV|EMPEROR|エンペラー|W THE))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|一口樽|シングルカスク|百世不磨|ULTIMATE|2020-2025|Ⅴ|\\bV\\b|瓶|カスク|60\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "cs": {
+   "label": "三郎丸Ⅳ THE EMPEROR カスクストレングス（700ml・60%）",
+   "query": "三郎丸 エンペラー／三郎丸Ⅳ／三郎丸 EMPEROR／三郎丸 IV",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-06",
+   "raw_n": 32,
+   "title_filtered_n": 6,
+   "filtered_n": 6,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 21998,
+   "max": 40150,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*三郎丸)(?=.*(?:Ⅳ|IV|EMPEROR|エンペラー|W THE))(?=.*(?:カスクストレングス|60\\s*[%％]))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|一口樽|シングルカスク|百世不磨|ULTIMATE|2020-2025|Ⅴ|\\bV\\b|瓶|48\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

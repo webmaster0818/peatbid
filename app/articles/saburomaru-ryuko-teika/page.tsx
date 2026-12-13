@@ -235,6 +235,7 @@ export default function SaburomaruRyukoTeikaPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/saburomaru-gyokuto/" className={linkCls}>三郎丸 玉兎の定価</Link></li>
+              <li><Link href="/articles/saburomaru-emperor-teika/" className={linkCls}>三郎丸Ⅳ THE EMPEROR（エンペラー）の定価</Link></li>
               <li><Link href="/articles/saburomaru-guilty-gear/" className={linkCls}>三郎丸 ギルティギアの定価</Link></li>
               <li><Link href="/articles/kanosuke-kaitori/" className={linkCls}>シングルモルト嘉之助の買取相場</Link></li>
               <li><Link href="/articles/far-east-of-peat/" className={linkCls}>ファーイーストオブピートの定価</Link></li>

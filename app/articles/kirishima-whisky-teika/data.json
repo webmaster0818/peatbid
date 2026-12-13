@@ -1,0 +1,82 @@
+{
+ "slug": "kirishima-whisky-teika",
+ "official": {
+  "pr": "https://prtimes.jp/main/html/rd/p/000000031.000081249.html",
+  "shop2y": "https://kirishima.shop-pro.jp/?pid=191466563",
+  "shop531": "https://kirishima.shop-pro.jp/?pid=192605302",
+  "shopynb": "https://kirishima.shop-pro.jp/?pid=192085982",
+  "shopcat": "https://kirishima.shop-pro.jp/?mode=cate&cbid=2945695&csid=0",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "k2y": {
+   "label": "シングルモルトウイスキー 霧島 AGED 2 YEARS（700ml・50%）",
+   "query": "霧島 ウイスキー／霧島 シングルモルト／霧島 2YEARS",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 799,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ウイスキー|ウィスキー|WHISKY|Whisky|モルト))(?=.*霧島)(?=.*(?:2\\s*YEARS|2年))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|531|焼酎",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "k531": {
+   "label": "シングルモルトウイスキー 霧島 531（700ml・53.1%）",
+   "query": "霧島 531",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 799,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ウイスキー|ウィスキー|WHISKY|Whisky|モルト))(?=.*霧島)(?=.*531)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|焼酎",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "ynb": {
+   "label": "シングルモルトウイスキー 横川 ニューボーン シェリー樽熟成（700ml・48%）",
+   "query": "横川 ニューボーン／横川 シングルモルト",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 799,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*(?:ウイスキー|ウィスキー|WHISKY|Whisky|モルト))(?=.*横川)(?=.*(?:ニューボーン|NEW\\s*BORN|New\\s*Born))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|焼酎",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

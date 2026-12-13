@@ -1,0 +1,80 @@
+{
+ "slug": "hanyu-genesis-teika",
+ "official": {
+  "pr_genesis": "https://prtimes.jp/main/html/rd/p/000000009.000068190.html",
+  "pr_larga": "https://prtimes.jp/main/html/rd/p/000000011.000068190.html",
+  "at_tone": "https://www.atpress.ne.jp/news/444365",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "genesis": {
+   "label": "羽生 GENESIS（700ml・51%）",
+   "query": "羽生 GENESIS／羽生 ジェネシス",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-22",
+   "end_date_to": "2026-11-16",
+   "raw_n": 15,
+   "title_filtered_n": 9,
+   "filtered_n": 9,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 22770,
+   "max": 48950,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*羽生)(?=.*(?:GENESIS|ジェネシス|(?i:genesis)))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "larga": {
+   "label": "TONE-トーン-羽生 ラルガメンテ シングルモルトダブルカスク（700ml・51%）",
+   "query": "羽生 ラルガメンテ／TONE 羽生",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-19",
+   "end_date_to": "2026-12-12",
+   "raw_n": 15,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 9900,
+   "max": 12999,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*ラルガメンテ)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "tone": {
+   "label": "TONE-トーン-羽生 ワールドモルト（700ml・48%）",
+   "query": "TONE 羽生",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-09",
+   "end_date_to": "2026-11-29",
+   "raw_n": 15,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4587,
+   "max": 7425,
+   "insufficient": true,
+   "regex": {
+    "require": "(?=.*羽生)(?=.*(?:TONE|トーン))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ラルガメンテ|歌舞伎|KABUKI",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

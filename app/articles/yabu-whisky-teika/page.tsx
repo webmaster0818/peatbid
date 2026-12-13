@@ -196,6 +196,7 @@ export default function YabuWhiskyTeikaPage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/komaki-whisky-teika/" className={linkCls}>小牧 ウイスキー（小牧醸造）の定価</Link></li>
               <li><Link href="/articles/ryuka-whisky-teika/" className={linkCls}>琉歌 ウイスキーの定価</Link></li>
+              <li><Link href="/articles/hanyu-genesis-teika/" className={linkCls}>羽生 ジェネシス（羽生GENESIS）の定価</Link></li>
               <li><Link href="/articles/tsunuki-whisky-teika/" className={linkCls}>津貫 ウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
