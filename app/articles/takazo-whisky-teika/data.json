@@ -1,0 +1,107 @@
+{
+ "slug": "takazo-whisky-teika",
+ "official": {
+  "pr26": "https://prtimes.jp/main/html/rd/p/000000078.000025633.html",
+  "pr24": "https://prtimes.jp/main/html/rd/p/000000055.000025633.html",
+  "shop_page": "https://shop.meirishurui.com/pages/takazo",
+  "shop_first": "https://shop.meirishurui.com/products/takazo-the-first",
+  "shop_cs": "https://shop.meirishurui.com/products/takazo-the-first-cask-strength",
+  "shop_plum": "https://shop.meirishurui.com/products/takazo-pure-malt-whisky-reborn-plum-wine-cask-finish",
+  "shop_mizu": "https://shop.meirishurui.com/products/takazo-pure-malt-whisky-reborn-mizunara-cask-finish",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "first": {
+   "label": "高藏 the First（700ml・48%）",
+   "query": "高藏 the First／高藏 ウイスキー",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-11-14",
+   "end_date_to": "2026-12-01",
+   "raw_n": 162,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5500,
+   "max": 9000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:高藏|高蔵|髙藏|TAKAZO))(?=.*(?:the\\s*First|ザ\\s*ファースト))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|カスクストレングス|CASK\\s*STRENGTH|61\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "firstcs": {
+   "label": "高藏 the First CASK STRENGTH（700ml・61%）",
+   "query": "高藏 the First／高藏 ウイスキー",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-11-16",
+   "end_date_to": "2026-11-16",
+   "raw_n": 162,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 22400,
+   "max": 22400,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:高藏|高蔵|髙藏|TAKAZO))(?=.*(?:the\\s*First|ザ\\s*ファースト))(?=.*(?:カスクストレングス|CASK\\s*STRENGTH|61\\s*[%％]))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|48\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "plum": {
+   "label": "REBORN PLUM WINE CASK FINISH（700ml・46%）",
+   "query": "高藏 ウイスキー／TAKAZO",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-08-27",
+   "end_date_to": "2026-11-08",
+   "raw_n": 162,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1700,
+   "max": 2900,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:高藏|高蔵|髙藏|TAKAZO))(?=.*(?:プラム|PLUM))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ミズナラ|MIZUNARA|First|ファースト|50\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "mizu": {
+   "label": "REBORN MIZUNARA CASK FINISH（700ml・46%）",
+   "query": "高藏 ウイスキー／TAKAZO",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-09-14",
+   "end_date_to": "2026-11-21",
+   "raw_n": 162,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2970,
+   "max": 3740,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:高藏|高蔵|髙藏|TAKAZO))(?=.*(?:ミズナラ|MIZUNARA))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|プラム|PLUM|First|ファースト",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

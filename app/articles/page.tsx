@@ -265,6 +265,11 @@ export default function ArticlesIndexPage() {
               { name: "三郎丸 ラバーズ", slug: "saburomaru-lovers-teika" },
               { name: "嘉之助 ハイボール", slug: "kanosuke-highball-teika" },
               { name: "長濱 コーヒーカスク", slug: "nagahama-coffee-cask-teika" },
+              { name: "馬追 ウイスキー", slug: "maoi-whisky-teika" },
+              { name: "高藏 ウイスキー", slug: "takazo-whisky-teika" },
+              { name: "駒ヶ岳 ピーテッド", slug: "komagatake-peated-sherry-teika" },
+              { name: "ラッキーキャット ウイスキー", slug: "lucky-cat-whisky-teika" },
+              { name: "燦景 ウイスキー", slug: "sankei-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -255,6 +255,7 @@ export default function TsunukiWhiskyTeikaPage() {
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス駒ヶ岳の買取価格</Link></li>
               <li><Link href="/articles/shindo-whisky-teika/" className={linkCls}>SHINDO ウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/komagatake-peated-sherry-teika/" className={linkCls}>駒ヶ岳 ピーテッド（Peated × Sherry）の定価</Link></li>
             </ul>
           </div>
         </article>

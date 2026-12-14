@@ -199,6 +199,7 @@ export default function YabuWhiskyTeikaPage() {
               <li><Link href="/articles/hanyu-genesis-teika/" className={linkCls}>羽生 ジェネシス（羽生GENESIS）の定価</Link></li>
               <li><Link href="/articles/tsunuki-whisky-teika/" className={linkCls}>津貫 ウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/maoi-whisky-teika/" className={linkCls}>馬追 ウイスキー（馬追蒸溜所）の定価</Link></li>
             </ul>
           </div>
         </article>

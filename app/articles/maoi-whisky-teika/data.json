@@ -1,0 +1,55 @@
+{
+ "slug": "maoi-whisky-teika",
+ "official": {
+  "pr": "https://prtimes.jp/main/html/rd/p/000000003.000154464.html",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "aud": {
+   "label": "メタモルフォシス 3年 Audax（500ml・50%）",
+   "query": "馬追 ウイスキー／メタモルフォシス",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-12-12",
+   "end_date_to": "2026-12-12",
+   "raw_n": 19,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5500,
+   "max": 5500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:馬追|MAOI))(?=.*(?:メタモルフォシス|Metamorphosis))(?=.*3\\s*年)(?=.*(?:Audax|アウダクス))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ビショップ|Bishop",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "bis": {
+   "label": "メタモルフォシス 3年 Bishop（500ml・50%）",
+   "query": "馬追 ウイスキー／メタモルフォシス",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-12-10",
+   "end_date_to": "2026-12-10",
+   "raw_n": 19,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5110,
+   "max": 5110,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:馬追|MAOI))(?=.*(?:メタモルフォシス|Metamorphosis))(?=.*3\\s*年)(?=.*(?:Bishop|ビショップ))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|アウダクス|Audax",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

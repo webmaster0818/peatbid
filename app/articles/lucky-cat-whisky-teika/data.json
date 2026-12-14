@@ -1,0 +1,300 @@
+{
+ "slug": "lucky-cat-whisky-teika",
+ "official": {
+  "brand": "https://www.hombo.co.jp/item/whisky/lucky-cat/",
+  "p_cl": "https://www.hombo.co.jp/product/the-luckycat-double-individuals-choco-and-luna/",
+  "p_so": "https://www.hombo.co.jp/product/the-luckycat-solla/",
+  "p_mh": "https://www.hombo.co.jp/product/the-lucky-cat-double-individuals-may-and-hana/",
+  "p_hc": "https://www.hombo.co.jp/product/the-lucky-cat-double-individuals-hana-and-choco/",
+  "p_ml": "https://www.hombo.co.jp/product/the-lucky-cat-double-individuals-may-and-luna/",
+  "p_lu": "https://www.hombo.co.jp/product/the-luckycat-luna/",
+  "p_ch": "https://www.hombo.co.jp/product/the-luckycat-choco/",
+  "p_ha": "https://www.hombo.co.jp/product/the-luckycat-hana/",
+  "p_my": "https://www.hombo.co.jp/product/the-luckycat-may/",
+  "p_mi": "https://www.hombo.co.jp/product/the-luckycat-mint/",
+  "p_as": "https://www.hombo.co.jp/product/the-luckycat-ash/",
+  "p_sp": "https://www.hombo.co.jp/product/the-luckycat-sun/",
+  "n_cl": "https://www.hombo.co.jp/2026/new-product/20260218-newproduct-whisky/",
+  "n_so": "https://www.hombo.co.jp/2025/new-product/20251117-newproduct-whisky/",
+  "n_mh": "https://www.hombo.co.jp/2025/new-product/20250214-newproduct-whisky/",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "cl": {
+   "label": "Double Individuals Choco & Luna（第十二弾・43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-04",
+   "end_date_to": "2026-12-06",
+   "raw_n": 136,
+   "title_filtered_n": 17,
+   "filtered_n": 16,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4598,
+   "max": 7000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:チョコ|Choco))(?=.*(?:ルナ|Luna))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|ミント|Mint|アッシュ|Ash|サン\\b|Sun\\b|メイ|May|ハナ|Hana",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "so": {
+   "label": "Solla（第十一弾・43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-12",
+   "end_date_to": "2026-12-06",
+   "raw_n": 136,
+   "title_filtered_n": 24,
+   "filtered_n": 23,
+   "median": 5500,
+   "q1": 5000,
+   "q3": 6048,
+   "min": 4510,
+   "max": 6890,
+   "insufficient": false,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:ソラ|Solla))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|メイ|May|ハナ|Hana|チョコ|Choco|ルナ|Luna|ミント|Mint|アッシュ|Ash|サン|Sun",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "mh": {
+   "label": "Double Individuals May & Hana（第十弾・43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-08",
+   "end_date_to": "2026-12-06",
+   "raw_n": 136,
+   "title_filtered_n": 11,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4026,
+   "max": 7258,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:メイ|May))(?=.*(?:ハナ|Hana))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|ミント|Mint|アッシュ|Ash|サン\\b|Sun\\b|チョコ|Choco|ルナ|Luna",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "hc": {
+   "label": "Double Individuals Hana & Choco（43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-24",
+   "end_date_to": "2026-10-22",
+   "raw_n": 136,
+   "title_filtered_n": 14,
+   "filtered_n": 14,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4950,
+   "max": 7101,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:ハナ|Hana))(?=.*(?:チョコ|Choco))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|ミント|Mint|アッシュ|Ash|サン\\b|Sun\\b|メイ|May|ルナ|Luna",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "ml": {
+   "label": "Double Individuals May & Luna（43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-21",
+   "end_date_to": "2026-12-13",
+   "raw_n": 136,
+   "title_filtered_n": 12,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3988,
+   "max": 7000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:メイ|May))(?=.*(?:ルナ|Luna))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|ミント|Mint|アッシュ|Ash|サン\\b|Sun\\b|チョコ|Choco|ハナ|Hana",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "lu": {
+   "label": "Luna（40%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-06-28",
+   "end_date_to": "2026-12-07",
+   "raw_n": 136,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5500,
+   "max": 8000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:ルナ|Luna))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|メイ|May|ハナ|Hana|チョコ|Choco|ミント|Mint|アッシュ|Ash|サン|Sun",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "ch": {
+   "label": "Choco（40%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-07-12",
+   "end_date_to": "2026-12-07",
+   "raw_n": 136,
+   "title_filtered_n": 9,
+   "filtered_n": 8,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4620,
+   "max": 7200,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:チョコ|Choco))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|メイ|May|ハナ|Hana|ルナ|Luna|ミント|Mint|アッシュ|Ash|サン|Sun|50\\s*[%％]",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "ha": {
+   "label": "Hana（43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-09-02",
+   "end_date_to": "2026-12-07",
+   "raw_n": 136,
+   "title_filtered_n": 5,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6215,
+   "max": 12222,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:ハナ|Hana))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|メイ|May|チョコ|Choco|ルナ|Luna|ミント|Mint|アッシュ|Ash|サン|Sun",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "my": {
+   "label": "May（40%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-10-19",
+   "end_date_to": "2026-10-19",
+   "raw_n": 136,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 14800,
+   "max": 14800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:メイ|May))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|ハナ|Hana|チョコ|Choco|ルナ|Luna|ミント|Mint|アッシュ|Ash|サン|Sun",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "mi": {
+   "label": "Mint（43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-08-13",
+   "end_date_to": "2026-11-07",
+   "raw_n": 136,
+   "title_filtered_n": 4,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 12000,
+   "max": 13748,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:ミント|Mint))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|メイ|May|ハナ|Hana|チョコ|Choco|ルナ|Luna|アッシュ|Ash|サン|Sun",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "as": {
+   "label": "Ash（43%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-08-17",
+   "end_date_to": "2026-12-06",
+   "raw_n": 136,
+   "title_filtered_n": 5,
+   "filtered_n": 5,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 15000,
+   "max": 30000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:アッシュ|Ash))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|[&＆]|アマハガン|碧|西郷|岩井|駒[ヶケ]岳|ソラ|Solla|メイ|May|ハナ|Hana|チョコ|Choco|ルナ|Luna|ミント|Mint|サン|Sun",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "sp": {
+   "label": "Sun Port & Madeira Cask Finish（39%）",
+   "query": "ラッキーキャット ウイスキー／Lucky Cat",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-11-04",
+   "end_date_to": "2026-12-13",
+   "raw_n": 136,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 37948,
+   "max": 48849,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:ラッキー\\s*・?\\s*キャット|Lucky\\s*Cat))(?=.*(?:サン|Sun))(?=.*(?:ポート|Port))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|ソラ|メイ|ハナ|チョコ|ルナ|ミント|アッシュ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

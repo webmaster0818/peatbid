@@ -1,0 +1,33 @@
+{
+ "slug": "sankei-whisky-teika",
+ "official": {
+  "pr": "https://prtimes.jp/main/html/rd/p/000000652.000006894.html",
+  "lp": "https://kurand.jp/pages/sankei",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "sk": {
+   "label": "燦景 -sankei-（500ml・43%）",
+   "query": "燦景／燦景 ウイスキー",
+   "fetched_at": "2026-12-14",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 441,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:燦景))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}

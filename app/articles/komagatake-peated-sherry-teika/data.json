@@ -1,0 +1,34 @@
+{
+ "slug": "komagatake-peated-sherry-teika",
+ "official": {
+  "news_px": "https://www.hombo.co.jp/2026/new-product/20260930-newproduct-whisky/",
+  "pdf_std": "https://www.hombo.co.jp/hombo-mars/wp-content/uploads/2025/07/20250729_new_whisky.pdf",
+  "news_200": "https://www.hombo.co.jp/2026/new-product/20260824-newproduct-whisky/",
+  "checked_at": "2026-12-14"
+ },
+ "yahoo": {
+  "px": {
+   "label": "シングルモルト駒ヶ岳 Peated × Sherry（700ml・50%）",
+   "query": "駒ヶ岳 ピーテッド／駒ヶ岳 Peated",
+   "fetched_at": "2026-12-14",
+   "end_date_from": "2026-10-08",
+   "end_date_to": "2026-11-24",
+   "raw_n": 40,
+   "title_filtered_n": 15,
+   "filtered_n": 11,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8041,
+   "max": 8888,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*駒[ヶケが]岳)(?=.*(?:Peated|ピーテッド))(?=.*(?:Sherry|シェリー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|おまとめ|福袋|各種|及び|シングルカスク|ヘビリー|穂坂|ホサカ|8年|7年|2018|Y\\.A|嘉之助",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

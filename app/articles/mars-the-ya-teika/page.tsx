@@ -264,6 +264,7 @@ export default function MarsTheYaTeikaPage() {
               <li><Link href="/articles/mars-whisky-shinshu-teika/" className={linkCls}>マルスウイスキー 信州の定価</Link></li>
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス駒ヶ岳の買取価格</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/lucky-cat-whisky-teika/" className={linkCls}>ザ・ラッキーキャット（マルスウイスキー）の定価</Link></li>
             </ul>
           </div>
         </article>

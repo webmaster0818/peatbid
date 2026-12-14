@@ -238,6 +238,7 @@ export default function HinomaruWhiskyHitachinoTeikaPage() {
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
               <li><Link href="/articles/hinomaru-whisky-kome-teika/" className={linkCls}>日の丸ウイスキー KOMEの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/takazo-whisky-teika/" className={linkCls}>高藏 ウイスキー（茨城・高藏蒸留所）の定価</Link></li>
             </ul>
           </div>
         </article>

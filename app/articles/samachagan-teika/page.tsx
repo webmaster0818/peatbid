@@ -238,6 +238,7 @@ export default function SamachaganTeikaPage() {
               <li><Link href="/articles/amahagan-world-malt/" className={linkCls}>アマハガン ワールドモルトの定価</Link></li>
               <li><Link href="/articles/yazuka-whisky-teika/" className={linkCls}>ヤズーカ ウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/sankei-whisky-teika/" className={linkCls}>燦景 -sankei-（テキーラ樽熟成）の価格</Link></li>
             </ul>
           </div>
         </article>
