@@ -125,7 +125,7 @@ export default function OsuzuyamaWhiskyTeikaPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li><strong>OSUZU MALTの46%ボトル（Chestnut・American Oak・Sakura・Cedar Barrel）は、いずれも700ml 13,530円（税込）</strong>です。</li>
               <li>2023年に出た<strong>Chestnut Barrel のカスクストレングス（59%）は15,994円</strong>、パク・ソジュン氏が参画した<strong>26 Twenty-Six 2025 editionは16,500円</strong>です。</li>
-              <li>新作の多くは尾鈴山蒸留所の公式オンラインショップで抽選販売されています。</li>
+              <li>新作の多くは尾鈴山蒸留所の公式オンラインショップで抽選販売されています。2026年12月14日時点では、表の6商品とも同ショップで「ただいま品切れ中です」の表示です。</li>
               <li>当サイトの集計では、Chestnut Barrel（46%）の落札中央値は公式価格の前後です（{fetchedAt}時点）。</li>
             </ul>
           </div>
@@ -162,7 +162,7 @@ export default function OsuzuyamaWhiskyTeikaPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※価格は尾鈴山蒸留所 公式オンラインショップの各商品ページに表示されている税込価格（カッコ内は同ページの税抜価格）です。本数は公表されていないため「—」にしています（{off.checked_at}確認）。
+            ※価格は尾鈴山蒸留所 公式オンラインショップの各商品ページに表示されている税込価格（カッコ内は同ページの税抜価格）です。本数は公表されていないため「—」にしています。表の6商品とNEW BORNの商品ページは、いずれも「ただいま品切れ中です」の表示でした（{off.checked_at}確認）。
           </p>
           <p>
             46%の4種類は、樽の種類が違うだけで価格はそろっています。2026年3月のChestnut Barrel、2025年4月のAmerican Oak Barrel、2024年3月のSakura Barrel、2023年10月のCedar Barrelは、いずれも公式オンラインショップで抽選の申込みを受け付ける形で販売されました。
