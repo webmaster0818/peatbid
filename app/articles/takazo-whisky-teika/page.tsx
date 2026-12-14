@@ -243,6 +243,7 @@ export default function TakazoWhiskyTeikaPage() {
               <li><Link href="/articles/yabu-whisky-teika/" className={linkCls}>養父 ウイスキーの定価</Link></li>
               <li><Link href="/articles/maoi-whisky-teika/" className={linkCls}>馬追 ウイスキー（馬追蒸溜所）の定価</Link></li>
               <li><Link href="/articles/shindo-whisky-teika/" className={linkCls}>SHINDO（新道蒸溜所）の定価</Link></li>
+              <li><Link href="/articles/hidatakayama-whisky-teika/" className={linkCls}>飛騨高山 ウイスキー（飛騨高山蒸溜所）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
           </div>

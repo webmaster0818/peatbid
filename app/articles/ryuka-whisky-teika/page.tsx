@@ -247,6 +247,7 @@ export default function RyukaWhiskyTeikaPage() {
               <li><Link href="/articles/tsunuki-whisky-teika/" className={linkCls}>津貫 ウイスキーの定価</Link></li>
               <li><Link href="/articles/kirishima-whisky-teika/" className={linkCls}>霧島 ウイスキー（霧島横川蒸留所）の定価</Link></li>
               <li><Link href="/articles/shindo-whisky-teika/" className={linkCls}>SHINDO ウイスキーの定価</Link></li>
+              <li><Link href="/articles/masahiro-whisky-teika/" className={linkCls}>まさひろ ウイスキー（昌廣）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
           </div>

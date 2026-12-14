@@ -1,0 +1,56 @@
+{
+ "slug": "masahiro-whisky-teika",
+ "official": {
+  "sm": "https://shop.masahiro.co.jp/view/item/000000000278",
+  "bl": "https://shop.masahiro.co.jp/view/item/000000000214",
+  "checked_at": "2026-12-15"
+ },
+ "yahoo": {
+  "sm": {
+   "label": "昌廣 シングルモルトウイスキー 2026 Limited Edition（700ml・43%）",
+   "query": "昌廣 ウイスキー／まさひろ ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-08-12",
+   "end_date_to": "2026-09-26",
+   "raw_n": 6,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2420,
+   "max": 5940,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:昌廣|まさひろ|MASAHIRO))(?=.*シングルモルト)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ|ニューボーン|ブレンデッド",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "bl": {
+   "label": "昌廣 ブレンデッドウイスキー（700ml・47%）",
+   "query": "昌廣 ウイスキー／まさひろ ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-09-27",
+   "end_date_to": "2026-09-27",
+   "raw_n": 6,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2580,
+   "max": 2580,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:昌廣|まさひろ|MASAHIRO))(?=.*ブレンデッド)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ|シングルモルト",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

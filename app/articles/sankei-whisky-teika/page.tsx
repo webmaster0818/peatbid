@@ -234,6 +234,7 @@ export default function SankeiWhiskyTeikaPage() {
               <li><Link href="/articles/samachagan-teika/" className={linkCls}>サマチャガン（長濱蒸溜所）の定価</Link></li>
               <li><Link href="/articles/amahagan-world-malt/" className={linkCls}>アマハガン ワールドモルトの定価</Link></li>
               <li><Link href="/articles/komaki-whisky-teika/" className={linkCls}>小牧 ウイスキーの定価</Link></li>
+              <li><Link href="/articles/tenkyo-whisky-teika/" className={linkCls}>天鏡 ウイスキー（KAZE）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
           </div>

@@ -1,0 +1,56 @@
+{
+ "slug": "tenkyo-whisky-teika",
+ "official": {
+  "pr12": "https://prtimes.jp/main/html/rd/p/000000012.000167236.html",
+  "pr16": "https://prtimes.jp/main/html/rd/p/000000016.000167236.html",
+  "checked_at": "2026-12-15"
+ },
+ "yahoo": {
+  "lg": {
+   "label": "KAZE Founder’s Reserve LEGACY（700ml）",
+   "query": "KAZE ウイスキー／天鏡 ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-12-14",
+   "end_date_to": "2026-12-14",
+   "raw_n": 2,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 6500,
+   "max": 6500,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:KAZE|天鏡))(?=.*(?:LEGACY|レガシー))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ|921",
+    "ml": [
+     700
+    ]
+   }
+  },
+  "k921": {
+   "label": "KAZE 921 FIRST EDITION 2026（700ml・61.7%）",
+   "query": "KAZE ウイスキー／天鏡 ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 2,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:KAZE|天鏡))(?=.*921)",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

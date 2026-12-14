@@ -270,6 +270,11 @@ export default function ArticlesIndexPage() {
               { name: "駒ヶ岳 ピーテッド", slug: "komagatake-peated-sherry-teika" },
               { name: "ラッキーキャット ウイスキー", slug: "lucky-cat-whisky-teika" },
               { name: "燦景 ウイスキー", slug: "sankei-whisky-teika" },
+              { name: "まさひろ ウイスキー", slug: "masahiro-whisky-teika" },
+              { name: "野沢温泉 ウイスキー", slug: "nozawa-onsen-whisky-teika" },
+              { name: "天鏡 ウイスキー", slug: "tenkyo-whisky-teika" },
+              { name: "飛騨高山 ウイスキー", slug: "hidatakayama-whisky-teika" },
+              { name: "京都みやこ ウイスキー", slug: "kyoto-miyako-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

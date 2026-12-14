@@ -245,6 +245,7 @@ export default function ShindoWhiskyTeikaPage() {
               <li><Link href="/articles/rintaro-whisky-teika/" className={linkCls}>林太郎 ウイスキー（千代むすび酒造）の定価</Link></li>
               <li><Link href="/articles/kameda-distillery-whisky/" className={linkCls}>新潟亀田蒸溜所のウイスキー</Link></li>
               <li><Link href="/articles/togouchi-misty-teika/" className={linkCls}>戸河内 MISTYの定価</Link></li>
+              <li><Link href="/articles/kyoto-miyako-whisky-teika/" className={linkCls}>京都みやこ ウイスキー（京都ウイスキー 西陣織）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
             </ul>

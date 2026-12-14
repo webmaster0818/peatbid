@@ -1,0 +1,33 @@
+{
+ "slug": "nozawa-onsen-whisky-teika",
+ "official": {
+  "pr": "https://prtimes.jp/main/html/rd/p/000000032.000089162.html",
+  "pr0": "https://prtimes.jp/main/html/rd/p/000000028.000089162.html",
+  "checked_at": "2026-12-15"
+ },
+ "yahoo": {
+  "bh": {
+   "label": "野沢温泉蒸留所 Barrel Hall Series（700ml・47%）",
+   "query": "野沢温泉 ウイスキー／野沢温泉蒸留所",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-12-14",
+   "end_date_to": "2026-12-14",
+   "raw_n": 11,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 23000,
+   "max": 23000,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*野沢温泉)(?=.*(?:WHISKY|ウイスキー|Barrel\\s*Hall))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ|山崎|白州",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}

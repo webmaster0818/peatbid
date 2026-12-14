@@ -1,0 +1,104 @@
+{
+ "slug": "hidatakayama-whisky-teika",
+ "official": {
+  "ms": "https://www.whisky-hida.com/products/malty-smoky/",
+  "fs": "https://www.whisky-hida.com/products/fruity-smooth/",
+  "list": "https://www.whisky-hida.com/products/",
+  "news": "https://www.whisky-hida.com/%e9%a3%9b%e9%a8%a8%e9%ab%98%e5%b1%b1%e8%92%b8%e6%ba%9c%e6%89%80-%e3%82%b8%e3%83%a3%e3%83%91%e3%83%8b%e3%83%bc%e3%82%ba%e3%82%b7%e3%83%b3%e3%82%b0%e3%83%ab%e3%83%a2%e3%83%ab%e3%83%88%e7%99%ba%e5%a3%b2/",
+  "checked_at": "2026-12-15"
+ },
+ "yahoo": {
+  "msm": {
+   "label": "モルティ・スモーキー（500ml・50%）",
+   "query": "飛騨高山蒸溜所／飛騨高山 ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-10-29",
+   "end_date_to": "2026-10-29",
+   "raw_n": 3,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2583,
+   "max": 2583,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*飛騨高山)(?=.*(?:モルティ|MALTY))(?=.*(?:スモーキ|SMOKY))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "fsm": {
+   "label": "フルーティ・スムース（500ml・50%）",
+   "query": "飛騨高山蒸溜所／飛騨高山 ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-10-29",
+   "end_date_to": "2026-10-29",
+   "raw_n": 3,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2253,
+   "max": 2253,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*飛騨高山)(?=.*(?:フルーティ|FRUITY))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "msa": {
+   "label": "2024 モルティ・ソルティ（500ml・50%）",
+   "query": "飛騨高山蒸溜所／飛騨高山 ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 3,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*飛騨高山)(?=.*(?:ソルティ|SALTY))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ",
+    "ml": [
+     500
+    ]
+   }
+  },
+  "ssh": {
+   "label": "2024 スウィート・シェリー（500ml・50%）",
+   "query": "飛騨高山蒸溜所／飛騨高山 ウイスキー",
+   "fetched_at": "2026-12-15",
+   "end_date_from": "2026-11-04",
+   "end_date_to": "2026-11-04",
+   "raw_n": 3,
+   "title_filtered_n": 1,
+   "filtered_n": 1,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 1648,
+   "max": 1648,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*飛騨高山)(?=.*(?:スウィート|スイート|SWEET))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ジン|GIN|ベビー|ミニ",
+    "ml": [
+     500
+    ]
+   }
+  }
+ }
+}
