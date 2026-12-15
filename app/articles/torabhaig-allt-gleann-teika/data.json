@@ -1,0 +1,34 @@
+{
+ "slug": "torabhaig-allt-gleann-teika",
+ "official": {
+  "pr6": "https://prtimes.jp/main/html/rd/p/000000006.000072034.html",
+  "pr7": "https://prtimes.jp/main/html/rd/p/000000007.000072034.html",
+  "brand": "https://www.torabhaig.com/",
+  "checked_at": "2026-12-16"
+ },
+ "yahoo": {
+  "ag": {
+   "label": "トルベイグ アルトグラン（700ml・46%）",
+   "query": "トルベイグ／torabhaig",
+   "fetched_at": "2026-12-16",
+   "end_date_from": "2026-10-23",
+   "end_date_to": "2026-12-13",
+   "raw_n": 23,
+   "title_filtered_n": 4,
+   "filtered_n": 4,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4840,
+   "max": 8800,
+   "insufficient": true,
+   "regex": {
+    "require": "(?i)(?=.*(?:トルベイグ|トラベイグ|torabhaig))(?=.*(?:アルトグラン|allt\\s?gleann))",
+    "exclude": "空|グラス|セット|まとめ|[2-9]本|[２-９]\\s*本|飲み比べ|[&＆＋+]|おまとめ|福袋|各種|及び|ミニ|バッチストレングス|batch",
+    "ml": [
+     700
+    ]
+   }
+  }
+ }
+}
