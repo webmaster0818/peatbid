@@ -1377,3 +1377,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 ### 2026-12-15 朝ルーチン（tomomi-2・G）
 - 02時 kwexp の「朝に確認」3件を発表元で再確認（curl 既定UA・12/15）：天鏡＝PR TIMES 12.167236（LEGACY 本体7,500円・税込8,250円・原料原産地「英国製造（グレーンウイスキー、モルトウイスキー）」）・16.167236（921 本体25,000円・税込27,500円・61.7%・921本・「英国製造（モルトウイスキー、グレーンウイスキー）」）で価格一致。ただし本文が両商品とも後者の順で引用していたため、商品ごとの表記に直し、FAQ はかぎ括弧を外した。飛騨高山＝malty-smoky・fruity-smooth とも 3,960円（込）・500ml・50%・2026年1月・1万本程度予定・公式に「シングルモルトではなく、またジャパニーズウイスキーの規格でもありません」と明記＝一致。原材料名の引用を公式表記「モルト、グレーン｛イギリス製造、国内製造(飛騨高山蒸溜所製造)(モルトウイスキー)｝」に。まさひろ＝item 278 希望小売・参考小売 5,940円（税込）/5,400円（税別）・限定5,000本・JW規格準拠、item 214 ブレンデッド 2,970円（税込）は希望小売の表記なし＝本文の「公式通販の販売価格」の書き方で一致（12/9 の昌廣ブレンデッド単独 skip とは矛盾しない＝定価頁にはしない）・変更なし。
 - build（heap8192・go ファイル後 共有ロック 09:56〜10:00）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,160）・heading-lint 0 → rsync -anvc の deleting は旧 buildId のみ → rsync --delete（--exclude .git/_not-found/functions）→ porcelain のパスだけ add。計測 href（deploy 全 HTML）px.a8 10,793・www14.a8 16,740・rentracks 29,920 不変。source 4e0480646・deploy a25338dfa0f（10:19 反映）。trust-audit /author/ C3 は否定文＝誤検知・変更なし。
+
+### 2026-12-16 kw-expansion（whisky-taru-blog queue・「定価」型）深夜02時の回: 新規1記事 ✅本番反映済み
+- 新規（手書き page.tsx＋data.json）: torabhaig-allt-gleann-teika（明石酒類醸造 PR TIMES 6.72034〔2023/3/31・700ml 46度・価格 8,800円税込・2023年4月より発売〕／7.72034〔2023/5/10・TWSC2023 金賞・5/19 から数量限定〕・蒸溜所公式ショップ Ch.2 £62／Batch Strength £83〔英国価格・BS の国内価格は未確認＝表に入れず〕）。リリースの表記は「価格」（希望小売の語なし）と本文に明記。
+- ヤフオク 12/16 取得（トルベイグ／torabhaig・23件をタイトル目視）: アルトグラン 700ml 4件 4,840〜8,800円＝n<20 範囲のみ。
+- skip（queue に理由）: ベンネヴィス 10年（アサヒ公式にフォートウィリアムのみ・価格なし）・タムデュー 12年（スリーリバーズ）・イエローローズ オブ テキサス・オマー（都光は直販価格のみ）・レダイグ 10年・リッテンハウス ライ・マクタラ マラ（ウィスク・イーに価格なし）。ミクターズ・ミクターズ ライ・アスタモリスは朝に確認のため空欄のまま。
+- 導線: /articles/ 定価セクション・isle-of-raasay→トルベイグ。track-record 700記事・3,161URL・解説/総合 190。sitemap 新規1 lastmod 12-16。
+- build（heap8192・共有ロック 02:08〜02:13・fde-built 済み）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,161）・trust-audit check_page 指摘0 → rsync -anvc の deleting は旧 buildId のみ → rsync --delete（--exclude .git/_not-found/functions）。source 4a3df2aa4・deploy 74b26ca31cc（02:22 反映・200/h1・/articles/・raasay リンク・sitemap 3,161・/api/contact 400・robots Sitemap 行）。
