@@ -229,6 +229,7 @@ export default function IsleOfRaasayPage() {
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/ncnean-whisky/" className={linkCls}>ノックニーアンの定価と落札額</Link></li>
               <li><Link href="/articles/torabhaig-allt-gleann-teika/" className={linkCls}>トルベイグ アルトグランの定価</Link></li>
+              <li><Link href="/articles/lindores-abbey-teika/" className={linkCls}>リンドーズアビーの定価（同じ都光の取り扱い）</Link></li>
               <li><Link href="/articles/kilkerran-teika/" className={linkCls}>キルケランの定価と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
               <li><Link href="/articles/whisky-sell-guide/" className={linkCls}>ウイスキーの売り方ガイド</Link></li>

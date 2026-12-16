@@ -1,0 +1,93 @@
+{
+ "slug": "lindores-abbey-teika",
+ "official": {
+  "toko_mcd": "https://www.toko-t.co.jp/selection/whisky_singlemalt/1a-y8o22j/",
+  "toko_brand": "https://www.toko-t.co.jp/selection/whisky/?country=scotland",
+  "pr54": "https://prtimes.jp/main/html/rd/p/000000054.000145363.html",
+  "pr108": "https://prtimes.jp/main/html/rd/p/000000108.000145363.html",
+  "brand": "https://lindoresabbeydistillery.com/",
+  "checked_at": "2026-12-16"
+ },
+ "yahoo": {
+  "mcd": {
+   "label": "リンドーズ シングルモルト MCDXCIV（700ml）",
+   "query": "リンドーズ／lindores／リンドーズ アビー／MCDXCIV／ティロン",
+   "fetched_at": "2026-12-16",
+   "end_date_from": "2026-06-23",
+   "end_date_to": "2026-12-07",
+   "raw_n": 51,
+   "title_filtered_n": 12,
+   "filtered_n": 12,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 2640,
+   "max": 6490,
+   "insufficient": true
+  },
+  "tiron": {
+   "label": "ティロン（2024・2025 の合計・700ml）",
+   "query": "リンドーズ／lindores／リンドーズ アビー／MCDXCIV／ティロン",
+   "fetched_at": "2026-12-16",
+   "end_date_from": "2026-08-17",
+   "end_date_to": "2026-11-22",
+   "raw_n": 51,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3955,
+   "max": 4480,
+   "insufficient": true
+  },
+  "fjc1": {
+   "label": "フライアー ジョン コー チャプター1（700ml）",
+   "query": "リンドーズ／lindores／リンドーズ アビー／MCDXCIV／ティロン",
+   "fetched_at": "2026-12-16",
+   "end_date_from": "2026-10-21",
+   "end_date_to": "2026-11-18",
+   "raw_n": 51,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 4900,
+   "max": 5700,
+   "insufficient": true
+  },
+  "fjc2": {
+   "label": "フライアー ジョン コー チャプター2（700ml）",
+   "query": "リンドーズ／lindores／リンドーズ アビー／MCDXCIV／ティロン",
+   "fetched_at": "2026-12-16",
+   "end_date_from": "2026-07-12",
+   "end_date_to": "2026-09-27",
+   "raw_n": 51,
+   "title_filtered_n": 2,
+   "filtered_n": 2,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 5890,
+   "max": 8000,
+   "insufficient": true
+  },
+  "fjc3": {
+   "label": "フライアー ジョン コー チャプター3（700ml）",
+   "query": "リンドーズ／lindores／リンドーズ アビー／MCDXCIV／ティロン",
+   "fetched_at": "2026-12-16",
+   "end_date_from": null,
+   "end_date_to": null,
+   "raw_n": 51,
+   "title_filtered_n": 0,
+   "filtered_n": 0,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": null,
+   "max": null,
+   "insufficient": true
+  }
+ }
+}
