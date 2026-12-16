@@ -1384,3 +1384,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip（queue に理由）: ベンネヴィス 10年（アサヒ公式にフォートウィリアムのみ・価格なし）・タムデュー 12年（スリーリバーズ）・イエローローズ オブ テキサス・オマー（都光は直販価格のみ）・レダイグ 10年・リッテンハウス ライ・マクタラ マラ（ウィスク・イーに価格なし）。ミクターズ・ミクターズ ライ・アスタモリスは朝に確認のため空欄のまま。
 - 導線: /articles/ 定価セクション・isle-of-raasay→トルベイグ。track-record 700記事・3,161URL・解説/総合 190。sitemap 新規1 lastmod 12-16。
 - build（heap8192・共有ロック 02:08〜02:13・fde-built 済み）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,161）・trust-audit check_page 指摘0 → rsync -anvc の deleting は旧 buildId のみ → rsync --delete（--exclude .git/_not-found/functions）。source 4a3df2aa4・deploy 74b26ca31cc（02:22 反映・200/h1・/articles/・raasay リンク・sitemap 3,161・/api/contact 400・robots Sitemap 行）。
+
+### 2026-12-16 kw-expansion（whiskymag queue・「定価」型）20時の回: 新規1記事 ✅本番反映済み
+- 新規（手書き page.tsx＋data.json）: lindores-abbey-teika（国内正規販売代理店 都光 公式商品ページ selection/whisky_singlemalt/1a-y8o22j＝MCDXCIV (1494) 700ml 希望小売価格（税抜）¥7,000・JAN 5060638170228〔度数は記載なし＝書かない〕／PR TIMES 54.145363〔2025/6/25・ティロン2024 49.4% 8,000円+税・6/27 発売・360本〕／108.145363〔2026/6/11・ティロン2025 9,000円税別 240本・フライアー ジョン コー Ch.3 60.2% 10,000円税別 120本・6/16 発売〕）。税込は税抜×1.1 の計算値と明記。
+- ヤフオク 12/16 取得（リンドーズ／lindores／リンドーズ アビー／MCDXCIV／ティロン・リンドーズを含む51件をタイトル目視・/tmp/pbkw121620/s/cls.py）: 全区分 n<20＝範囲のみ（MCDXCIV 12〔2,640〜6,490〕・ティロン 2・FJC Ch.1 3・Ch.2 2・Ch.3 0）。
+- skip（queue に理由）: ホワイトピーク（ファイブニーズ PR に価格なし）・グレングラント メジャーリザーブ・ペンダーリン/ラグ（ウィスク・イー＝オープン価格）・アナンデール（「想定販売価格」＝朝に確認）・グレンウィヴィス（RUDDER 販売価格のみ）・ノックドゥー（既存 ancnoc-12-teika）ほか輸入元価格を確認できない15語。
+- 導線: /articles/ 定価セクション・isle-of-raasay→リンドーズ（同じ都光）。track-record 701記事・3,162URL・解説/総合 191。sitemap 新規1 lastmod 12-16。
+- build（heap8192・共有ロック 20:26〜20:30・fde-built 済み）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,162）・trust-audit check_page 指摘0・heading-lint 0 → rsync -anvc の deleting は旧 buildId のみ → rsync --delete（--exclude .git/_not-found/functions）。計測 href（deploy diff）px.a8 10,436・www14.a8 16,026・rentracks 28,843 増減0。source 4503dd964・deploy 562d0b1f6b1（200/h1・/articles/・raasay リンク・sitemap）。
