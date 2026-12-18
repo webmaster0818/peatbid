@@ -1391,3 +1391,6 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - skip（queue に理由）: ホワイトピーク（ファイブニーズ PR に価格なし）・グレングラント メジャーリザーブ・ペンダーリン/ラグ（ウィスク・イー＝オープン価格）・アナンデール（「想定販売価格」＝朝に確認）・グレンウィヴィス（RUDDER 販売価格のみ）・ノックドゥー（既存 ancnoc-12-teika）ほか輸入元価格を確認できない15語。
 - 導線: /articles/ 定価セクション・isle-of-raasay→リンドーズ（同じ都光）。track-record 701記事・3,162URL・解説/総合 191。sitemap 新規1 lastmod 12-16。
 - build（heap8192・共有ロック 20:26〜20:30・fde-built 済み）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,162）・trust-audit check_page 指摘0・heading-lint 0 → rsync -anvc の deleting は旧 buildId のみ → rsync --delete（--exclude .git/_not-found/functions）。計測 href（deploy diff）px.a8 10,436・www14.a8 16,026・rentracks 28,843 増減0。source 4503dd964・deploy 562d0b1f6b1（200/h1・/articles/・raasay リンク・sitemap）。
+
+### 12/18 ①朝ルーチン（G）
+- 着手可「ラプール（ランプール）輸入元」：国内の輸入元情報は 2018/9/21 の都光プレスリリース（dreamnews 0000181519「ランプール インディアン シングルモルト」43度 700ml・参考小売価格 5,800円+税＝希望小売価格ではない）だけ。都光 toko-t.co.jp の /selection/whisky/（12/18 curl）は原産国 日本・北アイルランド・スコットランド・米国のみで Rampur なし＝現行の国内輸入元・希望小売価格は確認できず、定価記事は作らない（kw-expansion queue の skip 理由を更新）。OKURA（www.wb-ookura.com）は 12/18 も 403＝回避せず据え置き。点検 /author/ C3 は「外部の監修者…による監修は受けていません」の否定文＝誤検知。サイト本体の変更なし・ビルドなし。
