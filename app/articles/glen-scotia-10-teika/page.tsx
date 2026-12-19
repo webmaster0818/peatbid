@@ -238,6 +238,7 @@ export default function GlenScotia10TeikaPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/inchmurrin-teika/" className={linkCls}>インチマリンの定価（同じロッホローモンドグループ）</Link></li>
               <li><Link href="/articles/glenturret-triple-wood-teika/" className={linkCls}>ザ・グレンタレット トリプルウッドの定価</Link></li>
               <li><Link href="/articles/kilkerran-teika/" className={linkCls}>キルケランの定価</Link></li>
               <li><Link href="/articles/hazelburn-10-teika/" className={linkCls}>ヘーゼルバーン 10年の定価</Link></li>

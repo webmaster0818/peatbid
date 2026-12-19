@@ -1,0 +1,45 @@
+{
+ "slug": "inchmurrin-teika",
+ "official": {
+  "toko_inchmurrin": "https://www.toko-t.co.jp/selection/whisky_singlemalt/yl8-ibufw/",
+  "toko_ll12": "https://www.toko-t.co.jp/selection/whisky_singlemalt/d2hdu7hlm/",
+  "toko_inchmoan": "https://www.toko-t.co.jp/selection/whisky_singlemalt/5-u3f9evg8/",
+  "toko_list": "https://www.toko-t.co.jp/selection/whisky/",
+  "brand": "https://lochlomondwhiskies.jp/products/inchmurrin-12-year-old-single-malt-whisky.html",
+  "checked_at": "2026-12-19"
+ },
+ "yahoo": {
+  "y12": {
+   "label": "ロッホローモンド インチマリン 12年（700ml）",
+   "query": "インチマリン／inchmurrin／インチマーリン／インチムリン",
+   "fetched_at": "2026-12-19",
+   "end_date_from": "2026-08-16",
+   "end_date_to": "2026-11-12",
+   "raw_n": 27,
+   "title_filtered_n": 7,
+   "filtered_n": 7,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 3000,
+   "max": 8800,
+   "insufficient": true
+  },
+  "y18": {
+   "label": "ロッホローモンド インチマリン 18年（700ml）",
+   "query": "インチマリン／inchmurrin／インチマーリン／インチムリン",
+   "fetched_at": "2026-12-19",
+   "end_date_from": "2026-08-23",
+   "end_date_to": "2026-11-01",
+   "raw_n": 27,
+   "title_filtered_n": 3,
+   "filtered_n": 3,
+   "median": null,
+   "q1": null,
+   "q3": null,
+   "min": 8910,
+   "max": 11000,
+   "insufficient": true
+  }
+ }
+}
