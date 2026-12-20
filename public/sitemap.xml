@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://peatbid.com/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://peatbid.com/articles/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://peatbid.com/tier2/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peatbid.com/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://peatbid.com/articles/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://peatbid.com/tier2/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peatbid.com/souba-ranking/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peatbid.com/souba-index/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peatbid.com/souba-hakusho/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -753,7 +753,7 @@
   <url><loc>https://peatbid.com/tier2/okinawa/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peatbid.com/tier2/osaka/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peatbid.com/tier2/saga/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peatbid.com/tier2/shiga/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peatbid.com/tier2/shimane/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peatbid.com/tier2/shizuoka/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -2500,57 +2500,57 @@
   <url><loc>https://peatbid.com/tier2/saga/yoichi-15-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://peatbid.com/tier2/saga/yoichi-20-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://peatbid.com/tier2/saga/yoichi-nv-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/ardbeg-corryvreckan-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/ardbeg-uigeadail-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/balvenie-portwood-21-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/bowmore-18-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/bowmore-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/bowmore-blackbowmore-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/chichibu-the-first-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/glenfarclas-105-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/glenfarclas-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/glenfiddich-30-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/glenmorangie-signet-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hakushu-12-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hakushu-18-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hakushu-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hakushu-nv-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hanyu-card-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hibiki-17-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hibiki-21-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hibiki-30-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/hibiki-nv-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/ichirosu-card-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/ichirosu-double-distilleries-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/ichirosu-mwr-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/karuizawa-12-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/karuizawa-30-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/laphroaig-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/macallan-12-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/macallan-18-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/macallan-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/macallan-30-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/macallan-fine-rare-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/mars-komagatake-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/miyagikyo-12-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/miyagikyo-15-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/miyagikyo-nv-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/springbank-15-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/springbank-21-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-17-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-21-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-pure-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/talisker-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-12-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-18-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-25-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-55-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-nv-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yoichi-10-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yoichi-15-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yoichi-20-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://peatbid.com/tier2/saitama/yoichi-nv-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/ardbeg-corryvreckan-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/ardbeg-uigeadail-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/balvenie-portwood-21-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/bowmore-18-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/bowmore-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/bowmore-blackbowmore-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/chichibu-the-first-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/glenfarclas-105-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/glenfarclas-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/glenfiddich-30-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/glenmorangie-signet-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hakushu-12-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hakushu-18-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hakushu-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hakushu-nv-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hanyu-card-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hibiki-17-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hibiki-21-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hibiki-30-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/hibiki-nv-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/ichirosu-card-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/ichirosu-double-distilleries-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/ichirosu-mwr-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/karuizawa-12-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/karuizawa-30-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/laphroaig-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/macallan-12-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/macallan-18-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/macallan-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/macallan-30-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/macallan-fine-rare-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/mars-komagatake-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/miyagikyo-12-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/miyagikyo-15-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/miyagikyo-nv-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/springbank-15-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/springbank-21-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-17-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-21-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/taketsuru-pure-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/talisker-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-12-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-18-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-25-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-55-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yamazaki-nv-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yoichi-10-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yoichi-15-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yoichi-20-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://peatbid.com/tier2/saitama/yoichi-nv-kaitori/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://peatbid.com/tier2/shiga/ardbeg-corryvreckan-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://peatbid.com/tier2/shiga/ardbeg-uigeadail-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://peatbid.com/tier2/shiga/balvenie-portwood-21-kaitori/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
