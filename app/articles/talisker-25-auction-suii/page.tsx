@@ -37,7 +37,7 @@ export default function Talisker25AuctionSuiiPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">タリスカー25年のオークション相場推移</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-14 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-21 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
 
           <MarketPriceCard data={priceData as Parameters<typeof MarketPriceCard>[0]["data"]} />
 
@@ -45,7 +45,7 @@ export default function Talisker25AuctionSuiiPage() {
           <div className="bg-cream/30 border border-warm-border rounded-xl p-4 mb-6 not-prose">
             <p className="text-xs text-amber-dark font-bold tracking-wider mb-2">対象銘柄</p>
             <p className="font-display text-xl font-semibold text-ink">タリスカー25年</p>
-            <p className="text-xs text-warm-gray mt-1">スコッチウイスキー / スカイ / 25年熟成 / 希少度 ミッド / 市場相場 48,808円</p>
+            <p className="text-xs text-warm-gray mt-1">スコッチウイスキー / スカイ / 25年熟成 / 希少度 ミッド / 市場相場 47,298円</p>
             <p className="text-xs text-warm-gray mt-2">→ <Link href="/articles/talisker-25-kaitori/" className="text-amber-dark underline">タリスカー25年の買取相場ガイド</Link></p>
           </div>
 
@@ -65,34 +65,34 @@ export default function Talisker25AuctionSuiiPage() {
 
           <div className="bg-cream/40 border-l-4 border-amber rounded-r-xl p-4 my-6 not-prose">
             <p className="text-xs text-amber-dark font-bold tracking-wider mb-1">この銘柄の市場データ</p>
-            <p className="text-sm text-ink leading-relaxed">直近180日のYahoo!オークションではタリスカー25年の落札が約30件確認でき、落札額の中央値は48,808円でした。流通量がやや限られ、希少性が比較的高い銘柄で、本記事の査定目安はこの実勢中央値を基準に算出しています。</p>
+            <p className="text-sm text-ink leading-relaxed">直近180日のYahoo!オークションではタリスカー25年の落札が約22件確認でき、落札額の中央値は47,298円でした。流通量がやや限られ、希少性が比較的高い銘柄で、本記事の査定目安はこの実勢中央値を基準に算出しています。</p>
           </div>
 
           <div className="bg-white border border-warm-border rounded-xl p-5 my-6 not-prose">
             <p className="text-sm font-bold text-ink mb-3">タリスカー25年の買取相場 直近12週の推移（ヤフオク落札中央値・毎週更新）</p>
             <svg viewBox="0 0 640 210" role="img" aria-label="タリスカー25年のヤフオク落札中央値の週次推移グラフ" className="w-full h-auto">
-              <line x1="66" y1="38.9" x2="622" y2="38.9" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="42.4" fontSize="10" fill="#807565" textAnchor="end">49,555</text>
-              <line x1="66" y1="97.0" x2="622" y2="97.0" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="100.5" fontSize="10" fill="#807565" textAnchor="end">48,804</text>
-              <line x1="66" y1="155.1" x2="622" y2="155.1" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="158.6" fontSize="10" fill="#807565" textAnchor="end">48,053</text>
-              <polyline points="66.0,38.9 116.5,96.7 167.1,96.7 217.6,96.7 268.2,62.6 318.7,81.9 369.3,155.1 419.8,62.6 470.4,155.1 520.9,89.3 571.5,96.7 622.0,96.7" fill="none" stroke="#C9923D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-              <circle cx="66.0" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-09-28: 49,555円（サンプル n=38件）</title></circle>
-              <circle cx="116.5" cy="96.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-05: 48,808円（サンプル n=26件）</title></circle>
-              <circle cx="167.1" cy="96.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-12: 48,808円（サンプル n=26件）</title></circle>
-              <circle cx="217.6" cy="96.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-19: 48,808円（サンプル n=26件）</title></circle>
-              <circle cx="268.2" cy="62.6" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-26: 49,249円（サンプル n=32件）</title></circle>
-              <circle cx="318.7" cy="81.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-02: 48,999円（サンプル n=30件）</title></circle>
-              <circle cx="369.3" cy="155.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-09: 48,053円（サンプル n=20件）</title></circle>
-              <circle cx="419.8" cy="62.6" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-16: 49,249円（サンプル n=24件）</title></circle>
-              <circle cx="470.4" cy="155.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-23: 48,053円（サンプル n=20件）</title></circle>
-              <circle cx="520.9" cy="89.3" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-30: 48,903円（サンプル n=28件）</title></circle>
-              <circle cx="571.5" cy="96.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-07: 48,808円（サンプル n=30件）</title></circle>
-              <circle cx="622.0" cy="96.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-14: 48,808円（サンプル n=30件）</title></circle>
-              <text x="618.0" y="86.7" fontSize="11" fontWeight="bold" fill="#8A5A18" textAnchor="end">48,808円</text>
-              <text x="66.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">9/28</text>
-              <text x="318.7" y="198" fontSize="10" fill="#807565" textAnchor="middle">11/2</text>
-              <text x="622.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">12/14</text>
+              <line x1="66" y1="38.9" x2="622" y2="38.9" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="42.4" fontSize="10" fill="#807565" textAnchor="end">49,249</text>
+              <line x1="66" y1="97.0" x2="622" y2="97.0" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="100.5" fontSize="10" fill="#807565" textAnchor="end">48,274</text>
+              <line x1="66" y1="155.1" x2="622" y2="155.1" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="158.6" fontSize="10" fill="#807565" textAnchor="end">47,298</text>
+              <polyline points="66.0,65.2 116.5,65.2 167.1,65.2 217.6,38.9 268.2,53.8 318.7,110.1 369.3,38.9 419.8,110.1 470.4,59.5 520.9,65.2 571.5,65.2 622.0,155.1" fill="none" stroke="#C9923D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="66.0" cy="65.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-05: 48,808円（サンプル n=26件）</title></circle>
+              <circle cx="116.5" cy="65.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-12: 48,808円（サンプル n=26件）</title></circle>
+              <circle cx="167.1" cy="65.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-19: 48,808円（サンプル n=26件）</title></circle>
+              <circle cx="217.6" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-26: 49,249円（サンプル n=32件）</title></circle>
+              <circle cx="268.2" cy="53.8" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-02: 48,999円（サンプル n=30件）</title></circle>
+              <circle cx="318.7" cy="110.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-09: 48,053円（サンプル n=20件）</title></circle>
+              <circle cx="369.3" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-16: 49,249円（サンプル n=24件）</title></circle>
+              <circle cx="419.8" cy="110.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-23: 48,053円（サンプル n=20件）</title></circle>
+              <circle cx="470.4" cy="59.5" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-30: 48,903円（サンプル n=28件）</title></circle>
+              <circle cx="520.9" cy="65.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-07: 48,808円（サンプル n=30件）</title></circle>
+              <circle cx="571.5" cy="65.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-14: 48,808円（サンプル n=30件）</title></circle>
+              <circle cx="622.0" cy="155.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-21: 47,298円（サンプル n=22件）</title></circle>
+              <text x="618.0" y="145.1" fontSize="11" fontWeight="bold" fill="#8A5A18" textAnchor="end">47,298円</text>
+              <text x="66.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">10/5</text>
+              <text x="318.7" y="198" fontSize="10" fill="#807565" textAnchor="middle">11/9</text>
+              <text x="622.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">12/21</text>
             </svg>
-            <p className="text-[11px] text-warm-gray leading-relaxed mt-2">期間 2026-09-28〜2026-12-14（週次12点・各点のサンプル数 n=20〜38件）。出典: ヤフオク実落札データの週次中央値（過去180日・IQR外れ値除去）・毎週月曜に更新。買取額を保証するものではありません。</p>
+            <p className="text-[11px] text-warm-gray leading-relaxed mt-2">期間 2026-10-05〜2026-12-21（週次12点・各点のサンプル数 n=20〜32件）。出典: ヤフオク実落札データの週次中央値（過去180日・IQR外れ値除去）・毎週月曜に更新。買取額を保証するものではありません。</p>
           </div>
 
 
@@ -102,10 +102,10 @@ export default function Talisker25AuctionSuiiPage() {
           </div>
 
           <h2 id="section-0">1. タリスカー25年の市場ポジションとデータ分析</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p><strong>タリスカー25年</strong>はスコッチウイスキー（スカイ）の25年熟成、度数45.8%、希少度は中程度の希少度に分類される銘柄です。</p><p>直近180日の実勢中央値は<strong>48,808円</strong>（流通サンプル30件、当サイトの集計）。価格帯としては<strong>中位帯</strong>にあたり、付属品の有無や保管状態で査定額が変動しやすく、状態の管理が査定額に影響します。</p><p>流通量は<strong>少なめ</strong>の水準です。流通はやや限られており、状態によっては査定額が高くなる傾向があります。</p><p>スコッチは蒸溜所・地域（スカイ）やボトリング、熟成年数で評価が大きく分かれます。同じ年数でも蒸溜所の人気により査定額に差が出るため、銘柄ごとの相場を踏まえた業者選びが有効です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p><strong>タリスカー25年</strong>はスコッチウイスキー（スカイ）の25年熟成、度数45.8%、希少度は中程度の希少度に分類される銘柄です。</p><p>直近180日の実勢中央値は<strong>47,298円</strong>（流通サンプル22件、当サイトの集計）。価格帯としては<strong>中位帯</strong>にあたり、付属品の有無や保管状態で査定額が変動しやすく、状態の管理が査定額に影響します。</p><p>流通量は<strong>少なめ</strong>の水準です。流通はやや限られており、状態によっては査定額が高くなる傾向があります。</p><p>スコッチは蒸溜所・地域（スカイ）やボトリング、熟成年数で評価が大きく分かれます。同じ年数でも蒸溜所の人気により査定額に差が出るため、銘柄ごとの相場を踏まえた業者選びが有効です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
 
           <h2 id="section-1">2. 週次の落札中央値の推移</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p>PeatBid がヤフオク落札中央値の週次集計を始めた 2026-05-25 のタリスカー25年は <strong>7,785円</strong>（n=88件）、最新の 2026-12-14 は <strong>48,808円</strong>（n=30件）で、この間の変化は <strong>+526.9%</strong> です。</p><p>集計した30週のうち、最も高い週は <strong>50,425円</strong>（2026-08-10）、最も低い週は <strong>7,648円</strong>（2026-06-01）です。</p><p>各週の値は過去180日分の落札結果の集計のため、週ごとの変化は緩やかに表れます。集計期間が30週分のため、数年単位の値動きについては、このデータからは判断できません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p>PeatBid がヤフオク落札中央値の週次集計を始めた 2026-05-25 のタリスカー25年は <strong>7,785円</strong>（n=88件）、最新の 2026-12-21 は <strong>47,298円</strong>（n=22件）で、この間の変化は <strong>+507.6%</strong> です。</p><p>集計した31週のうち、最も高い週は <strong>50,425円</strong>（2026-08-10）、最も低い週は <strong>7,648円</strong>（2026-06-01）です。</p><p>各週の値は過去180日分の落札結果の集計のため、週ごとの変化は緩やかに表れます。集計期間が31週分のため、数年単位の値動きについては、このデータからは判断できません。</p>` }} />
 
           <h2 id="section-2">3. 落札中央値の集計方法</h2>
           <div dangerouslySetInnerHTML={{ __html: `<p>集計の手順は、以下のとおりです（<a href="/methodology/">算出方法</a>）。</p><ol><li>銘柄ごとに定めた検索語で、700mlボトルの落札結果を取得します</li><li>第1・第3四分位から四分位範囲の1.5倍を超えて離れた値を、外れ値として除外します</li><li>残った落札価格の中央値と件数を算出します</li><li>件数が20件未満の場合は、データ不足として中央値を掲載しません</li></ol>` }} />
@@ -156,7 +156,7 @@ export default function Talisker25AuctionSuiiPage() {
             <Link href="/articles/talisker-25-kaitori/" className="block bg-white border border-warm-border rounded-xl p-4 hover:shadow-md transition-shadow"><span className="text-xs text-amber-dark font-bold">銘柄ガイド</span><p className="text-sm font-bold mt-1">タリスカー25年の買取相場ガイド</p></Link>
           </div>
 
-          <p className="text-xs text-warm-gray mt-8">※本記事の市場相場は Yahoo Auctions 過去180日落札データの中央値（取得日 2026-12-14）です。業者の買取査定額は各社の在庫状況・キャンペーンにより変動するため、最新の査定額は各業者のページでご確認ください。PRリンクを含みます。</p>
+          <p className="text-xs text-warm-gray mt-8">※本記事の市場相場は Yahoo Auctions 過去180日落札データの中央値（取得日 2026-12-21）です。業者の買取査定額は各社の在庫状況・キャンペーンにより変動するため、最新の査定額は各業者のページでご確認ください。PRリンクを含みます。</p>
         </article>
       </div>
     </>

@@ -1,11 +1,11 @@
 {
   "slug": "miyagikyo-nv",
   "label": "宮城峡NV",
-  "fetched_at": "2026-12-11T09:00:58",
+  "fetched_at": "2026-12-18T09:00:59",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E5%AE%AE%E5%9F%8E%E5%B3%A1%20%E3%83%8E%E3%83%B3%E3%82%A8%E3%82%A4%E3%82%B8",
-  "avg": 16736,
-  "max": 595000,
+  "avg": 4020,
+  "max": 4020,
   "min": null,
-  "count": 2077,
+  "count": 1,
   "ok": true
 }

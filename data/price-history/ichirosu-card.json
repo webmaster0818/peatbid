@@ -6,10 +6,10 @@
   "query_used": "イチローズモルト カード 700ml",
   "history": [],
   "latest": {
-    "date": "2026-12-14",
-    "median_jpy": 467830,
-    "sample_n": 19,
-    "raw_n": 25,
+    "date": "2026-12-21",
+    "median_jpy": 443465,
+    "sample_n": 20,
+    "raw_n": 26,
     "insufficient": true
   },
   "note": "週次自動更新で履歴を蓄積中。詳細は /methodology/ を参照。"
