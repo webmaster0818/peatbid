@@ -4,17 +4,17 @@
     "deluxe": {
       "label": "100パイパーズ デラックス（750/760ml・43%）",
       "query": "100パイパーズ",
-      "fetched_at": "2026-11-12",
-      "end_date_from": "2026-05-19",
-      "end_date_to": "2026-11-10",
-      "raw_n": 58,
-      "title_filtered_n": 30,
-      "filtered_n": 28,
+      "fetched_at": "2026-12-20",
+      "end_date_from": "2026-06-26",
+      "end_date_to": "2026-12-10",
+      "raw_n": 61,
+      "title_filtered_n": 32,
+      "filtered_n": 30,
       "median": 1649,
       "q1": 1210,
-      "q3": 2068,
+      "q3": 2033,
       "min": 990,
-      "max": 3600,
+      "max": 2376,
       "insufficient": false,
       "regex": {
         "require": "パイパーズ|PIPERS",
@@ -28,14 +28,14 @@
     "12": {
       "label": "100パイパーズ 12年 プレミアム（750ml・43%）",
       "query": "100パイパーズ",
-      "fetched_at": "2026-11-12",
-      "end_date_from": "2026-05-24",
-      "end_date_to": "2026-10-28",
-      "raw_n": 58,
+      "fetched_at": "2026-12-20",
+      "end_date_from": "2026-06-25",
+      "end_date_to": "2026-12-17",
+      "raw_n": 61,
       "title_filtered_n": 12,
       "filtered_n": 12,
-      "median": 3150,
-      "q1": 2311,
+      "median": 3565,
+      "q1": 2142,
       "q3": 4000,
       "min": 1200,
       "max": 4070,
@@ -51,6 +51,6 @@
   },
   "official": {
     "pernod": "https://www.pernod-ricard.com/en/brands/100-pipers",
-    "checked_at": "2026-11-12"
+    "checked_at": "2026-12-20"
   }
 }
