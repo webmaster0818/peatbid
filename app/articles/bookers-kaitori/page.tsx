@@ -7,6 +7,8 @@ import data from "./data.json";
 //    ブッカーズは国内正規品が 750ml のため、fetch-yahoo-medians.py の 700ml 前提の関数は使わず、
 //    同じ closedsearch・extract_items・JUNK_RE・iqr_filter・n>=20 の規則で 750ml 版を手元で集計した（スクリプト本体は未変更）。
 // ⚠️ 旧ボトルはボトルごとの差が大きいため中央値を出さない。
+// 2026-12-22 ヤフオク取り直し（直近150件・終了 10/18〜12/22）。WNBA カード2件・2本出品1件は目視で除外（/tmp/pb1222/upd.py）。
+//   Beam 公式は 12/22 再確認。サントリー商品情報ページは 403＝11/07 確認値のまま sp.checked_at で表示。
 
 type Yahoo = {
   query: string;
@@ -22,11 +24,12 @@ type Yahoo = {
   q3: number;
   max: number | null;
   insufficient: boolean;
+  box_n: number;
 };
 
 const y = data.yahoo as Yahoo;
 const off = data.official;
-const sp = off.suntory_product;
+const sp = off.suntory_product as typeof off.suntory_product & { checked_at: string };
 const ok = !y.insufficient && typeof y.median === "number";
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const medianText = ok ? yenFmt(y.median as number) : "集計中";
@@ -38,7 +41,7 @@ const period = `${fmtDate(y.end_date_from)}〜${fmtDate(y.end_date_to)}`;
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `ブッカーズの買取相場【2026年11月】ヤフオク落札中央値${medianText}｜バッチ表記・旧ボトルの見分け方`,
+  title: `ブッカーズの買取相場【2026年12月】ヤフオク落札中央値${medianText}｜バッチ表記・旧ボトルの見分け方`,
   description: `ブッカーズ（750ml）の買取相場を、ヤフオク落札データ${y.filtered_n}件の中央値${medianText}で掲載しています。サントリーの希望小売価格との比較、バッチ番号・度数の確認方法、旧ボトル（アルファベット入りのバッチ番号・特級表記）の扱いを説明します。`,
   alternates: { canonical: "/articles/bookers-kaitori/" },
 };
@@ -56,11 +59,11 @@ const faqs = [
   },
   {
     q: "日本で売られているブッカーズは何mlですか？",
-    a: `サントリーの商品情報ページでは「${sp.name}」の容量は${sp.volume_ml}ml、アルコール度数は${sp.abv}と記載されています（${off.checked_at}確認）。ヤフオクの出品も750mlがほとんどでした。`,
+    a: `サントリーの商品情報ページでは「${sp.name}」の容量は${sp.volume_ml}ml、アルコール度数は${sp.abv}と記載されています（${sp.checked_at}確認）。ヤフオクの出品も750mlがほとんどでした。`,
   },
   {
     q: "古いブッカーズ（旧ボトル）は高く売れますか？",
-    a: "アルファベット入りのバッチ番号（C90-K-28、B95-C-31 など）や「Booker Noe's」「特級」表記のボトルは、同じ期間のヤフオクで約2万円〜10万円台の落札がありました。ただしボトルごとの差が大きく件数も少ないため、当サイトでは中央値を出していません。旧ボトルは複数の業者に個別に査定を依頼してください。",
+    a: "アルファベット入りのバッチ番号（C-J-06-86、B95-C-31 など）や「Booker Noe's」表記のボトルは、同じ期間のヤフオクで約2万円〜10万円台の落札がありました（液漏れ等の訳あり品を除く）。ただしボトルごとの差が大きく件数も少ないため、当サイトでは中央値を出していません。旧ボトルは複数の業者に個別に査定を依頼してください。",
   },
   {
     q: "木箱がなくても買取してもらえますか？",
@@ -128,7 +131,7 @@ export default function BookersKaitoriPage() {
               <li>
                 サントリーの「{sp.name}」の希望小売価格は<strong>{yenFmt(sp.price_jpy_ex_tax)}（税別）</strong>です。{ratio && <>落札中央値は税込換算（{yenFmt(taxIncl)}）の約{ratio}倍です。</>}
               </li>
-              <li><strong>アルファベット入りのバッチ番号や「特級」表記の旧ボトル</strong>は約2万円〜10万円台と幅が大きく、個別の査定が必要です。</li>
+              <li><strong>アルファベット入りのバッチ番号や「Booker Noe&apos;s」表記の旧ボトル</strong>は約2万円〜10万円台と幅が大きく、個別の査定が必要です。</li>
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -176,7 +179,7 @@ export default function BookersKaitoriPage() {
           <h2 id="teika">2. 希望小売価格との比較</h2>
           <p>
             サントリーの商品情報ページには、<strong>「{sp.name}」</strong>（容量{sp.volume_ml}ml・アルコール度数{sp.abv}・JANコード {sp.jan}）の希望小売価格が<strong>{yenFmt(sp.price_jpy_ex_tax)}（消費税別）</strong>と記載されています。
-            同ページでは「{sp.note}」「{sp.status}」と案内されています（{off.checked_at}確認）。
+            同ページでは「{sp.note}」「{sp.status}」と案内されています（{sp.checked_at}確認）。
           </p>
           {ratio && (
             <p>
@@ -209,7 +212,7 @@ export default function BookersKaitoriPage() {
 
           <h2 id="old-bottle">5. 旧ボトルの扱い</h2>
           <p>
-            同じ期間のヤフオクでは、アルファベット入りのバッチ番号（C90-K-28、B95-C-31、C-K-03-82 など）や「Booker Noe&apos;s」「特級」表記のボトルが、年号つきバッチより高い価格で落札されていました。
+            同じ期間のヤフオクでは、アルファベット入りのバッチ番号（C05-A-12、B95-C-31、C-E-15-84 など）や「Booker Noe&apos;s」表記のボトルが、年号つきバッチより高い価格で落札されていました。
             ただし価格の幅が大きく件数も限られるため、<strong>当サイトでは中央値を出していません</strong>。以下は実際の落札例です（タイトルは要約）。
           </p>
           <div className="table-wrapper">
@@ -235,7 +238,7 @@ export default function BookersKaitoriPage() {
           <h2 id="uru-mae">6. 売る前の確認事項</h2>
           <ul>
             <li><strong>未開栓か</strong>: 開栓済みのお酒は買取の対象外とする業者があります。事前に各業者の条件を確認してください。</li>
-            <li><strong>木箱・冊子の有無</strong>: 集計対象の出品{y.title_filtered_n}件のうち36件はタイトルに「箱付」「木箱」等の記載がありました。付属品が残っていれば一緒に査定に出してください（木箱の有無による価格差は当サイトでは集計していません）。</li>
+            <li><strong>木箱・冊子の有無</strong>: 集計対象の出品{y.title_filtered_n}件のうち{y.box_n}件はタイトルに「箱付」「木箱」等の記載がありました。付属品が残っていれば一緒に査定に出してください（木箱の有無による価格差は当サイトでは集計していません）。</li>
             <li><strong>ラベル情報の控え</strong>: バッチ番号・度数・熟成期間・容量を写真に撮っておくと、オンライン査定で伝えやすくなります。</li>
             <li><strong>相見積もり</strong>: 業者ごとに在庫状況や販売先が異なるため、複数の業者で比較してください。手順は<Link href="/articles/whisky-takaku-uru/" className={linkCls}>ウイスキーを高く売るコツ</Link>にまとめています。</li>
           </ul>
@@ -254,7 +257,7 @@ export default function BookersKaitoriPage() {
 
           <h2 id="sources">8. 出典・集計方法</h2>
           <ul className="text-sm">
-            <li>サントリー 商品情報「<a href={sp.url} className={linkCls} rel="noopener" target="_blank">{sp.name}</a>」（{off.checked_at}確認）</li>
+            <li>サントリー 商品情報「<a href={sp.url} className={linkCls} rel="noopener" target="_blank">{sp.name}</a>」（{sp.checked_at}確認）</li>
             <li>Booker&apos;s Bourbon 公式「<a href={off.bookers_about} className={linkCls} rel="noopener" target="_blank">About Booker</a>」（{off.checked_at}確認）</li>
             <li>Booker&apos;s Bourbon 公式「<a href={off.batch_2025_01_us.url} className={linkCls} rel="noopener" target="_blank">2025-01 “Barry&apos;s Batch”</a>」「<a href={off.batch_2026_02_us.url} className={linkCls} rel="noopener" target="_blank">2026-02 “Milkshake Batch”</a>」（{off.checked_at}確認）</li>
             <li>ヤフオク 落札済みオークション検索「{y.query}」（取得日 {y.fetched_at}・直近{y.raw_n}件・終了日 {period}）。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>

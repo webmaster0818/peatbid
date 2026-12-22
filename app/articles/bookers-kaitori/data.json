@@ -4,16 +4,16 @@
     "label": "年号つきバッチ（2014〜2026年表記）の750ml・1本出品",
     "query": "ブッカーズ",
     "volume_ml": 750,
-    "fetched_at": "2026-11-07",
-    "end_date_from": "2026-08-23",
-    "end_date_to": "2026-11-06",
+    "fetched_at": "2026-12-22",
+    "end_date_from": "2026-10-18",
+    "end_date_to": "2026-12-22",
     "raw_n": 150,
-    "title_filtered_n": 84,
+    "title_filtered_n": 85,
     "filtered_n": 76,
-    "median": 14300,
-    "mean": 14176,
-    "min": 11500,
-    "max": 16500,
+    "median": 13750,
+    "mean": 13611,
+    "min": 10250,
+    "max": 16720,
     "insufficient": false,
     "regex": {
       "require": "ブッカーズ|BOOKER[’']?S|Booker[’']?s|Bookers",
@@ -23,46 +23,47 @@
       "volume": "タイトルに750以外のml表記がある出品は除外"
     },
     "method": "IQR（1.5倍）外れ値除去後の中央値。n<20は中央値を出さない",
-    "q1": 13507,
-    "q3": 14800
+    "q1": 12888,
+    "q3": 14500,
+    "box_n": 55
   },
   "old_bottles": {
     "note": "アルファベット入りの旧バッチ番号（C90-K-28・B95-C-31・C-K-03-82 等）や「Booker Noe's」「特級」表記の旧ボトル。ボトルごとの差が大きいため中央値は出していない",
     "examples": [
       {
-        "price": 21550,
-        "title": "ブッカーズ 7年 750ml 62.1% C-K-03-82 木箱",
-        "end": "2026-10-31"
+        "price": 23650,
+        "title": "ブッカーズ 7年1ヵ月 C05-A-12 750ml 65%",
+        "end": "2026-10-19"
       },
       {
         "price": 26000,
-        "title": "ブッカーズ B95-C-31 750ml 63%",
+        "title": "ブッカーズ B95-C-31 750ml 63% 未開栓",
         "end": "2026-10-25"
       },
       {
-        "price": 34999,
-        "title": "ブッカーズ ノエ 7年10カ月 C90-K-28 750ml 63.15%",
-        "end": "2026-09-30"
+        "price": 42500,
+        "title": "ブッカーズ 7年 No.C-J-06-86 750ml 62.6% 未開栓",
+        "end": "2026-12-17"
       },
       {
-        "price": 70999,
-        "title": "ブッカーズ 1986年 オールドボトル 木箱付き 750ml",
-        "end": "2026-09-21"
+        "price": 44277,
+        "title": "ブッカーズ 8年2ヶ月 B-K-28-84 750ml 62.3% 木箱付 未開栓",
+        "end": "2026-12-12"
       },
       {
-        "price": 99000,
-        "title": "Booker Noe's ブッカーズ 特級 750ml 63% 箱付",
-        "end": "2026-10-13"
+        "price": 73500,
+        "title": "Booker Noe's ブッカーズ C-E-15-84 750ml 62.6% 未開栓",
+        "end": "2026-12-02"
       },
       {
-        "price": 103000,
-        "title": "Booker Noe's ブッカーズ ノエ C-E-15-84 750ml 62.6% 箱付",
-        "end": "2026-10-12"
+        "price": 100000,
+        "title": "Booker Noe's ブッカーズ ノエ 750ml 125.2PROOF 箱付",
+        "end": "2026-11-15"
       }
     ]
   },
   "official": {
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-22",
     "suntory_product": {
       "url": "https://products.suntory.co.jp/d/080686011408/",
       "name": "ブッカーズ2025 750ml瓶",
@@ -71,7 +72,9 @@
       "jan": "080686011408",
       "price_jpy_ex_tax": 10000,
       "status": "製造を終了しました",
-      "note": "数量限定"
+      "note": "数量限定",
+      "checked_at": "2026-11-07",
+      "recheck_note": "2026-12-22 products.suntory.co.jp は curl で 403＝再確認できず（回避せず）。値は 11/07 確認のまま"
     },
     "bookers_about": "https://www.beamdistilling.com/bookersbourbon/about-bookers",
     "bookers_top": "https://www.beamdistilling.com/bookersbourbon",
