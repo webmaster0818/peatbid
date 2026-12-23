@@ -1,0 +1,54 @@
+{
+  "slug": "okinawa-island-blue-teika",
+  "official": {
+    "s59": "https://kumesenshop.com/products/okinawablue59",
+    "s43": "https://kumesenshop.com/products/okinawablue43",
+    "s8": "https://kumesenshop.com/products/okinawablue8years",
+    "s40e": "https://kumesenshop.com/products/ob40e",
+    "pr59": "https://prtimes.jp/main/html/rd/p/000000012.000089081.html",
+    "prTwsc": "https://prtimes.jp/main/html/rd/p/000000013.000089081.html",
+    "prIsc2024": "https://prtimes.jp/main/html/rd/p/000000032.000089081.html",
+    "dn8": "https://www.dreamnews.jp/press/0000247749/",
+    "blog59": "https://kumesen.co.jp/blog/260817/",
+    "checked_at": "2026-12-23"
+  },
+  "yahoo": {
+    "queries": [
+      "沖縄 ISLAND BLUE",
+      "沖縄BLUE ウイスキー",
+      "沖縄アイランドブルー",
+      "久米仙 ウイスキー"
+    ],
+    "fetched_at": "2026-12-23",
+    "raw_n": 80,
+    "rows": [
+      {
+        "label": "59度 カスクストレングス（700ml）",
+        "now": 11000,
+        "n": 10,
+        "min": 3190,
+        "max": 7423,
+        "from": "2026-07-07",
+        "to": "2026-12-16"
+      },
+      {
+        "label": "8年 40度（700ml）",
+        "now": 13200,
+        "n": 8,
+        "min": 980,
+        "max": 5700,
+        "from": "2026-07-11",
+        "to": "2026-10-11"
+      },
+      {
+        "label": "43度（700ml）",
+        "now": 5500,
+        "n": 3,
+        "min": 3000,
+        "max": 4500,
+        "from": "2026-08-19",
+        "to": "2026-12-16"
+      }
+    ]
+  }
+}

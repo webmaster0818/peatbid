@@ -278,6 +278,8 @@ export default function ArticlesIndexPage() {
               { name: "トルベイグ アルトグラン", slug: "torabhaig-allt-gleann-teika" },
               { name: "リンドーズアビー", slug: "lindores-abbey-teika" },
               { name: "インチマリン", slug: "inchmurrin-teika" },
+              { name: "キングウイスキー 凜（凛）", slug: "king-whisky-rin-teika" },
+              { name: "沖縄 ISLAND BLUE（沖縄BLUE）", slug: "okinawa-island-blue-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

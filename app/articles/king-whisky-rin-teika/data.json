@@ -1,0 +1,53 @@
+{
+  "slug": "king-whisky-rin-teika",
+  "official": {
+    "p720": "https://www.takarashuzo.co.jp/tkr-shohin/cmn_p_detail.php?p_prodid=3331",
+    "p2700": "https://www.takarashuzo.co.jp/tkr-shohin/cmn_p_detail.php?p_prodid=3330",
+    "p4000": "https://www.takarashuzo.co.jp/tkr-shohin/cmn_p_detail.php?p_prodid=3332",
+    "news2016": "https://www.takarashuzo.co.jp/news/2016/TS16-058.htm",
+    "checked_at": "2026-12-23"
+  },
+  "yahoo": {
+    "queries": [
+      "キングウイスキー 凜",
+      "キングウイスキー 凛",
+      "宝酒造 凛 ウイスキー",
+      "キングウイスキー"
+    ],
+    "fetched_at": "2026-12-23",
+    "raw_n": 155,
+    "rin_n": 9,
+    "sold": [
+      {
+        "label": "720ml（セレクト）1本",
+        "price": 930,
+        "end": "2026-10-07"
+      },
+      {
+        "label": "2.7Lペット 1本",
+        "price": 1540,
+        "end": "2026-12-13"
+      },
+      {
+        "label": "4Lペット（セレクト）1本",
+        "price": 3100,
+        "end": "2026-10-12"
+      },
+      {
+        "label": "4Lペット（セレクト）2本",
+        "price": 6600,
+        "end": "2026-08-16"
+      },
+      {
+        "label": "2.7Lペット 5本",
+        "price": 7750,
+        "end": "2026-11-18"
+      },
+      {
+        "label": "2.7Lペット（セレクト）6本",
+        "price": 14000,
+        "end": "2026-12-14"
+      }
+    ]
+  }
+}
