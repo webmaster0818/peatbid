@@ -1433,3 +1433,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 新規（gen.py 生成の page.tsx＋data.json）: 963-whisky-teika（福島県南酒販 kurasu-alpha.com/whisky.html＝MELLOW NOTES・PEAT GROVE 3,850円／AXIS 5,500円／BONDS 9,900円／缶 298円・同ページに税込税抜の区別なし、開成屋で AXIS・MELLOW の税込表示。ヤフオク 78件目視：AXIS 8・BONDS 7・MELLOW 1・21年 6＝n<20 範囲のみ）／amahagan-highball-teika（長浜浪漫ビール 商品一覧＋PR TIMES 39741 の 97・100・103・120＝5種。税込は公式表記を優先〔ピーテッド 308円→339円。切り捨て計算だと338円になる〕、表記の無いシェリー樽・初代だけ計算値と明記。落札4件）／hitachino-highball-teika（木内酒造リリース 418円・日の丸 385/385/550円 税込・100mlあたりは当サイト計算・落札0件と明記）。
 - 導線: /articles/ 定価セクション3件・天鏡→963・アマハガン ワールドモルト／嘉之助ハイボール→アマハガン ハイボール・日の丸 常陸野→常陸野ハイボール。sitemap 3,168URL。
 - build（heap8192・共有ロック）：1回目は Google Fonts の取得失敗で EXIT1 → 再実行で OK。*.txt 削除（robots 保全）・precheck ✅（3,168）・heading-lint 0。計測（deploy 全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。
+- 本番反映 20:32（3URL 200/h1・/articles/ リンク3・sitemap 3）。source 19de4ec54・deploy 0fec62708e6。rsync の deleting は旧 buildId のみ。Indexing 3/3 200。
