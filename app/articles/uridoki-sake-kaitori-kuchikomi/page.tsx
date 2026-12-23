@@ -3,12 +3,12 @@ import Link from "next/link";
 import { pageOpenGraph } from "@/lib/og";
 
 const PUBLISHED = "2026-12-04";
-const UPDATED = "2026-12-14";
-const UPDATED_JA = "2026年12月14日";
+const UPDATED = "2026-12-24";
+const UPDATED_JA = "2026年12月24日";
 const URL = "https://peatbid.com/articles/uridoki-sake-kaitori-kuchikomi/";
 const TITLE = "ウリドキのお酒買取の口コミ・評判｜一括査定の仕組みと査定記録【2026年12月】";
 const DESC =
-  "ウリドキでお酒・ウイスキーを売る前に確認したい口コミ・評判と仕組みを、公式の利用規約・FAQで整理しました。最大10社の一括査定・無料の範囲・開栓済みは不可・5日ルール、当サイトが記事で引いた12銘柄35件の査定記録、ヒカカクとの違いも掲載しています。";
+  "ウリドキでお酒・ウイスキーを売る前に確認したい口コミ・評判と仕組みを、公式の利用規約・FAQで整理しました。最大10社の一括査定・無料の範囲・開栓済みは不可・5日ルール、当サイトが記事で引いた12銘柄35件の査定記録、公式の査定実績21件で見た店ごとの差、年末年始の注意点も掲載しています。";
 
 // ウリドキ RT 12400（scripts/apply-rentracks-buysell-uridoki-20261202.py と同じコード）
 const UR_HREF = "https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.5221.12400&dna=145873";
@@ -19,6 +19,7 @@ const toc = [
   ["yabai", "ウリドキはやばい？怪しい？と言われる点を公式の記載で確認"],
   ["toha", "ウリドキとは（仕組み・運営会社・お酒カテゴリ）"],
   ["nagare", "お酒を査定に出してから入金までの流れ"],
+  ["nenmatsu", "年末年始にお酒を査定に出す場合の注意点"],
   ["chuui", "申し込む前に確認したい7つの点（規約・FAQ）"],
   ["hyoban", "口コミ・評判（公式に掲載されているもの）"],
   ["kiroku", "当サイトが記事で引いたウリドキの査定記録（12銘柄・35件）"],
@@ -44,10 +45,30 @@ const records: { name: string; href: string; n: string; period: string; top: str
   { name: "イチローズモルト MWR", href: "/articles/ichirosu-mwr-kaitori/", n: "2件（1〜2社）", period: "2026-07-29〜08-20", top: "7,500円", spread: "7,500円と6,000円（2026-08-20・2社）", checked: "2026-11-26" },
 ];
 
+// 公式の「買取査定実績PICK UP」（お酒・ウイスキー・マッカラン・サントリー響・サントリー山崎の5ページ、2026-12-24 確認）。
+// 重複を除いた21件のうち、品名からボトルを特定しやすいもの。品名は公式の表示どおり
+const pickups: { name: string; date: string; high: string; low: string; ratio: string }[] = [
+  { name: "山崎18年", date: "2026-12-20", high: "90,000円", low: "80,000円", ratio: "約1.1倍" },
+  { name: "ウイスキー ワイルドターキー", date: "2026-12-20", high: "33,000円", low: "28,000円", ratio: "約1.2倍" },
+  { name: "サントリーウイスキーローヤル", date: "2026-12-16", high: "8,000円", low: "1,500円", ratio: "約5.3倍" },
+  { name: "響21年花鳥風月 意匠ボトル 700ml", date: "2026-12-15", high: "93,000円", low: "90,000円", ratio: "約1.0倍" },
+  { name: "響30年", date: "2026-12-08", high: "537,000円", low: "530,000円", ratio: "約1.0倍" },
+  { name: "The McAllen 30", date: "2026-12-02", high: "400,000円", low: "300,000円", ratio: "約1.3倍" },
+  { name: "響30年 700ml・43%・現行（新型）", date: "2026-11-29", high: "870,000円", low: "530,000円", ratio: "約1.6倍" },
+];
+
 const faqs = [
   {
     q: "ウリドキは無料で使えますか？",
     a: "公式のよくある質問に「入会費・年会費はもちろん、査定依頼手数料なども不要」とあり、査定の申し込みは無料です。ただし宅配の送料・キャンセル時の返送料は「買取依頼をする買取店による」とされ、利用規約第7条でも、買取店が集荷費用・返送料を利用者負担と提示している場合は利用者が負担すると定められています。",
+  },
+  {
+    q: "買取代金が5,000円未満だと手数料を引かれますか？",
+    a: "利用規約で5,000円未満のときに250円の手数料がかかると定められているのは、ウリドキボーナスの出金申請です（第10条）。ボトルの買取代金は、利用者と買取店が直接受け渡します（第6条）。買取店が振込手数料を差し引くかどうかは店によるため、取引の前にチャットで確認してください。",
+  },
+  {
+    q: "ウリドキは年末年始も利用できますか？",
+    a: "2026年12月24日に公式のトップページ・よくある質問・お問い合わせフォーム・運営会社のニュース一覧を確認した範囲では、年末年始の休業案内は見当たりませんでした。お問い合わせへの返信は通常、月〜金の10:00〜17:00で、土日祝は対応なしと案内されています。査定と買取を行うのは各買取店のため、営業日とボトルの受け取り日は、選んだ店にチャットで確認してください。",
   },
   {
     q: "ウリドキ自体がお酒を買い取るのですか？",
@@ -215,7 +236,7 @@ export default function Page() {
               <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">ウリドキが買い取るのか</td><td className="px-3 py-2">買い取らない。買取契約は利用者と買取店の間で結び、代金も買取店から直接受け取る（利用規約 第6条）。取引の相手は、届いた査定から自分で選ぶ店</td></tr>
               <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">写真の査定額で売れるか</td><td className="px-3 py-2">確定ではない。公式FAQは「送る前に買取価格を決定してもらうことはできませんか？」に「状態を細かく確認した上での最終査定価格の算出となるため、できません」と回答</td></tr>
               <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">10社から届くのか</td><td className="px-3 py-2">「最大10社」は上限。公式は査定がつかない場合もあると注記。当サイトが記事で引いた35件では1件あたり1〜4社</td></tr>
-              <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">お金がかかるのか</td><td className="px-3 py-2">入会費・年会費・査定依頼手数料は不要。送料・宅配中の保険・キャンセル時の返送料は「買取依頼をする買取店による」（公式FAQ）</td></tr>
+              <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">お金がかかるのか</td><td className="px-3 py-2">入会費・年会費・査定依頼手数料は不要。送料・宅配中の保険・キャンセル時の返送料は「買取依頼をする買取店による」（公式FAQ）。「5,000円未満は手数料250円」は特典のウリドキボーナスを出金するときの規定で、買取代金は店から直接受け取る（利用規約 第10条・第6条）</td></tr>
               <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">電話が多いのか</td><td className="px-3 py-2">査定の前後に加盟店から電話・メッセージが来る場合がある（公式FAQ・利用規約 第6条）。1商品の査定は最大10社まで</td></tr>
             </tbody>
           </table>
@@ -240,21 +261,21 @@ export default function Page() {
               <tr className="border-b border-warm-border"><th className="text-left bg-cream px-3 py-2">買取方法</th><td className="px-3 py-2">宅配・店頭・出張の3つから、選んだ買取店とチャットで決める。宅配は47都道府県から利用できると表示</td></tr>
               <tr className="border-b border-warm-border"><th className="text-left bg-cream px-3 py-2">申込・入金</th><td className="px-3 py-2">「かんたん60秒申込」「最短即日入金」と表示（入金までの速さは取引する店舗により異なると注記）</td></tr>
               <tr className="border-b border-warm-border"><th className="text-left bg-cream px-3 py-2">会員登録</th><td className="px-3 py-2">査定依頼には会員登録が必要（依頼時に氏名・電話番号などを入れるとそのまま登録できる）</td></tr>
-              <tr className="border-b border-warm-border"><th className="text-left bg-cream px-3 py-2">お酒カテゴリ</th><td className="px-3 py-2">ブランデー・ウイスキー・ワイン・シャンパン・日本酒・リキュール。お酒ページの「お酒のおすすめ買取店」に、おたからや・ファイブニーズ・買取大吉・LIQUORJOY・お酒買取専門店 リカー999・バイセルの6店が並んでいます</td></tr>
-              <tr><th className="text-left bg-cream px-3 py-2">公式の規模表示</th><td className="px-3 py-2">「500人以上の専門査定士が登録」「月間査定実績30億円以上」（いずれも公式の表示）</td></tr>
+              <tr className="border-b border-warm-border"><th className="text-left bg-cream px-3 py-2">お酒カテゴリ</th><td className="px-3 py-2">ブランデー・ウイスキー・ワイン・シャンパン・焼酎・日本酒・リキュール・ラム。お酒ページの「お酒のおすすめ買取店」に、おたからや・ファイブニーズ・買取大吉・LIQUORJOY・お酒買取専門店 リカー999・バイセルの6店が並んでいます</td></tr>
+              <tr><th className="text-left bg-cream px-3 py-2">公式の規模表示</th><td className="px-3 py-2">「500人以上の専門査定士が登録」「月間査定実績30億円以上」（いずれも公式の表示）。30億円は2025年の<strong>査定依頼総額</strong>の月平均で、実際に買い取られた金額ではありません（公式記事の注記）</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-warm-gray">※ 2026年12月14日に公式の会社概要・ご利用ガイド・よくある質問・お酒買取ページを確認した内容です（12月4日の初回確認から、おすすめ買取店が4店→6店に増えたほかは変更なし）。表示は変わることがあります。</p>
+        <p className="text-xs text-warm-gray">※ {UPDATED_JA}に公式の会社概要・ご利用ガイド・よくある質問・お酒買取ページ・利用の流れの記事を確認した内容です。表示は変わることがあります。</p>
         <p>
-          ウリドキの特徴は、<strong>査定の結果がメールではなくマイページに届き、店の評価・レビューを見て取引相手を選ぶ</strong>点です。査定士への質問や価格交渉もウリドキ上のメッセージで行えます（公式FAQ）。
+          ウリドキの特徴は、<strong>査定の結果をマイページで比べ、店の評価・レビューを見て取引相手を選ぶ</strong>点です。LINEアカウントを連携すると、査定結果をLINEで受け取ることもできます（公式記事）。査定士への質問や価格交渉もウリドキ上のメッセージで行えます（公式FAQ）。
           なお、公式FAQは本人確認書類やキャッシュカード・通帳の画像をチャットで送らないよう注意を促しています（振込先口座の文字での送信は問題なしとされています）。
         </p>
 
         <h2 id="nagare">お酒を査定に出してから入金までの流れ</h2>
         <p>公式の記事「ウリドキで査定・買取を依頼する流れ」（2026年8月26日）の6つの手順を、ウイスキーを出す場合に当てはめると次のとおりです。</p>
         <ol>
-          <li><strong>写真を撮って査定依頼</strong>：会員はマイページの「査定依頼する」から、未登録の場合はトップの診断ボタンから依頼します。画像は最大10枚まで登録でき、1枚目は商品の正面全体を撮るよう案内されています（公式FAQ）。ラベル・キャップ・液面・箱や冊子も撮っておくと、後の減額を避けやすくなります。</li>
+          <li><strong>写真を撮って査定依頼</strong>：会員はマイページの「査定依頼する」から、未登録の場合はトップの診断ボタンから依頼します。画像は最大10枚まで登録でき、1枚目は商品の正面全体を撮るよう案内されています（公式FAQ）。ラベル・キャップ・液面・箱や冊子も撮っておくと、後の減額を避けやすくなります。複数本を1件にまとめることもできますが、公式FAQは「単品でのご出品のほうが査定がされやすくなります」と案内しています。</li>
           <li><strong>査定結果が届く</strong>：通常は1〜2営業日以内、遅くとも1週間以内（公式FAQ）。届いた金額を<Link href="/souba-ranking/">相場ランキング</Link>や各銘柄の買取ページと照らして、極端に低い提示を外します。</li>
           <li><strong>査定士を選んで買取依頼</strong>：「この査定士に買取をお願いする」から1社を選び、チャットで宅配・店頭・出張のどれにするかを決めます。出張料金は「買取依頼をする買取店によりますが、無料であることがほとんど」とされ、断った後の押し買いがあれば消費者センターなどに相談するよう公式FAQが案内しています。</li>
           <li><strong>ボトルを送る（宅配の場合）</strong>：公式記事は「送料は無料（着払い）の場合がほとんど」としていますが、FAQでは送料・返送料・宅配中の保険はいずれも「買取依頼をする買取店による」とされています。送る前に店に確認してください。</li>
@@ -262,10 +283,20 @@ export default function Page() {
           <li><strong>代金を受け取る</strong>：代金は各買取店から対面か振込で受け取ります（利用規約第6条でも代金の授受は利用者と買取店の直接に限るとされています）。</li>
         </ol>
 
+        <h2 id="nenmatsu">年末年始にお酒を査定に出す場合の注意点</h2>
+        <p>
+          {UPDATED_JA}に公式のトップページ・よくある質問・お問い合わせフォーム・運営会社のニュース一覧を確認した範囲では、年末年始の休業案内は見当たりませんでした。申し込む場合は、次の3点にご注意ください。
+        </p>
+        <ul>
+          <li><strong>店の営業日は店ごとに違う</strong>：査定・受け取り・振込を行うのは各買取店です。宅配で送る前に、年末年始の営業日と、ボトルを受け取れる日をチャットで確認してください。</li>
+          <li><strong>5日間の返答期限は年末年始も同じ</strong>：利用規約第7条は、最終査定の提示から最大5日間に意思表示がなければ「承諾」として扱うと定めており、休業日や祝日を除く旨の記載はありません。帰省や旅行で返事ができない期間があるなら、年明けに送る方が安全です。</li>
+          <li><strong>事務局の返信は平日のみ</strong>：お問い合わせフォームの返信対応時間は月〜金の10:00〜17:00で、土日祝は対応なし、電話での受付もありません。取引についての連絡は、買取店へのメッセージで行います。</li>
+        </ul>
+
         <h2 id="chuui">申し込む前に確認したい7つの点（規約・FAQ）</h2>
         <h3>1. 開栓済みのお酒は出せない</h3>
         <p>
-          利用規約の禁止事項（第19条）に「開栓済の酒類」の買取申込みが含まれています。お酒買取ページのQ&amp;Aも、開封済みのお酒の査定依頼は禁止と案内しています（Q&amp;Aは「利用規約第18条」と書いていますが、2026年12月14日時点の利用規約では第18条は退会手続で、「開栓済の酒類」は第19条にあります）。飲みかけのボトルは対象外です。
+          利用規約の禁止事項（第19条）に「開栓済の酒類」の買取申込みが含まれています。お酒買取ページのQ&amp;Aも、開封済みのお酒の査定依頼は禁止と案内しています（Q&amp;Aは「利用規約第18条」と書いていますが、{UPDATED_JA}時点の利用規約では第18条は退会手続で、「開栓済の酒類」は第19条にあります）。飲みかけのボトルは対象外です。
           一方で、古い未開封のボトルは査定に出せ、液面低下・ラベルの汚れや破れ・箱潰れ・保存臭は減額の可能性があるとされています（同Q&amp;A）。
         </p>
         <h3>2. 査定に出した内容はサイトに公開されることがある</h3>
@@ -284,7 +315,8 @@ export default function Page() {
         <h3>5. 店からの電話・メッセージがある</h3>
         <p>
           公式FAQは、査定の前後に複数の加盟店から商品確認などの連絡（メッセージ・電話・メールなど）が行われる場合があるとしています。利用規約第6条でも、買取申込み後に買取店から電話などで連絡を受ける場合があることを、利用者があらかじめ承諾するとされています。
-          なお公式は「1つの商品につき査定が出来るのは最大10社まで」で、大量の査定や連絡が来て困ることもない、と説明しています。
+          なお公式は「1つの商品につき査定が出来るのは最大10社まで」で、大量の査定や連絡が来て困ることもない、と説明しています。反対に、査定士に連絡しても3日以上返信がない場合は、ウリドキへ連絡するよう案内しています（公式FAQ）。
+          また、ウリドキで知った店とサービスの外で取引することは、利用規約第19条で禁止されています。
         </p>
         <h3>6. 受付は自動で終わる</h3>
         <p>
@@ -296,7 +328,7 @@ export default function Page() {
           売却額が大きくなる場合の申告の目安は<Link href="/articles/whisky-kaitori-zeikin/">ウイスキー買取の税金</Link>をご覧ください。
         </p>
         <p className="text-sm text-warm-gray">
-          ほかに、初めての買取成立で買取金額の最大10%（上限1,000円分。2商品目以降は3%・上限300円分）の「ウリドキボーナス」があり、付与から6か月で失効、5,000円未満の出金は手数料250円と定められています（公式FAQ・利用規約第8条・第10条）。もう1つ、「対象店舗に予約・成約で最大10万円プレゼント」の特典もあり、取引結果を報告した月の翌月末に付与されます。ただし、対象店舗と電話しただけの方、予約して売らなかった方、期間中の成約金額の合計が10万円未満の方は、抽選で当選した方のみの付与です（公式FAQ）。
+          ほかに、初めての買取成立で買取金額の最大10%（上限1,000円分。2商品目以降は3%・上限300円分）の「ウリドキボーナス」があり、付与から6か月で失効、5,000円未満の出金は手数料250円と定められています（公式FAQ・利用規約第8条・第10条）。もう1つ、「対象店舗に予約・成約で最大10万円プレゼント」の特典もあり、取引結果を報告した月の翌月最終日（土日祝を除く）に付与されます。翌月末が年末にあたる11月の報告分は、年内最終営業日の付与です。ただし、対象店舗と電話しただけの方、予約して売らなかった方、期間中の成約金額の合計が10万円未満の方は、抽選で当選した方のみの付与です（公式FAQ）。FAQには「期間中」とありますが、特典の開始日・終了日は書かれていません（{UPDATED_JA}確認）。利用する場合は、申し込み時の表示で条件をお確かめください。
         </p>
 
         <h2 id="hyoban">口コミ・評判（公式に掲載されているもの）</h2>
@@ -305,10 +337,11 @@ export default function Page() {
         </p>
         <div className="not-prose overflow-x-auto my-4">
           <table className="w-full text-sm border border-warm-border">
-            <thead className="bg-cream"><tr><th className="text-left px-3 py-2">掲載されているもの</th><th className="text-left px-3 py-2">内容（2026年12月14日確認）</th></tr></thead>
+            <thead className="bg-cream"><tr><th className="text-left px-3 py-2">掲載されているもの</th><th className="text-left px-3 py-2">内容（{UPDATED_JA}確認）</th></tr></thead>
             <tbody>
               <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">査定満足度</td><td className="px-3 py-2">97.5%。2025年1月1日〜12月31日の利用者レビューのうち、査定結果に5段階で5点・4点を付けた人の割合（公式の注記）</td></tr>
-              <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">お酒ページの「利用した方々の口コミ」</td><td className="px-3 py-2">4件。2026-11-30 シャトー・ディケム1995年 450,000円（福岡県・50代）／11-19 マッカラン 15,500円（東京都・40代。初めてお酒を売ったが安心して取引できた）／11-13 響・山崎（箱あり・箱なし）各1本 29,000円（兵庫県・50代）／11-10 ワイルドターキー 58,000円（静岡県・50代）。いずれも対応の丁寧さ・満足を述べる内容です</td></tr>
+              <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">お酒ページの「利用した方々の口コミ」</td><td className="px-3 py-2">4件。2026-12-15 サントリー山崎 45,000円（石川県・50代）／11-30 シャトー・ディケム1995年 450,000円（福岡県・50代）／11-19 マッカラン 15,500円（東京都・40代。初めてお酒を売ったが安心して取引できた）／11-13 響・山崎（箱あり・箱なし）各1本 29,000円（兵庫県・50代）。いずれも対応の丁寧さ・満足を述べる内容です</td></tr>
+              <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">お酒関連5ページの口コミ（当サイト集計）</td><td className="px-3 py-2">お酒・ウイスキー・マッカラン・サントリー響・サントリー山崎の各ページの口コミは、重複を除くと14件（2025年8月〜2026年12月）。評価は<strong>14件すべて5点</strong>、売却額は15,500〜600,000円です。低い評価の声はこの欄では確認できません</td></tr>
               <tr className="border-t border-warm-border"><td className="px-3 py-2 align-top">店舗ごとのレビュー</td><td className="px-3 py-2">各買取店のページに「口コミ・評判」があり、例としてお酒買取専門店DEゴザルは92件。投稿の注意点として「ご自身の買取体験に基づいた投稿」「ショップに非のない悪評価は投稿しない」などが示されています</td></tr>
             </tbody>
           </table>
@@ -316,6 +349,18 @@ export default function Page() {
         <p>
           公式の説明では、ウリドキの評価・レビューは<strong>ウリドキそのものより、取引相手の店（査定士）を選ぶための情報</strong>として置かれています。査定結果が届いたら、金額だけでなく店のレビューを見て、送料・返送料の扱いと合わせて選ぶのが公式の想定する使い方です。
           検索上位の第三者の記事には、別の口コミサイトからの引用（投稿日・件数の記載なし）やお酒以外の品物の利用記録はありましたが、お酒の利用者の評価を出典・件数つきで集計したものは確認できなかったため、本記事には載せていません。
+        </p>
+        <h3>参考：第三者の利用記録（お酒以外・1件）</h3>
+        <p>
+          お酒ではありませんが、買取比較サイト「kaitorireview.jp」に、ルイ・ヴィトンのバッグをウリドキで査定に出した1人の記録があります（同サイトの表示日は2026年12月23日。利用した時期の記載はなく、広告を含む記事です）。要点は次のとおりです。
+        </p>
+        <ul>
+          <li>写真の査定が25,000〜50,000円だった店に送ったところ、実物の査定は20,000円。他社と比べていると伝えて、30,000円に上がった</li>
+          <li>電話やLINEの連絡が続いたのは、当日から翌日までの2日間</li>
+          <li>売らずに返してもらい、返送料1,830円は自己負担</li>
+        </ul>
+        <p>
+          1人・1回の例のため、お酒でも同じ結果になるとは限りません。ただし、写真の査定額が下がることがある点と、返送料が利用者負担になることがある点は、前述の公式記事・公式FAQの説明と一致しています。
         </p>
         <p className="text-xs text-warm-gray">※ この章の数字・口コミの要約は公式サイトの表示を転記・要約したものです。口コミ本文の長い引用はしていません。</p>
 
@@ -352,17 +397,53 @@ export default function Page() {
         <p className="text-xs text-warm-gray">※ 各記事でウリドキの公開ページを確認した日の値です（各記事に個別の出典リンクがあります）。宮城峡は品名「宮城峡NV」1件と「宮城峡」のみの4件の合計、山崎（年数表記なし）は「山崎ノンエイジ」「サントリー山崎ノンエイジ」の2件です。180ml・限定品など本体と条件の違う記録は各記事で除いています。</p>
         <p>読み取れることは3つです。</p>
         <ul>
-          <li><strong>高額・希少なボトルほど店による差が大きい</strong>：余市20年（386,000円と140,000円）、山崎18年（181,500円と70,000円）、竹鶴21年（115,500円と58,000円）では、同じ依頼の中で高い方が低い方の約2〜2.8倍でした。1社だけで決めると、この差をそのまま失うことがあります。</li>
+          <li><strong>高額・希少なボトルでは、店による差が大きく開くことがある</strong>：余市20年（386,000円と140,000円）、山崎18年（181,500円と70,000円）、竹鶴21年（115,500円と58,000円）では、同じ依頼の中で高い方が低い方の約2〜2.8倍でした。1社だけで決めると、この差をそのまま失うことがあります。</li>
           <li><strong>流通量の多い年数表記なしの銘柄は差が小さい</strong>：山崎（年数表記なし）は4社で10,000〜9,000円、宮城峡も差は2,000円でした。数千円〜1万円台のボトル1本なら、店舗の掲示価格を見て近くの店に持ち込む方が手間は少なく済みます。</li>
           <li><strong>返ってくる査定は1〜4社</strong>：公式の表示は「最大10社」ですが、当サイトが引いた35件では1件あたり1〜4社でした（記事で社数を書いた範囲）。1社だけの記録も複数あります。</li>
         </ul>
+        <h3>公式の「査定実績PICK UP」21件で見る店ごとの差</h3>
+        <p>
+          ウリドキのお酒関連ページには、1つの依頼に付いた査定の最高額と最低額が「買取査定実績PICK UP」として載っています。お酒・ウイスキー・マッカラン・サントリー響・サントリー山崎の5ページを{UPDATED_JA}に確認し、重複を除いた21件（査定完了日 2026年10月4日〜12月21日）で、最高額が最低額の何倍かを当サイトが計算しました。
+        </p>
+        <ul>
+          <li>中央値は<strong>約1.2倍</strong>。21件のうち12件は1.2倍未満でした</li>
+          <li>1.3倍以上の差が付いたのは9件、2倍以上は3件（最大は約5.3倍）</li>
+        </ul>
+        <div className="not-prose overflow-x-auto my-4">
+          <table className="w-full text-sm border border-warm-border">
+            <thead className="bg-cream">
+              <tr>
+                <th className="text-left px-3 py-2">品名（公式の表示）</th>
+                <th className="text-left px-3 py-2">査定完了日</th>
+                <th className="text-left px-3 py-2">最高額</th>
+                <th className="text-left px-3 py-2">最低額</th>
+                <th className="text-left px-3 py-2">差</th>
+              </tr>
+            </thead>
+            <tbody>
+              {pickups.map((r) => (
+                <tr key={r.name} className="border-t border-warm-border">
+                  <td className="px-3 py-2 align-top">{r.name}</td>
+                  <td className="px-3 py-2 align-top whitespace-nowrap">{r.date}</td>
+                  <td className="px-3 py-2 align-top whitespace-nowrap">{r.high}</td>
+                  <td className="px-3 py-2 align-top whitespace-nowrap">{r.low}</td>
+                  <td className="px-3 py-2 align-top whitespace-nowrap">{r.ratio}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray">※ 21件のうち、品名からボトルを特定しやすい7件を掲載しています。いずれも査定額で、買取の成立額ではありません。公式が選んで載せている実績のため、全体の傾向とは異なる場合があります。上の35件の表とは別の集計です。</p>
+        <p>
+          響30年は12月8日の依頼では最高額と最低額の差が7,000円、11月29日の依頼では340,000円でした。<strong>同じ銘柄でも、差の大きさは依頼ごとに変わります</strong>。高額なボトルでも差が付かないことはあり、反対にローヤルのような手頃な銘柄で大きく開くこともあります。
+        </p>
         <p>
           極端に高い査定は、写真と説明にもとづく見積もりです。実物の確認後に変わることがあり、その場合は前述の返送料の扱いが効いてきます。銘柄ごとの店舗の掲示価格・ヤフオクの落札相場は、表の各記事と<Link href="/souba-ranking/">相場ランキング</Link>で確認できます。
         </p>
 
         <h2 id="hikaku">ヒカカク！との違い</h2>
         <p>
-          お酒の一括査定でよく比べられるヒカカク！について、当サイトの<Link href="/articles/hikakaku-sake-kaitori-kuchikomi/">ヒカカクの酒買取 口コミ・評判</Link>（2026年11月30日確認）とウリドキ公式（12月14日確認）の記載を並べると、次のとおりです。
+          お酒の一括査定でよく比べられるヒカカク！について、当サイトの<Link href="/articles/hikakaku-sake-kaitori-kuchikomi/">ヒカカクの酒買取 口コミ・評判</Link>（2026年12月20日確認）とウリドキ公式（12月24日確認）の記載を並べると、次のとおりです。
         </p>
         <div className="not-prose overflow-x-auto my-4">
           <table className="w-full text-sm border border-warm-border">
@@ -370,9 +451,9 @@ export default function Page() {
             <tbody>
               <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">運営会社</th><td className="px-3 py-2 align-top">ウリドキ株式会社</td><td className="px-3 py-2 align-top">株式会社じげん</td></tr>
               <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">査定社数の表示</th><td className="px-3 py-2 align-top">最大10社</td><td className="px-3 py-2 align-top">最大20社</td></tr>
-              <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">結果の受け取り</th><td className="px-3 py-2 align-top">マイページ（会員登録が必要）。店とはチャットでやり取り</td><td className="px-3 py-2 align-top">登録したメールアドレスに届く</td></tr>
+              <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">結果の受け取り</th><td className="px-3 py-2 align-top">マイページ（会員登録が必要）。LINE連携でLINEにも届く。店とはチャットでやり取り</td><td className="px-3 py-2 align-top">登録したメールアドレスに届く</td></tr>
               <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">店の選び方</th><td className="px-3 py-2 align-top">届いた査定と店のレビューを見て1社を選ぶ</td><td className="px-3 py-2 align-top">ヒカカク！が選んだ提携業者に情報が送られ、返信した業者から選ぶ</td></tr>
-              <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">開封済みのお酒</th><td className="px-3 py-2 align-top">査定に出せない（利用規約 第19条）</td><td className="px-3 py-2 align-top">当サイトの記事では確認していません</td></tr>
+              <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">開封済みのお酒</th><td className="px-3 py-2 align-top">査定に出せない（利用規約 第19条）</td><td className="px-3 py-2 align-top">開栓済み・飲みかけは「買取不可となることがほとんど」と案内</td></tr>
               <tr className="border-t border-warm-border"><th className="text-left bg-cream px-3 py-2 align-top">公式の評価表示</th><td className="px-3 py-2 align-top">査定満足度97.5%（2025年のレビューで5点・4点の割合）</td><td className="px-3 py-2 align-top">クチコミ総合3.4・1,083件</td></tr>
             </tbody>
           </table>
@@ -419,15 +500,18 @@ export default function Page() {
         <h2 id="shutten">出典</h2>
         <ul className="text-sm">
           <li><a href="https://uridoki.net/sake" target="_blank" rel="noopener noreferrer nofollow">ウリドキ お酒買取（最大10社・査定満足度・60秒申込・プライバシーマーク・利用者の口コミ・おすすめ買取店・お酒買取Q&amp;A・買取に必要なもの）</a></li>
+          <li>査定実績PICK UPと口コミの集計元：<a href="https://uridoki.net/sake/whisky" target="_blank" rel="noopener noreferrer nofollow">ウイスキー買取</a>・<a href="https://uridoki.net/sake/whisky/macallan" target="_blank" rel="noopener noreferrer nofollow">マッカラン買取</a>・<a href="https://uridoki.net/sake/whisky/suntory_hibiki" target="_blank" rel="noopener noreferrer nofollow">サントリー響買取</a>・<a href="https://uridoki.net/sake/whisky/suntory_yamazaki" target="_blank" rel="noopener noreferrer nofollow">サントリー山崎買取</a>（ほかに上記のお酒買取ページ）</li>
           <li><a href="https://uridoki.net/policies/faq" target="_blank" rel="noopener noreferrer nofollow">ウリドキ よくある質問（無料・会員登録・商品情報の公開・査定期間・連絡・宅配・出張・送る前の価格確定・ボーナス）</a></li>
           <li><a href="https://uridoki.net/policies/terms" target="_blank" rel="noopener noreferrer nofollow">ウリドキ 利用規約（第6条・第7条・第8条・第10条・第19条。改訂 2026年8月17日）</a></li>
           <li><a href="https://uridoki.net/guide" target="_blank" rel="noopener noreferrer nofollow">ウリドキ ご利用ガイド（最大10社の注記）</a></li>
-          <li><a href="https://uridoki.net/others/kiji_319482" target="_blank" rel="noopener noreferrer nofollow">ウリドキで査定・買取を依頼する流れ（2026年8月26日）</a></li>
+          <li><a href="https://uridoki.net/others/kiji_319482" target="_blank" rel="noopener noreferrer nofollow">ウリドキで査定・買取を依頼する流れ（2026年8月26日。LINE連携・月間30億円の算出方法）</a></li>
+          <li><a href="https://uridoki.net/pix/inquiry/new" target="_blank" rel="noopener noreferrer nofollow">ウリドキ お問い合わせフォーム（返信対応時間）</a></li>
           <li><a href="https://uridoki.net/company" target="_blank" rel="noopener noreferrer nofollow">ウリドキ 会社概要</a></li>
           <li><a href="https://uridoki.net/shops/3405/reviews" target="_blank" rel="noopener noreferrer nofollow">店舗レビューの例（お酒買取専門店DEゴザルの口コミ・評判）</a></li>
+          <li><a href="https://kaitorireview.jp/category-ranking-uridoki/" target="_blank" rel="noopener noreferrer nofollow">kaitorireview.jp ウリドキの利用記録（ブランドバッグ・第三者の記事）</a></li>
         </ul>
         <p className="text-xs text-warm-gray not-prose border-t border-warm-border pt-4 mt-8">
-          ※ いずれも公式サイトのページを{UPDATED_JA}に確認して記載しています。査定記録の表は、当サイトの各記事が確認日にウリドキの公開ページから引いた値です。サービス内容・表示は変わることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。
+          ※ 公式サイトの各ページと第三者の記事を{UPDATED_JA}に確認して記載しています。査定記録の表は、当サイトの各記事が確認日にウリドキの公開ページから引いた値です。サービス内容・表示は変わることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。
         </p>
       </article>
 
