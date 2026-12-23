@@ -246,6 +246,7 @@ export default function ClassicLaddieTeikaPage() {
               <li><Link href="/articles/glen-grant-arboralis-teika/" className={linkCls}>グレングラント アルボラリスの定価と落札相場</Link></li>
               <li><Link href="/articles/glenfiddich-16-aston-martin/" className={linkCls}>グレンフィディック16年 アストンマーティンの価格と落札額</Link></li>
               <li><Link href="/articles/ardbeg-smokiverse/" className={linkCls}>アードベッグ スモーキバースの定価と落札相場</Link></li>
+              <li><Link href="/articles/laddie-highball-teika/" className={linkCls}>ザ・ラディ・ハイボールの価格</Link></li>
               <li><Link href="/articles/octomore-teika/" className={linkCls}>オクトモア（17シリーズ）の定価と落札額</Link></li>
               <li><Link href="/articles/ncnean-whisky/" className={linkCls}>ノックニーアンの定価と落札額</Link></li>
               <li><Link href="/articles/longrow-teika/" className={linkCls}>ロングロウの定価と落札相場</Link></li>

@@ -1,0 +1,72 @@
+{
+  "slug": "naked-malt-teika",
+  "official": {
+    "naked": "https://sanyo-brands.jp/product/%e3%83%8d%e3%82%a4%e3%82%ad%e3%83%83%e3%83%89%e3%83%a2%e3%83%ab%e3%83%88/",
+    "brand": "https://sanyo-brands.jp/brand/%e3%83%8d%e3%82%a4%e3%82%ad%e3%83%83%e3%83%89%e3%83%a2%e3%83%ab%e3%83%88/",
+    "grouse": "https://sanyo-brands.jp/product/%e3%83%95%e3%82%a7%e3%82%a4%e3%83%9e%e3%82%b9%e3%82%b0%e3%83%a9%e3%82%a6%e3%82%b9/",
+    "rename": "https://thewhiskeywash.com/scotch-whiskey/naked-grouse-blended-whisky-rebranded-as-naked-malt/",
+    "checked_at": "2026-12-24"
+  },
+  "yahoo": {
+    "queries": [
+      "ネイキッドモルト",
+      "ネイキッド モルト ウイスキー",
+      "NAKED MALT",
+      "ネイキッドグラウス",
+      "NAKED GROUSE"
+    ],
+    "fetched_at": "2026-12-24",
+    "raw_n": 52,
+    "rows": [
+      {
+        "label": "ネイキッドモルト 700ml",
+        "n": 9,
+        "min": 2350,
+        "max": 4550,
+        "from": "2026-07-12",
+        "to": "2026-12-21"
+      },
+      {
+        "label": "ネイキッドモルト 1,000ml",
+        "n": 2,
+        "min": 5000,
+        "max": 5700,
+        "from": "2026-09-11",
+        "to": "2026-09-24"
+      },
+      {
+        "label": "ネイキッドグラウス 700ml（旧名）",
+        "n": 17,
+        "min": 4180,
+        "max": 7400,
+        "from": "2026-07-04",
+        "to": "2026-12-08"
+      },
+      {
+        "label": "ネイキッドグラウス 1,000ml（旧名）",
+        "n": 7,
+        "min": 4620,
+        "max": 8275,
+        "from": "2026-08-09",
+        "to": "2026-11-23"
+      }
+    ],
+    "smoky": [
+      {
+        "label": "フェイマスグラウス スモーキーブラック 700ml（箱なし・12月）",
+        "price": 920,
+        "end": "2026-12-20"
+      },
+      {
+        "label": "フェイマスグラウス スモーキーブラック 700ml（並行輸入・箱なし）",
+        "price": 3200,
+        "end": "2026-10-31"
+      },
+      {
+        "label": "フェイマスグラウス スモーキーブラック 700ml（箱なし・7月）",
+        "price": 2600,
+        "end": "2026-07-19"
+      }
+    ]
+  }
+}

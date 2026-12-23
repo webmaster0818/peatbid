@@ -1,0 +1,62 @@
+{
+  "slug": "legendary-scot-highball-teika",
+  "official": {
+    "c350": "https://www.sej.co.jp/products/a/item/032100/",
+    "c500": "https://www.sej.co.jp/products/a/item/031093/",
+    "tris": "https://www.sej.co.jp/products/a/item/030013/",
+    "nikka": "https://www.sej.co.jp/products/a/item/032163/",
+    "prime": "https://www.sej.co.jp/products/a/item/031151/",
+    "checked_at": "2026-12-24"
+  },
+  "yahoo": {
+    "queries": [
+      "レジェンダリースコット",
+      "レジェンダリー スコット ハイボール",
+      "LEGENDARY SCOT"
+    ],
+    "fetched_at": "2026-12-24",
+    "raw_n": 9,
+    "sold": [
+      {
+        "label": "700ml瓶（40%）1本",
+        "price": 220,
+        "end": "2026-06-27"
+      },
+      {
+        "label": "ハイボール 350ml缶 4本",
+        "price": 500,
+        "end": "2026-09-10"
+      },
+      {
+        "label": "ハイボール 350ml 電子クーポン 4本分",
+        "price": 499,
+        "end": "2026-09-09"
+      },
+      {
+        "label": "ハイボール 350ml 引換券 2本分",
+        "price": 390,
+        "end": "2026-09-24"
+      },
+      {
+        "label": "ハイボール 350ml 引換券 1本分",
+        "price": 220,
+        "end": "2026-09-23"
+      },
+      {
+        "label": "ハイボール 350ml 引換券 1本分",
+        "price": 152,
+        "end": "2026-09-21"
+      },
+      {
+        "label": "ハイボール 350ml 引換券（枚数の記載なし）",
+        "price": 600,
+        "end": "2026-09-01"
+      },
+      {
+        "label": "ハイボール 350ml 引換券（枚数の記載なし）",
+        "price": 555,
+        "end": "2026-08-30"
+      }
+    ]
+  }
+}

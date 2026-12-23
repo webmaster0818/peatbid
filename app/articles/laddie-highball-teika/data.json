@@ -1,0 +1,31 @@
+{
+  "slug": "laddie-highball-teika",
+  "official": {
+    "v2": "https://prtimes.jp/main/html/rd/p/000000391.000016452.html",
+    "v1": "https://prtimes.jp/main/html/rd/p/000000326.000016452.html",
+    "lawson": "https://www.lawson.co.jp/lab/tsuushin/art/1534246_4659.html",
+    "classic": "https://prtimes.jp/main/html/rd/p/000000353.000016452.html",
+    "checked_at": "2026-12-24"
+  },
+  "yahoo": {
+    "queries": [
+      "ラディ ハイボール",
+      "ブルックラディ ハイボール",
+      "LADDIE HIGHBALL"
+    ],
+    "fetched_at": "2026-12-24",
+    "raw_n": 2,
+    "sold": [
+      {
+        "label": "ブルックラディ ハイボール缶 12缶セット",
+        "price": 7500,
+        "end": "2026-12-22"
+      },
+      {
+        "label": "ブルックラディ ハイボール缶 3本セット",
+        "price": 3980,
+        "end": "2026-09-09"
+      }
+    ]
+  }
+}

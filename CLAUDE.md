@@ -1434,3 +1434,8 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 導線: /articles/ 定価セクション3件・天鏡→963・アマハガン ワールドモルト／嘉之助ハイボール→アマハガン ハイボール・日の丸 常陸野→常陸野ハイボール。sitemap 3,168URL。
 - build（heap8192・共有ロック）：1回目は Google Fonts の取得失敗で EXIT1 → 再実行で OK。*.txt 削除（robots 保全）・precheck ✅（3,168）・heading-lint 0。計測（deploy 全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。
 - 本番反映 20:32（3URL 200/h1・/articles/ リンク3・sitemap 3）。source 19de4ec54・deploy 0fec62708e6。rsync の deleting は旧 buildId のみ。Indexing 3/3 200。
+
+### 2026-12-24 深夜02時 拡張ルーチン（「定価」型・queue 12/23 追加分）: 新規3記事
+- 新規（gen.py 生成の page.tsx＋data.json）: laddie-highball-teika（レミー コアントロー ジャパン PR TIMES 391.16452＝2.0 628円・326.16452＝初代 600円、いずれも税込・表記は「価格」。ローソン公式は「ローソン標準価格」。落札2件）／legendary-scot-highball-teika（セブン‐イレブン公式 item/032100 238円・031093 321円＝販売価格。希望小売価格と書かない。度数・製造者・瓶の価格は公式に無い。商品ページは価格が変わる・終売で 404 になるので再照合時に確認）／naked-malt-teika（三陽物産 sanyo-brands.jp の希望小売価格 税別 ネイキッドモルト 6,000円・フェイマスグラウス 2,400円。税込は計算値。スモーキーブラックは商品一覧に無い。ヤフオク 52件目視＝全区分 n<20 で範囲のみ）。
+- 導線: /articles/ 定価セクション3件・クラシックラディ／アマハガン ハイボール→ラディ・ワイルドターキー ハイボール缶→レジェンダリースコット・アンノック 12年→ネイキッドモルト。sitemap 3,171URL。
+- build（heap8192・kwexp ロック）EXIT0 ×2（ネイキッドモルトの落札比較の文を直して再ビルド）・*.txt 削除（robots 保全）・precheck ✅（3,171）・heading-lint 0・trust 0。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。
