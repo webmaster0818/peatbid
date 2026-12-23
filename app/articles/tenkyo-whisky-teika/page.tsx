@@ -236,6 +236,7 @@ export default function TenkyoWhiskyTeikaPage() {
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
               <li><Link href="/articles/sankei-whisky-teika/" className={linkCls}>燦景 ウイスキーの価格</Link></li>
+              <li><Link href="/articles/963-whisky-teika/" className={linkCls}>963 ウイスキーの定価</Link></li>
               <li><Link href="/articles/hamaie-whisky-teika/" className={linkCls}>濱家 ウイスキーの定価</Link></li>
               <li><Link href="/articles/hidatakayama-whisky-teika/" className={linkCls}>飛騨高山 ウイスキーの定価</Link></li>
               <li><Link href="/articles/kameda-distillery-whisky/" className={linkCls}>新潟亀田蒸溜所のウイスキー</Link></li>

@@ -238,6 +238,7 @@ export default function KanosukeHighballTeikaPage() {
               <li><Link href="/articles/kanosuke-kaitori/" className={linkCls}>嘉之助の買取相場</Link></li>
               <li><Link href="/articles/kanosuke-artist-edition/" className={linkCls}>嘉之助 アーティストエディション</Link></li>
               <li><Link href="/articles/wild-turkey-highball-can/" className={linkCls}>ワイルドターキー ハイボール缶の定価</Link></li>
+              <li><Link href="/articles/amahagan-highball-teika/" className={linkCls}>アマハガン ハイボール缶の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
             </ul>
           </div>

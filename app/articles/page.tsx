@@ -280,6 +280,9 @@ export default function ArticlesIndexPage() {
               { name: "インチマリン", slug: "inchmurrin-teika" },
               { name: "キングウイスキー 凜（凛）", slug: "king-whisky-rin-teika" },
               { name: "沖縄 ISLAND BLUE（沖縄BLUE）", slug: "okinawa-island-blue-teika" },
+              { name: "963 ウイスキー", slug: "963-whisky-teika" },
+              { name: "アマハガン ハイボール缶", slug: "amahagan-highball-teika" },
+              { name: "常陸野ハイボール", slug: "hitachino-highball-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

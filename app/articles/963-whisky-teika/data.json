@@ -1,0 +1,62 @@
+{
+  "slug": "963-whisky-teika",
+  "official": {
+    "home": "https://kurasu-alpha.com/whisky.html",
+    "shopAxis": "https://item.rakuten.co.jp/kaiseiya/0078020/",
+    "shopMellow": "https://item.rakuten.co.jp/kaiseiya/0085406/",
+    "kennan": "https://www.kennan-syuhan.co.jp/",
+    "checked_at": "2026-12-23"
+  },
+  "yahoo": {
+    "queries": [
+      "963 ウイスキー",
+      "963 ブレンデッド",
+      "963 AXIS",
+      "963 BONDS",
+      "笹の川 963"
+    ],
+    "fetched_at": "2026-12-23",
+    "raw_n": 78,
+    "whisky_n": 57,
+    "rows": [
+      {
+        "label": "AXIS（アクシス）",
+        "teika": 5500,
+        "n": 8,
+        "min": 1650,
+        "max": 3080,
+        "from": "2026-07-01",
+        "to": "2026-11-16"
+      },
+      {
+        "label": "BONDS（ボンズ）",
+        "teika": 9900,
+        "n": 7,
+        "min": 2750,
+        "max": 7000,
+        "from": "2026-07-19",
+        "to": "2026-11-30"
+      },
+      {
+        "label": "MELLOW NOTES（メロウノーツ）",
+        "teika": 3850,
+        "n": 1,
+        "min": 2061,
+        "max": 2061,
+        "from": "2026-10-20",
+        "to": "2026-10-20"
+      }
+    ],
+    "limited": [
+      {
+        "label": "963 21年 ファインブレンデッド 58%",
+        "teika": null,
+        "n": 6,
+        "min": 8900,
+        "max": 27000,
+        "from": "2026-07-02",
+        "to": "2026-11-05"
+      }
+    ]
+  }
+}

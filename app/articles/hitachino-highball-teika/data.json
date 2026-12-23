@@ -1,0 +1,22 @@
+{
+  "slug": "hitachino-highball-teika",
+  "official": {
+    "hitachino": "https://kodawari.cc/img/news/20250325/20250325.pdf",
+    "product": "https://kiuchibrewery.co.jp/products/others/list/%e5%b8%b8%e9%99%b8%e9%87%8e%e3%83%8f%e3%82%a4%e3%83%9c%e3%83%bc%e3%83%ab/",
+    "wikipedia": "https://kodawari.cc/img/news/20250425/release.pdf",
+    "sherry": "https://kodawari.cc/img/news/20250714/release_01.pdf",
+    "single": "https://kiuchibrewery.co.jp/news/2026-03-12/",
+    "shop": "https://hinomaruwhisky.com/",
+    "checked_at": "2026-12-23"
+  },
+  "yahoo": {
+    "queries": [
+      "常陸野ハイボール",
+      "日の丸ウイスキー ハイボール",
+      "常陸野 ハイボール 缶"
+    ],
+    "fetched_at": "2026-12-23",
+    "raw_n": 315,
+    "can_n": 0
+  }
+}

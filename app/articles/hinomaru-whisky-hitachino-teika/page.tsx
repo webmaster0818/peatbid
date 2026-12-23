@@ -233,6 +233,7 @@ export default function HinomaruWhiskyHitachinoTeikaPage() {
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
             <h2 className="font-display text-xl font-semibold mb-4 text-ink !border-none !pb-0 !mt-0">関連ページ</h2>
             <ul className="list-disc list-inside text-sm space-y-1 text-warm-gray">
+              <li><Link href="/articles/hitachino-highball-teika/" className={linkCls}>常陸野ハイボールの定価</Link></li>
               <li><Link href="/articles/nikka-the-grain-teika/" className={linkCls}>ニッカ ザ・グレーンの定価</Link></li>
               <li><Link href="/articles/yamaga-the-first-teika/" className={linkCls}>山鹿ザ・ファーストの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>

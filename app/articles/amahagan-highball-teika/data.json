@@ -1,0 +1,44 @@
+{
+  "slug": "amahagan-highball-teika",
+  "official": {
+    "list": "https://www.romanbeer.com/item/amahagan/",
+    "kami": "https://prtimes.jp/main/html/rd/p/000000097.000039741.html",
+    "sherry": "https://prtimes.jp/main/html/rd/p/000000100.000039741.html",
+    "ore": "https://prtimes.jp/main/html/rd/p/000000103.000039741.html",
+    "peated": "https://prtimes.jp/main/html/rd/p/000000120.000039741.html",
+    "checked_at": "2026-12-23"
+  },
+  "yahoo": {
+    "queries": [
+      "アマハガン ハイボール",
+      "アマハガン ウイスキーハイボール",
+      "AMAHAGAN ハイボール",
+      "長濱蒸溜所 ハイボール",
+      "俺のアマハガン"
+    ],
+    "fetched_at": "2026-12-23",
+    "raw_n": 397,
+    "sold": [
+      {
+        "label": "アマハガン ウイスキーハイボール（本数の記載なし）",
+        "price": 2160,
+        "end": "2026-07-23"
+      },
+      {
+        "label": "アマハガン ウイスキーハイボール 3本セット",
+        "price": 2165,
+        "end": "2026-08-17"
+      },
+      {
+        "label": "シェリー樽原酒ブレンド 2缶",
+        "price": 1280,
+        "end": "2026-07-23"
+      },
+      {
+        "label": "他社の缶との8本セット",
+        "price": 2003,
+        "end": "2026-10-06"
+      }
+    ]
+  }
+}
