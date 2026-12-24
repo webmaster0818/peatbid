@@ -220,6 +220,7 @@ export default function LegendaryScotHighballTeikaPage() {
               <li><Link href="/articles/amahagan-highball-teika/" className={linkCls}>アマハガン ハイボール缶の定価</Link></li>
               <li><Link href="/articles/hitachino-highball-teika/" className={linkCls}>常陸野ハイボールの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/egans-highball-teika/" className={linkCls}>イーガンズ ハイボールの値段</Link></li>
             </ul>
           </div>
         </article>

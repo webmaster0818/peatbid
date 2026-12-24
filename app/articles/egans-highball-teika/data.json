@@ -1,0 +1,63 @@
+{
+  "slug": "egans-highball-teika",
+  "official": {
+    "site": "https://highball-can.com/egans/",
+    "bottle": "https://www.kokubu.co.jp/uploads/786e79ef12e14f1f80b4ef4e39251b73902d34e2.pdf",
+    "checked_at": "2026-12-25"
+  },
+  "yahoo": {
+    "queries": [
+      "イーガンズ ハイボール",
+      "イーガンズ 缶 ウイスキー"
+    ],
+    "fetched_at": "2026-12-25",
+    "raw_n": 9,
+    "sold": [
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 1100,
+        "end": "2026-11-08"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 2600,
+        "end": "2026-09-25"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 1540,
+        "end": "2026-09-18"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 2800,
+        "end": "2026-09-08"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 2600,
+        "end": "2026-09-03"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 1810,
+        "end": "2026-08-29"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 2310,
+        "end": "2026-08-23"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 2033,
+        "end": "2026-07-24"
+      },
+      {
+        "label": "ボンダーズブレンド 700ml",
+        "price": 1700,
+        "end": "2026-07-12"
+      }
+    ]
+  }
+}

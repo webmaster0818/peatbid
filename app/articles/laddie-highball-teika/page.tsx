@@ -226,6 +226,8 @@ export default function LaddieHighballTeikaPage() {
               <li><Link href="/articles/port-charlotte-10-teika/" className={linkCls}>ポートシャーロット 10年の定価</Link></li>
               <li><Link href="/articles/legendary-scot-highball-teika/" className={linkCls}>レジェンダリースコット ハイボールの値段</Link></li>
               <li><Link href="/articles/kanosuke-highball-teika/" className={linkCls}>嘉之助 ハイボールの定価</Link></li>
+              <li><Link href="/articles/orchard-house-highball-teika/" className={linkCls}>オーチャードハウス ハイボール缶の値段</Link></li>
+              <li><Link href="/articles/clonakilty-highball-teika/" className={linkCls}>クロナキルティ ハイボールの値段</Link></li>
             </ul>
           </div>
         </article>

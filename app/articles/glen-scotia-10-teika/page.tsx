@@ -243,6 +243,7 @@ export default function GlenScotia10TeikaPage() {
               <li><Link href="/articles/kilkerran-teika/" className={linkCls}>キルケランの定価</Link></li>
               <li><Link href="/articles/hazelburn-10-teika/" className={linkCls}>ヘーゼルバーン 10年の定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/noble-rebel-teika/" className={linkCls}>ノーブルレブルの定価</Link></li>
             </ul>
           </div>
         </article>

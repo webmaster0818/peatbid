@@ -234,6 +234,7 @@ export default function DewarsDoubleDoublePage() {
               <li><Link href="/articles/chivas-regal-crystal-gold/" className={linkCls}>シーバスリーガル クリスタルゴールドの定価</Link></li>
               <li><Link href="/articles/old-parr-teika/" className={linkCls}>オールドパーの定価と落札相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/dewars-12-highball-teika/" className={linkCls}>デュワーズ12年ハイボールの値段</Link></li>
             </ul>
           </div>
         </article>

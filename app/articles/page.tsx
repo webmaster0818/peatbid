@@ -288,6 +288,11 @@ export default function ArticlesIndexPage() {
               { name: "ネイキッドモルト", slug: "naked-malt-teika" },
               { name: "KOMORO ORIGIN（小諸蒸留所）", slug: "komoro-origin-teika" },
               { name: "ウマ娘 ウイスキー", slug: "uma-musume-whisky-teika" },
+              { name: "オーチャードハウス ハイボール", slug: "orchard-house-highball-teika" },
+              { name: "デュワーズ12年ハイボール", slug: "dewars-12-highball-teika" },
+              { name: "ノーブルレブル", slug: "noble-rebel-teika" },
+              { name: "クロナキルティ ハイボール", slug: "clonakilty-highball-teika" },
+              { name: "イーガンズ ハイボール", slug: "egans-highball-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価
