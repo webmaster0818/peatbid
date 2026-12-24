@@ -240,6 +240,7 @@ export default function AmahanyanTeikaPage() {
               <li><Link href="/articles/hamaie-whisky-teika/" className={linkCls}>濱家 ウイスキーの定価</Link></li>
               <li><Link href="/articles/nagahama-inazuma/" className={linkCls}>長濱 INAZUMAの定価</Link></li>
               <li><Link href="/articles/nagahama-fifth-batch-teika/" className={linkCls}>長濱 ザ・フィフス バッチの定価</Link></li>
+              <li><Link href="/articles/uma-musume-whisky-teika/" className={linkCls}>ウマ娘ウイスキーの定価</Link></li>
             </ul>
           </div>
         </article>

@@ -242,6 +242,7 @@ export default function KomagatakePeatedSherryTeikaPage() {
               <li><Link href="/articles/mars-maltage-cosmo-teika/" className={linkCls}>マルス モルテージ（越百）の定価</Link></li>
               <li><Link href="/articles/lucky-cat-whisky-teika/" className={linkCls}>ザ・ラッキーキャット（マルスウイスキー）の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/komoro-origin-teika/" className={linkCls}>KOMORO ORIGIN（小諸蒸留所）の定価</Link></li>
             </ul>
           </div>
         </article>

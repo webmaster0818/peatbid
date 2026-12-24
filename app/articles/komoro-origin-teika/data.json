@@ -1,0 +1,32 @@
+{
+  "slug": "komoro-origin-teika",
+  "official": {
+    "release": "https://komorodistillery.com/blog-post/%e5%b0%8f%e8%ab%b8%e5%88%9d%e3%81%ae%e3%82%a6%e3%82%a4%e3%82%b9%e3%82%ad%e3%83%bc%e3%80%8ckomoro-origin%e3%80%8d%e8%aa%95%e7%94%9f%ef%bc%81/",
+    "xmas": "https://komorodistillery.com/blog-post/release_261210/",
+    "howto": "https://komoro-first-release.com/2026/10/14/news-07-jp/",
+    "site": "https://komorodistillery.com/",
+    "kobe": "https://www.kobe-distillery.com/kobe-whisky.html",
+    "checked_at": "2026-12-24"
+  },
+  "yahoo": {
+    "queries": [
+      "KOMORO ORIGIN",
+      "小諸蒸留所",
+      "小諸 ウイスキー オリジン"
+    ],
+    "fetched_at": "2026-12-24",
+    "raw_n": 2,
+    "sold": [
+      {
+        "label": "KOMORO ORIGIN（容量の記載なし）",
+        "price": 23100,
+        "end": "2026-11-22"
+      },
+      {
+        "label": "KOMORO ORIGIN 700ml",
+        "price": 70000,
+        "end": "2026-12-03"
+      }
+    ]
+  }
+}

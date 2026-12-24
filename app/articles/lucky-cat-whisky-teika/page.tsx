@@ -251,6 +251,7 @@ export default function LuckyCatWhiskyTeikaPage() {
               <li><Link href="/articles/komagatake-peated-sherry-teika/" className={linkCls}>駒ヶ岳 ピーテッド（Peated × Sherry）の定価</Link></li>
               <li><Link href="/articles/mars-twin-alps-teika/" className={linkCls}>マルスウイスキー ツインアルプスの定価</Link></li>
               <li><Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>マルス駒ヶ岳の買取価格・相場</Link></li>
+              <li><Link href="/articles/uma-musume-whisky-teika/" className={linkCls}>ウマ娘ウイスキーの定価</Link></li>
             </ul>
           </div>
         </article>

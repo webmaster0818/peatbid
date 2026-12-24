@@ -239,6 +239,7 @@ export default function NozawaOnsenWhiskyTeikaPage() {
               <li><Link href="/articles/hakkaisan-whisky-teika/" className={linkCls}>八海山 ウイスキーの定価</Link></li>
               <li><Link href="/articles/masahiro-whisky-teika/" className={linkCls}>まさひろ ウイスキーの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/komoro-origin-teika/" className={linkCls}>KOMORO ORIGIN（小諸蒸留所）の定価</Link></li>
             </ul>
           </div>
         </article>
