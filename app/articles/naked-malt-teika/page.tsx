@@ -216,6 +216,7 @@ export default function NakedMaltTeikaPage() {
               <li><Link href="/articles/cutty-sark-prohibition-teika/" className={linkCls}>カティサーク プロヒビションの定価</Link></li>
               <li><Link href="/articles/macallan-kaitori/" className={linkCls}>マッカランの買取相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/scallywag-winter-edition-teika/" className={linkCls}>スカリーワグ ウインターエディションの値段</Link></li>
             </ul>
           </div>
         </article>

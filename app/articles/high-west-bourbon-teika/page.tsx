@@ -233,6 +233,7 @@ export default function HighWestBourbonTeikaPage() {
               <li><Link href="/articles/wild-turkey-archives-teika/" className={linkCls}>ワイルドターキー アーカイブズの定価</Link></li>
               <li><Link href="/articles/dead-rabbit-teika/" className={linkCls}>デッド・ラビットの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/koval-rye-america-250-teika/" className={linkCls}>コーヴァル ライ アメリカ250の定価</Link></li>
             </ul>
           </div>
         </article>

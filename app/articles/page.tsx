@@ -293,6 +293,11 @@ export default function ArticlesIndexPage() {
               { name: "ノーブルレブル", slug: "noble-rebel-teika" },
               { name: "クロナキルティ ハイボール", slug: "clonakilty-highball-teika" },
               { name: "イーガンズ ハイボール", slug: "egans-highball-teika" },
+              { name: "アードナッホー 5年", slug: "ardnahoe-5-teika" },
+              { name: "グレンリベット 12年 プロヴァンス", slug: "glenlivet-provence-teika" },
+              { name: "スカリーワグ ウインターエディション", slug: "scallywag-winter-edition-teika" },
+              { name: "ベンロマック 12年", slug: "benromach-12-teika" },
+              { name: "コーヴァル ライ アメリカ250", slug: "koval-rye-america-250-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

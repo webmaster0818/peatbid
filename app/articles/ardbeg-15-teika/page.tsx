@@ -265,6 +265,7 @@ export default function Ardbeg15TeikaPage() {
               <li><Link href="/articles/ardbeg-harpys-tale/" className={linkCls}>アードベッグ ハーピーズ・テールの定価</Link></li>
               <li><Link href="/articles/ardbeg-17-kaitori/" className={linkCls}>アードベッグ 17年の買取価格</Link></li>
               <li><Link href="/articles/ardbeg-nv-kaitori/" className={linkCls}>アードベッグ（年代表記なし）の買取価格</Link></li>
+              <li><Link href="/articles/ardnahoe-5-teika/" className={linkCls}>アードナッホー 5年の値段</Link></li>
             </ul>
           </div>
         </article>

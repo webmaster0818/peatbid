@@ -238,6 +238,7 @@ export default function Glenrothes15TeikaPage() {
               <li><Link href="/articles/tomatin-18-teika/" className={linkCls}>トマーティン 18年の定価</Link></li>
               <li><Link href="/articles/glenfarclas-teika/" className={linkCls}>グレンファークラスの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/benromach-12-teika/" className={linkCls}>ベンロマック 12年の定価</Link></li>
             </ul>
           </div>
         </article>

@@ -1,0 +1,49 @@
+{
+  "slug": "benromach-12-teika",
+  "official": {
+    "pr": "https://prtimes.jp/main/html/rd/p/000000069.000111187.html",
+    "award": "https://prtimes.jp/main/html/rd/p/000000062.000111187.html",
+    "y25": "https://prtimes.jp/main/html/rd/p/000000075.000111187.html",
+    "checked_at": "2026-12-25"
+  },
+  "yahoo": {
+    "queries": [
+      "ベンロマック 12年",
+      "ベンロマック 10年"
+    ],
+    "fetched_at": "2026-12-25",
+    "raw_n": 56,
+    "sold": [
+      {
+        "label": "10年 43%",
+        "price": 3190,
+        "end": "2026-12-23"
+      },
+      {
+        "label": "10年 43%",
+        "price": 3958,
+        "end": "2026-12-13"
+      },
+      {
+        "label": "10年",
+        "price": 4200,
+        "end": "2026-12-13"
+      },
+      {
+        "label": "10年（箱付き）",
+        "price": 5500,
+        "end": "2026-12-09"
+      },
+      {
+        "label": "10年",
+        "price": 5300,
+        "end": "2026-12-07"
+      },
+      {
+        "label": "10年（箱付き）",
+        "price": 9000,
+        "end": "2026-12-01"
+      }
+    ]
+  }
+}
