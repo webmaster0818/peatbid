@@ -181,7 +181,7 @@ export default function WoodfordReserveTeikaPage() {
 
           <h2 id="souba">3. ヤフオクの落札額</h2>
           <p>
-            ヤフオクの落札済みオークションを「ウッドフォードリザーブ」「woodford reserve」で検索し、重複を除いた{y750?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「ウッドフォードリザーブ」「woodford reserve」で検索し、重複を除いた{y750?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             定番品（ディスティラーズ セレクト）の単品だけを容量別に数え、ダブルオーク・マスターズコレクション・ライ・ミニボトル・セット・ケンタッキーダービー記念ラベル・旧ラベル（ラブロー＆グラハム表記）は除外しています。
           </p>
           <div className="table-wrapper">
@@ -230,7 +230,7 @@ export default function WoodfordReserveTeikaPage() {
           <ul className="text-sm">
             <li>ブラウンフォーマンジャパン「<a href={off.bfj_2024_0227} className={linkCls} rel="noopener" target="_blank">ブラウンフォーマンジャパン、7月1日出荷分よりジャックダニエル等主力製品を価格改定</a>」（2024年2月27日・PR TIMES）および<a href={off.bfj_2024_0227_pdf} className={linkCls} rel="noopener" target="_blank">添付資料「価格改定のお知らせ」（PDF）</a>（{off.checked_at}確認）</li>
             <li>ブラウンフォーマンジャパン「<a href={off.bfj_2025_1113} className={linkCls} rel="noopener" target="_blank">「ウッドフォードリザーブ ダブルオークド」11月17日再販売開始</a>」（2025年11月13日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y750?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y750?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

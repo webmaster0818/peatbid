@@ -202,7 +202,7 @@ export default function NagahamaInazumaPage() {
 
           <h2 id="souba">3. ヤフオクの落札額と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「INAZUMA ウイスキー」「イナズマ 長濱」「INAZUMA 長濱」「イナズマ ウイスキー」で検索し、重複を除いた{es?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「INAZUMA ウイスキー」「イナズマ 長濱」「INAZUMA 長濱」「イナズマ ウイスキー」で検索し、重複を除いた{es?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             タイトルの商品名でエディションを分け、2本以上のセット、他銘柄との組み合わせ、リキュールの「スペシャルクロスオーバー」は除いています。外れ値はIQR（四分位範囲の1.5倍）で除きました。
           </p>
           <div className="table-wrapper">
@@ -255,7 +255,7 @@ export default function NagahamaInazumaPage() {
             <li>長濱蒸溜所（長浜浪漫ビール）「<a href={off.romanbeer_others} className={linkCls} rel="noopener" target="_blank">商品紹介 その他</a>」（{off.checked_at}確認）</li>
             <li>長濱蒸溜所（長浜浪漫ビール）「<a href={off.romanbeer_inazuma} className={linkCls} rel="noopener" target="_blank">INAZUMA イナズマ</a>」ブランドページ（{off.checked_at}確認）</li>
             <li>長浜浪漫ビール「<a href={off.prtimes_highcoast_2024} className={linkCls} rel="noopener" target="_blank">北欧蒸溜所ハイコースト×長濱蒸溜所「INAZUMA(イナズマ) シナジーブレンド」2024年10月1日(火)より限定発売</a>」（PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{es?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{es?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

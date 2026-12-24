@@ -168,7 +168,7 @@ export default function ArdbegScorchPage() {
 
           <h2 id="souba">3. ヤフオクの落札額</h2>
           <p>
-            ヤフオクの落札済みオークションを「アードベッグ スコーチ」「ardbeg scorch」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「アードベッグ スコーチ」「ardbeg scorch」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             スコーチの700mlの単品だけを数え（空きボトル・他銘柄との抱き合わせは除外）、外れ値はIQR（四分位範囲の1.5倍）で除いています。
           </p>
           <div className="table-wrapper">
@@ -237,7 +237,7 @@ export default function ArdbegScorchPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>モエ ヘネシー ジャパン「<a href={off.mhd_2021_0520} className={linkCls} rel="noopener" target="_blank">アードベッグの炎を噴くドラゴンが姿を変えたスピリッツ『ARDBEG SCORCH（アードベッグ スコーチ）』2021年6月2日（水）から数量限定発売</a>」（2021年5月20日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

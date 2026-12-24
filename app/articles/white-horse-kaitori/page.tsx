@@ -158,7 +158,7 @@ export default function WhiteHorseKaitoriPage() {
 
           <h2 id="current-price">1. ボトル別の落札価格</h2>
           <p>
-            ヤフオクの落札済みオークションを「{yTok?.query}」の5つの語で検索し、重複を除いた{yTok?.raw_n}件の出品タイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「{yTok?.query}」の5つの語で検索し、重複を除いた{yTok?.raw_n}件の出品タイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             区分は出品タイトルの表記（「特級」「12年 デラックス」「ローガン」「エクストラファイン」、容量）で分けています。
             グレンエルギンやラガヴーリンなど他銘柄の出品、レアード ローガン、空き瓶・グッズ類、干支ラベルなどの記念ボトル、内容量の記載がない出品、2本以上のセット、「難あり」「目減り」などの表記がある出品は除きました。
             IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
@@ -186,7 +186,7 @@ export default function WhiteHorseKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、区分により約2〜5か月分の落札です。
+            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、出品の多い区分ほど集計の対象期間が短くなります（終了日の範囲は表のとおりです）。
             「特級」「ティンキャップ」「ローガン」などはいずれも出品タイトルの表記で、当サイトがボトルを確認したものではありません。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
@@ -251,7 +251,7 @@ export default function WhiteHorseKaitoriPage() {
           <ul className="text-sm">
             <li>キリン「<a href={off.kirin} className={linkCls} rel="noopener" target="_blank">ホワイトホース</a>」「<a href={off.kirin_nagomi} className={linkCls} rel="noopener" target="_blank">ホワイトホース なごみ</a>」（{off.checked_at}確認）</li>
             <li>Diageo「<a href={off.diageo} className={linkCls} rel="noopener" target="_blank">Diageo Japan</a>」のブランド一覧（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yTok?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yTok?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

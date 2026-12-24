@@ -17,8 +17,8 @@
       "max": 12009,
       "insufficient": false,
       "regex": {
-        "require": "ブラントン|Blanton|BLANTON",
-        "exclude": "ゴールド|GOLD|Gold|ブラック|BLACK|Black|ストレート|STRAIGHT|Straight|レッド|Red|RED|ハーフ|375|手袋|カシミヤ|ウィリアム|william|マンドリン|Mandolin|CD|著|エニード|19[89]\\d|200\\d|201\\d|訳アリ|ひび|液面|ダンプ|空|ジョニー|グレンタナー|カミュ|シーバス|古酒|[89]\\d\\s*年|封切れ|首折れ|目減り",
+        "require": "(?=.*(?:750|46\\.5|バーボン|ウイスキー|ウィスキー|[Ww]hisk|WHISK|BOURBON|[Bb]ourbon))(?=.*(?:ブラントン|Blanton|BLANTON))",
+        "exclude": "ゴールド|GOLD|Gold|ブラック|BLACK|Black|ストレート|STRAIGHT|Straight|レッド|Red|RED|ハーフ|375|手袋|カシミヤ|ウィリアム|william|マンドリン|Mandolin|CD|著|エニード|19[89]\\d|200\\d|201\\d|訳アリ|ひび|液面|ダンプ|空|ジョニー|グレンタナー|カミュ|シーバス|古酒|[89]\\d\\s*年|封切れ|首折れ|目減り|バンジョー|Banjo|Ellington|ELLINGTON",
         "ml": [
           750
         ]
@@ -87,7 +87,7 @@
       "insufficient": false,
       "regex": {
         "require": "(ブラントン|Blanton).*(19[89]\\d|200\\d)|(19[89]\\d|200\\d).*(ブラントン|Blanton)",
-        "exclude": "ゴールド|GOLD|Gold|ハーフ|375|ストレート|ブラック|BLACK|訳アリ|封印切れ|蝋ヒビ",
+        "exclude": "ゴールド|GOLD|Gold|ハーフ|375|ストレート|ブラック|BLACK|訳アリ|封印切れ|蝋ヒビ|ボトル栓|キャップ\\s*(?:ボトル|栓)|液漏れ|液面低下|[2-9]本",
         "ml": [
           750
         ]

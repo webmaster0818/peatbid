@@ -264,7 +264,7 @@ export default function KamedaDistilleryWhiskyPage() {
             <li>株式会社新潟小規模蒸溜所「<a href={off.capricorn_2025_1222} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所 Zodiac Sign Series第2弾「Capricorn」を12月22日に全国発売</a>」（2025年12月22日・PR TIMES・{off.checked_at}確認）</li>
             <li>同「<a href={off.wwa_2025_0225} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所「ワールド ウイスキー アワード 2025」2年連続で出品全商品入賞</a>」（2025年2月25日・PR TIMES・{off.checked_at}確認）</li>
             <li>同「<a href={off.twsc_2025_0519} className={linkCls} rel="noopener" target="_blank">アジア最大級の酒類品評会『TWSC 2025』にて新潟亀田ニューボーン「シェリーカスクフィニッシュ」がジャパングランプリと最高金賞をダブル受賞！</a>」（2025年5月19日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{cap?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{cap?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

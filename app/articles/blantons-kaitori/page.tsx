@@ -149,7 +149,7 @@ export default function BlantonsKaitoriPage() {
 
           <h2 id="current-price">1. 落札価格の中央値（ボトル別）</h2>
           <p>
-            ヤフオクの落札済みオークションを「{std?.query}」で検索し、取得できた直近{std?.raw_n}件の出品タイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「{std?.query}」で検索し、取得できた直近{std?.raw_n}件の出品タイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             750mlの1本出品だけを残し、セット・まとめ出品、375ml、空瓶、ブラントン以外の商品（手袋・楽器・書籍など）、「訳アリ」「液面低下」「封印切れ」と書かれた出品は除いています。
             IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
@@ -175,7 +175,7 @@ export default function BlantonsKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}・終了日 {fmtDate(std?.end_date_from ?? null)}〜{fmtDate(std?.end_date_to ?? null)}（検索1回あたり最大150件のため直近約3週間分）。
+            ※取得日 {fetchedAt}・終了日 {fmtDate(std?.end_date_from ?? null)}〜{fmtDate(std?.end_date_to ?? null)}（検索1回あたり最大150件のため、直近に終了した出品だけが対象です）。
             旧ボトルは、タイトルに1980〜2000年代の年が書かれた出品です。2010年代の年が書かれた出品はどちらの区分にも入れていません。これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
 
@@ -259,7 +259,7 @@ export default function BlantonsKaitoriPage() {
           <ul className="text-sm">
             <li>宝酒造「<a href={off.takara} className={linkCls} rel="noopener" target="_blank">商品紹介（洋酒）</a>」（度数・容量・商品説明。{off.checked_at}確認）</li>
             <li>Blanton&apos;s 公式「<a href={off.tradition} className={linkCls} rel="noopener" target="_blank">Our Story</a>」「<a href={off.faq} className={linkCls} rel="noopener" target="_blank">FAQ</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索「{std?.query}」（取得日 {fetchedAt}・直近{std?.raw_n}件）。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索「{std?.query}」（取得日 {fetchedAt}・直近{std?.raw_n}件）。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

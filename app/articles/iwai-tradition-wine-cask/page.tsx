@@ -231,7 +231,7 @@ export default function IwaiTraditionWineCaskPage() {
           <ul className="text-sm">
             <li>本坊酒造「<a href={off.hombo_winecask} className={linkCls} rel="noopener" target="_blank">岩井 トラディション ワインカスク フィニッシュ</a>」商品ページ（{off.checked_at}確認）</li>
             <li>本坊酒造「<a href={off.hombo_tradition} className={linkCls} rel="noopener" target="_blank">岩井 トラディション</a>」「<a href={off.hombo_sherrycask} className={linkCls} rel="noopener" target="_blank">岩井 トラディション シェリーカスク フィニッシュ</a>」商品ページ（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

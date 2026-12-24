@@ -177,7 +177,7 @@ export default function SamachaganTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「サマチャガン」「sAMAcHAGAN」で検索し、重複を除いた{rawN}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「サマチャガン」「sAMAcHAGAN」で検索し、重複を除いた{rawN}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
           </p>
           <div className="table-wrapper">
             <table>
@@ -228,7 +228,7 @@ export default function SamachaganTeikaPage() {
           <ul className="text-sm">
             <li>長濱浪漫ビール「<a href={off.news} className={linkCls} rel="noopener" target="_blank">ぬこー様ちゃん × 長濱蒸溜所 コラボレーションウイスキー「sAMAcHAGAN（サマチャガン）」受注生産にて販売決定</a>」（2026年3月10日）</li>
             <li>長濱浪漫ビール 商品ラインナップ「<a href={off.item_others} className={linkCls} rel="noopener" target="_blank">その他のウイスキー</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

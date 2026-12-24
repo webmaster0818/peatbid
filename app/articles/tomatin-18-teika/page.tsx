@@ -164,7 +164,7 @@ export default function Tomatin18TeikaPage() {
 
           <h2 id="souba">2. ヤフオクの落札額（700ml・750ml）</h2>
           <p>
-            ヤフオクの落札済みオークションを「トマーティン 18年」「トマーティン18年」「tomatin 18」で検索し、重複を除いた{yAll?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「トマーティン 18年」「トマーティン18年」「tomatin 18」で検索し、重複を除いた{yAll?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             ボトラーズ（ケイデンヘッドの1994年蒸溜）、12年やほかの銘柄とのまとめ売り、セットを除き、「700ml」と「750ml」の表記で区分しました。外れ値はIQR（四分位範囲の1.5倍）で除いています。
           </p>
           <div className="table-wrapper">
@@ -237,7 +237,7 @@ export default function Tomatin18TeikaPage() {
           <ul className="text-sm">
             <li>国分グループ本社「<a href={off.kokubu_18} className={linkCls} rel="noopener" target="_blank">トマーティン 18年</a>」商品ページ（{off.checked_at}確認）</li>
             <li>国分グループ本社「<a href={off.kokubu_legacy} className={linkCls} rel="noopener" target="_blank">レガシー</a>」「<a href={off.kokubu_12} className={linkCls} rel="noopener" target="_blank">12年</a>」「<a href={off.kokubu_cs} className={linkCls} rel="noopener" target="_blank">カスク・ストレングス</a>」「<a href={off.kokubu_14port} className={linkCls} rel="noopener" target="_blank">14年 ポート・カスク</a>」「<a href={off.kokubu_30} className={linkCls} rel="noopener" target="_blank">30年</a>」商品ページ（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yAll?.query === "同上" ? y700?.query : yAll?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yAll?.query === "同上" ? y700?.query : yAll?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

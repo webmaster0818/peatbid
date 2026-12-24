@@ -162,7 +162,7 @@ export default function Hazelburn10TeikaPage() {
 
           <h2 id="souba">2. ヤフオクの落札中央値と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「ヘーゼルバーン 10年」「ヘーゼルバーン」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「ヘーゼルバーン 10年」「ヘーゼルバーン」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             10年の700ml単品だけを数え、2本以上のセット、スプリングバンクやロングロウなど他銘柄との組み合わせ、空き瓶は除いています。外れ値はIQR（四分位範囲の1.5倍）で除きました。
           </p>
           <div className="table-wrapper">
@@ -231,7 +231,7 @@ export default function Hazelburn10TeikaPage() {
           <ul className="text-sm">
             <li>ウィスク・イー「<a href={off.whiske_hazelburn10} className={linkCls} rel="noopener" target="_blank">ヘーゼルバーン10年</a>」商品ページ（{off.checked_at}確認）</li>
             <li>ウィスク・イー「<a href={off.whiske_springbank10yo} className={linkCls} rel="noopener" target="_blank">スプリングバンク10年</a>」「<a href={off.whiske_longrow} className={linkCls} rel="noopener" target="_blank">ロングロウ</a>」「<a href={off.whiske_kilkerran12y} className={linkCls} rel="noopener" target="_blank">キルケラン12年</a>」商品ページ（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

@@ -39,7 +39,7 @@ const fetchedAt = yG?.fetched_at ?? "2026-11-14";
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `余市 グランデの買取相場【2026年11月】${range(yG)}｜空港免税店限定品のヤフオク落札額`,
+  title: `余市 グランデの買取相場【2026年12月】${range(yG)}｜空港免税店限定品のヤフオク落札額`,
   description: `シングルモルト余市 グランデの買取相場を、ヤフオクの落札データで掲載しています。1本出品は${yG?.filtered_n ?? 0}件・${range(yG)}。2022年に空港免税店向けに数量限定で発売された商品で、参考小売価格は10,000円（税抜）です。宮城峡 グランデとのセットの落札額もまとめています。`,
   alternates: { canonical: "/articles/yoichi-grande-kaitori/" },
 };
@@ -140,7 +140,7 @@ export default function YoichiGrandeKaitoriPage() {
 
           <h2 id="current-price">1. 落札額の範囲</h2>
           <p>
-            ヤフオクの落札済みオークションを「{yG?.query}」で検索し、重複を除いた{yG?.raw_n}件の出品タイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「{yG?.query}」で検索し、重複を除いた{yG?.raw_n}件の出品タイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             1本出品と、宮城峡 グランデとの2本セットを分けています。他の銘柄の名前を検索用に並べた出品は除きました。
             <strong>2区分とも件数（n）が20件未満のため、中央値は掲載せず、落札額の範囲と件数のみを示しています。</strong>
           </p>
@@ -166,7 +166,7 @@ export default function YoichiGrandeKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。出品が少ないため、約6か月分の落札です。
+            ※取得日 {fetchedAt}。検索で表示された落札済みの出品（最長で約6か月分）を集計しています。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
           <p>
@@ -230,7 +230,7 @@ export default function YoichiGrandeKaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>アサヒビール「<a href={off.prtimes} className={linkCls} rel="noopener" target="_blank">シングルモルト余市・宮城峡それぞれの個性を強化『シングルモルト余市 グランデ』『シングルモルト宮城峡 グランデ』空港免税店向け商品として4月12日発売開始</a>」（PR TIMES・2022年3月25日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yG?.query}」。タイトルを目視で確認し、IQRで外れ値を確認。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yG?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQRで外れ値を確認。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

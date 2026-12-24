@@ -229,7 +229,7 @@ export default function NikkaFrontierTeikaPage() {
             <li>アサヒビール「<a href={off.asahi_2024_07} className={linkCls} rel="noopener" target="_blank">4年ぶりのウイスキー新ブランド『ニッカ フロンティア』10月1日発売</a>」（2024年7月5日・PR TIMES・{off.checked_at}確認）</li>
             <li>アサヒビール「<a href={off.asahi_2025_07} className={linkCls} rel="noopener" target="_blank">『ニッカ フロンティア』飲食店と協業した新プロモーション</a>」（2025年7月28日・PR TIMES・{off.checked_at}確認）</li>
             <li>アサヒビール「<a href={off.asahi_2026_06_can} className={linkCls} rel="noopener" target="_blank">缶ハイボール『ニッカ フロンティア ハイボール』</a>」（2026年6月11日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

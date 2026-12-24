@@ -180,7 +180,7 @@ export default function MarsTwinAlpsTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札</h2>
           <p>
-            ヤフオクの落札済みオークションを「ツインアルプス」「TWIN ALPS」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「ツインアルプス」「TWIN ALPS」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             「ALPS」を含むキーボード部品など別の品物、マルスウイスキー 3&amp;7、ほかの銘柄とのセット・ミニボトルを除くと、750mlの単品は{y?.filtered_n ?? 0}件でした。
           </p>
           <div className="table-wrapper">
@@ -225,7 +225,7 @@ export default function MarsTwinAlpsTeikaPage() {
           <ul className="text-sm">
             <li>本坊酒造「<a href={off.hombo_twinalps} className={linkCls} rel="noopener" target="_blank">ツインアルプス</a>」商品ページ（{off.checked_at}確認）</li>
             <li>本坊酒造「<a href={off.hombo_marswhisky} className={linkCls} rel="noopener" target="_blank">マルスウイスキー</a>」ブランドページ（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

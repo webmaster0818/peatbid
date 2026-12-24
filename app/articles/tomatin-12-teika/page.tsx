@@ -165,7 +165,7 @@ export default function Tomatin12TeikaPage() {
 
           <h2 id="souba">2. ヤフオクの落札中央値（現行700ml・旧750ml）</h2>
           <p>
-            ヤフオクの落札済みオークションを「トマーティン 12年」「トマーティン12年」「tomatin 12」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「トマーティン 12年」「トマーティン12年」「tomatin 12」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             2本以上のセットやまとめ売り、ABDK（映画コラボ）、ゴードン＆マクファイルなどボトラーズの12年、フレンチコレクション、レガシーや14年との混同を除きました。
             「700ml」または「バーボン＆シェリーカスク」と書かれたものを現行品、「750ml」と書かれたものを旧ボトルとして分けています。外れ値はIQR（四分位範囲の1.5倍）で除いています。
           </p>
@@ -242,7 +242,7 @@ export default function Tomatin12TeikaPage() {
             <li>国分グループ本社「<a href={off.kokubu_tomatin12} className={linkCls} rel="noopener" target="_blank">トマーティン 12年</a>」商品ページ（{off.checked_at}確認）</li>
             <li>国分グループ本社「<a href={off.kokubu_legacy} className={linkCls} rel="noopener" target="_blank">レガシー</a>」「<a href={off.kokubu_cs} className={linkCls} rel="noopener" target="_blank">カスク・ストレングス</a>」「<a href={off.kokubu_14port} className={linkCls} rel="noopener" target="_blank">14年 ポート・カスク</a>」「<a href={off.kokubu_18} className={linkCls} rel="noopener" target="_blank">18年</a>」「<a href={off.kokubu_30} className={linkCls} rel="noopener" target="_blank">30年</a>」「<a href={off.kokubu_cubocan} className={linkCls} rel="noopener" target="_blank">ク・ボカン シグネチャー</a>」商品ページ（{off.checked_at}確認）</li>
             <li>国分グループ本社 ニュースリリース「<a href={off.kokubu_abdk_pdf} className={linkCls} rel="noopener" target="_blank">トマーティン 12年 ABDK を限定発売</a>」（2024年4月26日・PDF）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

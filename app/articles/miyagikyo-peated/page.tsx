@@ -233,7 +233,7 @@ export default function MiyagikyoPeatedPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>アサヒビール「<a href={off.asahi_2021_07} className={linkCls} rel="noopener" target="_blank">～2024年ニッカウヰスキー創業90周年に向けた“NIKKA DISCOVERYシリーズ”第1弾商品～『シングルモルト余市 ノンピーテッド』『シングルモルト宮城峡 ピーテッド』9月28日 数量限定発売</a>」（2021年7月21日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、単品はIQR外れ値除去後の値、2本セットは該当する全件を集計。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、単品はIQR外れ値除去後の値、2本セットは該当する全件を集計。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

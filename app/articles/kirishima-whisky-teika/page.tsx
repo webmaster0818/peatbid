@@ -180,7 +180,7 @@ export default function KirishimaWhiskyTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「霧島 ウイスキー」「霧島 シングルモルト」「霧島 531」「霧島 2YEARS」「横川 ニューボーン」「横川 シングルモルト」「横川蒸留所 ウイスキー」で検索し、重複を除いた{rawN}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「霧島 ウイスキー」「霧島 シングルモルト」「霧島 531」「霧島 2YEARS」「横川 ニューボーン」「横川 シングルモルト」「横川蒸留所 ウイスキー」で検索し、重複を除いた{rawN}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
           </p>
           <div className="table-wrapper">
             <table>
@@ -231,7 +231,7 @@ export default function KirishimaWhiskyTeikaPage() {
           <ul className="text-sm">
             <li>霧島横川蒸留所「<a href={off.pr} className={linkCls} rel="noopener" target="_blank">「シングルモルトウイスキー 霧島2YEARS」、「シングルモルトウイスキー 横川 ニューボーン(2YEARS)」の700MLサイズが新登場</a>」（PR TIMES・2026年6月4日）</li>
             <li>霧島横川蒸留所 公式オンラインショップ「<a href={off.shop2y} className={linkCls} rel="noopener" target="_blank">霧島 AGED 2 YEARS 700mL</a>」・「<a href={off.shop531} className={linkCls} rel="noopener" target="_blank">霧島 531</a>」・「<a href={off.shopynb} className={linkCls} rel="noopener" target="_blank">横川 ニューボーン シェリー樽熟成 700mL</a>」・「<a href={off.shopcat} className={linkCls} rel="noopener" target="_blank">シングルモルトウイスキー</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

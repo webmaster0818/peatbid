@@ -174,7 +174,7 @@ export default function IsleOfRaasayPage() {
 
           <h2 id="souba">3. ヤフオクの落札額</h2>
           <p>
-            ヤフオクの落札済みオークションを「アイル オブ ラッセイ」「ラッセイ ウイスキー」「raasay」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「アイル オブ ラッセイ」「ラッセイ ウイスキー」「raasay」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             出品の多くはシングルカスクや「ダンカナ」「ナ シア」などの限定品で、度数も50〜62%台に分かれます。
             ここでは、商品名「ヘブリディアン」、バッチ表記（R-01・R-02 など）、または46.4%の記載がある700mlの単品だけを数えました。
           </p>
@@ -221,7 +221,7 @@ export default function IsleOfRaasayPage() {
           <h2 id="sources">5. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>株式会社都光「<a href={off.toko_2025_1225} className={linkCls} rel="noopener" target="_blank">アイル・オブ・ラッセイ蒸溜所がTWSC2025にてベスト・デザイン賞を受賞</a>」（2025年12月25日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

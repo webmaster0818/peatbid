@@ -171,7 +171,7 @@ export default function GlenmorangieHarrisonFordPage() {
 
           <h2 id="souba">3. ヤフオク落札中央値と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを3つの検索語（「グレンモーレンジ ハリソン」「グレンモーレンジィ ハリソン」「glenmorangie harrison」）で検索し、重複を除いた{y?.raw_n}件の出品タイトルを目視で確認しました。
+            ヤフオクの落札済みオークションを3つの検索語（「グレンモーレンジ ハリソン」「グレンモーレンジィ ハリソン」「glenmorangie harrison」）で検索し、重複を除いた{y?.raw_n}件の出品タイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             別の銘柄とのセット、空き瓶、新聞広告、液面やオリの記載がある出品は除いています。
           </p>
           <div className="table-wrapper">
@@ -224,7 +224,7 @@ export default function GlenmorangieHarrisonFordPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>モエ ヘネシー ジャパン「<a href={off.mhd_2026_05} className={linkCls} rel="noopener" target="_blank">ハリソン・フォードを起用したグローバルキャンペーン第二弾「グレンモーレンジィ ハリソン・フォード リミテッドエディション」2026年5月13日（水）より数量限定発売</a>」（2026年5月7日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

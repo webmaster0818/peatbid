@@ -174,7 +174,7 @@ export default function SankeiWhiskyTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「燦景」「燦景 ウイスキー」「sankei ウイスキー」で検索し、重複を除いた{rawN}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「燦景」「燦景 ウイスキー」「sankei ウイスキー」で検索し、重複を除いた{rawN}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
           </p>
           <div className="table-wrapper">
             <table>
@@ -225,7 +225,7 @@ export default function SankeiWhiskyTeikaPage() {
           <ul className="text-sm">
             <li>KURAND株式会社「<a href={off.pr} className={linkCls} rel="noopener" target="_blank">希少なテキーラ樽で仕込んだモルトウイスキー「燦景 -sankei-」の抽選販売を開始</a>」（PR TIMES・2026年2月18日）</li>
             <li>クランド「<a href={off.lp} className={linkCls} rel="noopener" target="_blank">燦景 -sankei- 特設ページ</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

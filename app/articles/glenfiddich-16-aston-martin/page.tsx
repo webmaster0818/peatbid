@@ -6,6 +6,7 @@ import data from "./data.json";
 // 価格・仕様はブラウンフォーマンジャパンの PR TIMES リリース（2026/10/2）の「製品概要」のみ：
 //   グレンフィディック16年 アストンマーティンデザイン 2026／参考小売価格 15,000円（税別）／43%／700ml／出荷開始 2026/10/26／生産数量限定。
 //   リリースは「パートナーシップとして今年で2年目」。前年のデザインの価格・仕様は当サイトで公式資料を確認できていない＝書かない。
+// 2026-12-24 ヤフオク取り直し（6/7 の1件が検索の対象期間を外れ、12/6 の 9,900円が加わって8件のまま）・PR TIMES 再確認（変更なし）。12/5「F1 コラボ」500円は「16年」表記が無いため数えない。
 // ⚠️ 落札額はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。8件＝n<20 のため中央値は出さない（範囲のみ）。
 
 type Agg = {
@@ -32,14 +33,13 @@ const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
 const range = (a: { min: number | null; max: number | null } | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const yAm = Y["16am"];
-const fetchedAt = yAm?.fetched_at ?? "2026-12-04";
+const fetchedAt = yAm?.fetched_at ?? "2026-12-24";
 
 const PRICE_EX = 15000; // 参考小売価格（税別）
 const PRICE_IN = Math.round(PRICE_EX * 1.1); // 税込換算（当サイト計算）
 
-// 落札の明細（出品タイトルを目視で確認した8件・取得日 2026-12-04）
+// 落札の明細（出品タイトルを目視で確認した8件・取得日 2026-12-24）
 const lots: { end: string; price: number }[] = [
-  { end: "2026-06-07", price: 10120 },
   { end: "2026-07-15", price: 9295 },
   { end: "2026-08-09", price: 9000 },
   { end: "2026-08-17", price: 9500 },
@@ -47,6 +47,7 @@ const lots: { end: string; price: number }[] = [
   { end: "2026-09-16", price: 7150 },
   { end: "2026-10-15", price: 8250 },
   { end: "2026-11-29", price: 8250 },
+  { end: "2026-12-06", price: 9900 },
 ];
 const SHIP = "2026-10-26";
 const before = lots.filter((l) => l.end < SHIP);

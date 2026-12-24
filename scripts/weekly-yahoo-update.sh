@@ -164,6 +164,10 @@ echo "[$(date '+%H:%M:%S')] 📈 [4.5/7] 相場ランキング・データ再生
 # 再生成（ブランド記事・県ハブ47）後に必ず再適用・冪等（2回目は replaced 0）。11/30 週次でこれが無く 98 か所が生URLに戻っていた
 /opt/homebrew/bin/python3 scripts/apply-fukuchan-a8-20261127.py 2>&1 | tail -2
 
+echo "[$(date '+%H:%M:%S')] 📝 [4.6/7] 手書き記事のヤフオク落札データ更新（data/article-yahoo-weekly.json の登録記事）"
+# 2026-12-24 追加（12/23 宣言の既定案）。本文と食い違う更新になる記事は書き換えず HOLD としてログに残す。失敗しても週次は続ける
+/opt/homebrew/bin/python3 scripts/refresh-article-yahoo.py 2>&1 | tee /tmp/peatbid-article-yahoo.log | grep -E "HOLD|未登録|✓|Error" || true
+
 echo "[$(date '+%H:%M:%S')] 📊 [5/7] sitemap.xml 再生成"
 node scripts/generate-sitemap.mjs
 cp public/sitemap.xml out/sitemap.xml 2>/dev/null || true

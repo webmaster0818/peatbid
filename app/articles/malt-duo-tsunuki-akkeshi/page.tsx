@@ -171,7 +171,7 @@ export default function MaltDuoTsunukiAkkeshiPage() {
 
           <h2 id="souba">3. ヤフオクの落札額</h2>
           <p>
-            ヤフオクの落札済みオークションを「モルトデュオ」「malt duo 津貫」「津貫 厚岸」で検索し、重複を除いた{ta?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「モルトデュオ」「malt duo 津貫」「津貫 厚岸」で検索し、重複を除いた{ta?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             モルトデュオの名がある700mlの単品だけを数え、2本セット・オリ（沈殿）ありと書かれた出品は除外しています。
             検索結果には、「厚岸×津貫 ヴァッテッドモルト カパッチリカムイ 2024」（47%）として出品されている別の商品や、モルトデュオ 津貫×嘉之助の出品も混ざります。これらはタイトルで区別して集計から外しました。
           </p>
@@ -228,7 +228,7 @@ export default function MaltDuoTsunukiAkkeshiPage() {
           <h2 id="sources">5. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>本坊酒造「<a href={off.hombo_2024_1011} className={linkCls} rel="noopener" target="_blank">新商品のご案内「MARS WHISKY Malt Duo TSUNUKI × AKKESHI」</a>」（2024年10月11日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{ta?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{ta?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

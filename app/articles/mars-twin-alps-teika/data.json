@@ -9,10 +9,10 @@
   "750": {
    "label": "ツインアルプス（750ml・40%）",
    "query": "ツインアルプス／TWIN ALPS",
-   "fetched_at": "2026-12-12",
+   "fetched_at": "2026-12-24",
    "end_date_from": "2026-10-11",
    "end_date_to": "2026-11-24",
-   "raw_n": 22,
+   "raw_n": 24,
    "title_filtered_n": 4,
    "filtered_n": 4,
    "median": null,

@@ -202,7 +202,7 @@ export default function MarsTheYaTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札</h2>
           <p>
-            ヤフオクの落札済みオークションを「MARS The Y.A.」「マルス Y.A.」「マルス ワイエー」で検索し、重複を除いた{y5?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「MARS The Y.A.」「マルス Y.A.」「マルス ワイエー」で検索し、重複を除いた{y5?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             タイトルのエディション番号（#01〜#05）で分け、2本以上のセット、駒ヶ岳など他の銘柄との組み合わせ、「after the rain」など別の商品、オリありと書かれたものを除いています。
           </p>
           <div className="table-wrapper">
@@ -254,7 +254,7 @@ export default function MarsTheYaTeikaPage() {
             {editions.map((e) => (
               <li key={e.key}>本坊酒造「<a href={e.url} className={linkCls} rel="noopener" target="_blank">MARS The Y.A. {e.no}</a>」商品ページ（{off.checked_at}確認）</li>
             ))}
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y5?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y5?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

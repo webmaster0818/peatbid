@@ -161,7 +161,7 @@ export default function Ancnoc12TeikaPage() {
 
           <h2 id="souba">2. ヤフオクの落札中央値と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「アンノック 12年」「アンノック12年」「ancnoc 12」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「アンノック 12年」「アンノック12年」「ancnoc 12」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             2本以上のセットやまとめ売り、ピートハートなど別のボトルを除き、700mlの単品だけを数えています。外れ値はIQR（四分位範囲の1.5倍）で除いています。
           </p>
           <div className="table-wrapper">
@@ -231,7 +231,7 @@ export default function Ancnoc12TeikaPage() {
             <li>三陽物産「<a href={off.sanyo_ancnoc12} className={linkCls} rel="noopener" target="_blank">アンノック 12年</a>」商品ページ（{off.checked_at}確認）</li>
             <li>三陽物産「<a href={off.sanyo_ancnoc16} className={linkCls} rel="noopener" target="_blank">アンノック 16年</a>」「<a href={off.sanyo_ancnoc10peated} className={linkCls} rel="noopener" target="_blank">アンノック 10年 ピーテッド</a>」「<a href={off.sanyo_ancnoc_sherrypeated} className={linkCls} rel="noopener" target="_blank">アンノック シェリーピーテッド</a>」商品ページ（{off.checked_at}確認）</li>
             <li>三陽物産 プレスリリース「<a href={off.prtimes_wwa2026} className={linkCls} rel="noopener" target="_blank">anCnoc 10 Years Old Peated がワールド・ウイスキー・アワード2026にてカテゴリー・ウィナーを受賞</a>」（PR TIMES・2025年12月22日）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

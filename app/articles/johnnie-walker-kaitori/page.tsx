@@ -39,7 +39,7 @@ const fetchedAt = yBlue?.fetched_at ?? "2026-11-12";
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `ジョニーウォーカーの買取相場【2026年11月】ブルーラベル ${med("blue") ?? "集計中"}・ブラックラベル ${med("black") ?? "集計中"}｜ヤフオク落札中央値`,
+  title: `ジョニーウォーカーの買取相場【2026年12月】ブルーラベル ${med("blue") ?? "集計中"}・ブラックラベル ${med("black") ?? "集計中"}｜ヤフオク落札中央値`,
   description: `ジョニーウォーカーの買取相場を、ヤフオクの落札データで掲載しています。ブルーラベル（750ml）の落札中央値は${med("blue") ?? "集計中"}、ブラックラベル12年は${med("black") ?? "集計中"}、ゴールドラベル リザーブは${med("gold-reserve") ?? "集計中"}。公式サイトの製品情報と売る前の確認事項もまとめています。`,
   alternates: { canonical: "/articles/johnnie-walker-kaitori/" },
 };
@@ -138,7 +138,7 @@ export default function JohnnieWalkerKaitoriPage() {
 
           <h2 id="current-price">1. ラベル別の落札価格</h2>
           <p>
-            ラベルごとにヤフオクの落札済みオークションを検索し、出品タイトルを1件ずつ確認しました。
+            ラベルごとにヤフオクの落札済みオークションを検索し、出品タイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             ブルーラベルは750mlの通常品だけを残し、1Lボトル、干支などの限定デザイン、オールデスト、キングジョージ5世、カスクエディションは除いています。
             ブラックラベルはダブルブラック・シェリーエディション・地域限定品（スペイサイド オリジン等）と旧ボトルを除きました。
             いずれもセット・ミニボトルを除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
@@ -166,7 +166,7 @@ export default function JohnnieWalkerKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、出品の多いブルーラベルは直近約1か月、ブラックラベルは約2週間、ゴールドラベル リザーブは約2か月分の落札です。
+            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、出品の多い区分ほど集計の対象期間が短くなります（終了日の範囲は表のとおりです）。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
 
@@ -201,7 +201,7 @@ export default function JohnnieWalkerKaitoriPage() {
           <h2 id="sources">5. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>ジョニーウォーカー日本公式「<a href={off.story} className={linkCls} rel="noopener" target="_blank">ジョニーウォーカーの物語</a>」「<a href={off.black} className={linkCls} rel="noopener" target="_blank">ブラックラベル</a>」「<a href={off.blue} className={linkCls} rel="noopener" target="_blank">ブルーラベル</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yBlue?.query}」「{yBlack?.query}」「{yGold?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yBlue?.query}」「{yBlack?.query}」「{yGold?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

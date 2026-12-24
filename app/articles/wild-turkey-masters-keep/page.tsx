@@ -192,7 +192,7 @@ export default function WildTurkeyMastersKeepPage() {
 
           <h2 id="souba">3. ヤフオクの落札額と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「マスターズキープ」「ワイルドターキー マスターズ キープ」で検索し、重複を除いた{all?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「マスターズキープ」「ワイルドターキー マスターズ キープ」で検索し、重複を除いた{all?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             750mlの単品だけを数え、タイトルのエディション名（ワン／ONE、ボヤージュ、ビーコン／BEACON）で分けています。外れ値はIQR（四分位範囲の1.5倍）で除きました。
           </p>
           <div className="table-wrapper">
@@ -254,7 +254,7 @@ export default function WildTurkeyMastersKeepPage() {
             <li>CAMPARI JAPAN「<a href={off.campari_2022_0720} className={linkCls} rel="noopener" target="_blank">数量限定のウルトラプレミアムバーボン ワイルドターキーマスターズキープ ワン 新発売</a>」（2022年7月20日・PR TIMES・{off.checked_at}確認）</li>
             <li>CAMPARI JAPAN「<a href={off.campari_2024_0124} className={linkCls} rel="noopener" target="_blank">ジャマイカ産ラムの樽でフィニッシュしたクラフトバーボン「ワイルドターキー マスターズキープ ボヤージュ」新発売</a>」（2024年1月24日・PR TIMES・{off.checked_at}確認）</li>
             <li>CAMPARI JAPAN「<a href={off.campari_2025_0901} className={linkCls} rel="noopener" target="_blank">プレミアムバーボン「ワイルドターキー」から伝説のシリーズ最終章。「ワイルドターキー マスターズキープ ビーコン」を数量限定で発売</a>」（2025年9月1日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{all?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{all?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

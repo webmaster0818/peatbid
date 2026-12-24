@@ -237,7 +237,7 @@ export default function YoichiAromaticYeastPage() {
           <ul className="text-sm">
             <li>アサヒビール「<a href={off.asahi_2022_0830} className={linkCls} rel="noopener" target="_blank">「シングルモルト余市／シングルモルト宮城峡 アロマティックイースト」9月27日 数量限定発売</a>」（2022年8月30日・PR TIMES・{off.checked_at}確認）</li>
             <li>アサヒビール「<a href={off.asahi_2021_peated} className={linkCls} rel="noopener" target="_blank">NIKKA DISCOVERYシリーズ第1弾（余市 ノンピーテッド／宮城峡 ピーテッド）</a>」（PR TIMES・第1弾の参考小売価格の比較に使用）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yy?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yy?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

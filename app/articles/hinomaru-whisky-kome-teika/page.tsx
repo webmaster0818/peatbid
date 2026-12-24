@@ -183,7 +183,7 @@ export default function HinomaruKomeTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札</h2>
           <p>
-            ヤフオクの落札済みオークションを「日の丸ウイスキー KOME」「日の丸 KOME」「HINOMARU KOME」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「日の丸ウイスキー KOME」「日の丸 KOME」「HINOMARU KOME」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             ジンとの6本セットや別商品との2本セットを除くと、KOMEの700ml単品は{y?.title_filtered_n ?? 0}件でした。
           </p>
           <div className="table-wrapper">
@@ -229,7 +229,7 @@ export default function HinomaruKomeTeikaPage() {
             <li>木内酒造「日の丸ウイスキー「KOME」「Sakura Ra」など 3 商品が受賞！」<a href={off.kiuchi_lsc2025_pdf} className={linkCls} rel="noopener" target="_blank">ニュースリリース（2025年4月28日・PDF）</a>（{off.checked_at}確認）</li>
             <li>木内酒造「ジャパニーズウイスキー部門の最高賞を受賞！」<a href={off.kiuchi_sfwsc2025_pdf} className={linkCls} rel="noopener" target="_blank">ニュースリリース（2025年11月19日・PDF）</a>（{off.checked_at}確認）</li>
             <li>日の丸ウイスキー公式オンラインショップ「<a href={off.hinomaru_shop_kome} className={linkCls} rel="noopener" target="_blank">日の丸ウイスキー KOME</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

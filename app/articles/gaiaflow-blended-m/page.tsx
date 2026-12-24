@@ -226,7 +226,7 @@ export default function GaiaflowBlendedMPage() {
           <ul className="text-sm">
             <li>ガイアフロー「<a href={off.gaiaflow_2025_11} className={linkCls} rel="noopener" target="_blank">【新商品】ブレンデッドＭ 500mlボトルが復活！より手軽に！</a>」（2025年11月28日・{off.checked_at}確認）</li>
             <li>ガイアフロー「<a href={off.gaiaflow_2026_10} className={linkCls} rel="noopener" target="_blank">オリジナルTVアニメ「アポカリプスホテル」とコラボレーションした「ブレンデッドＭ」2026年12月発売決定！</a>」（2026年10月31日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y7?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を集計。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y7?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を集計。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

@@ -188,7 +188,7 @@ export default function BuffaloTraceTeikaPage() {
 
           <h2 id="souba">3. ヤフオクの落札中央値と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「バッファロートレース」「バッファロー トレース」で検索し、重複を除いた{y750?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「バッファロートレース」「バッファロー トレース」で検索し、重複を除いた{y750?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             通常品の単品だけを数え、同じ蒸留所の別銘柄（ブラントン・イーグルレア・ウェラーなど）、複数本のセット、グッズは除外しています。外れ値はIQR（四分位範囲の1.5倍）で除きました。
           </p>
           <div className="table-wrapper">
@@ -246,7 +246,7 @@ export default function BuffaloTraceTeikaPage() {
           <ul className="text-sm">
             <li>株式会社明治屋「<a href={off.meidiya_2025_1217} className={linkCls} rel="noopener" target="_blank">「バッファロー・トレース」カクテルコンペティションファイナル 開催のお知らせ！BUFFALO TRACE COCKTAIL COMPETITION -NEXT POUR- THE FINAL</a>」（2025年12月17日・PR TIMES・{off.checked_at}確認）。容量別の参考小売価格・度数はこのリリースの表によります。</li>
             <li>株式会社明治屋「<a href="https://prtimes.jp/main/html/rd/p/000000004.000105971.html" className={linkCls} rel="noopener" target="_blank">バッファロー・トレースがTWSC2023で金賞受賞！</a>」（2023年7月5日・PR TIMES）、「<a href="https://prtimes.jp/main/html/rd/p/000000023.000105971.html" className={linkCls} rel="noopener" target="_blank">「バッファロー・トレース」カクテルコンペティション -NEXT POUR- ファイナル開催！！</a>」（2026年3月26日・PR TIMES）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y750?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y750?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

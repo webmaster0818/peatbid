@@ -180,7 +180,7 @@ export default function SaburomaruLoversTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「三郎丸 ラバーズ」「三郎丸 LOVERS」「三郎丸 Ⅵ」「三郎丸 VI」で検索し、重複を除いた{rawN}件のタイトルを1件ずつ確認しました。2本以上のセット、ほかの銘柄との組み合わせ、「ウイスキーラバーズ名古屋」のイベントボトル、度数の表記が矛盾する出品は除いています。
+            ヤフオクの落札済みオークションを「三郎丸 ラバーズ」「三郎丸 LOVERS」「三郎丸 Ⅵ」「三郎丸 VI」で検索し、重複を除いた{rawN}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。2本以上のセット、ほかの銘柄との組み合わせ、「ウイスキーラバーズ名古屋」のイベントボトル、度数の表記が矛盾する出品は除いています。
           </p>
           <div className="table-wrapper">
             <table>
@@ -232,7 +232,7 @@ export default function SaburomaruLoversTeikaPage() {
             <li>三郎丸蒸留所「<a href={off.news} className={linkCls} rel="noopener" target="_blank">シングルモルト三郎丸シリーズ最新作「三郎丸Ⅵ」 6月26日発売</a>」（公式サイト News・2025年6月20日）</li>
             <li>若鶴酒造「<a href={off.pr_twsc} className={linkCls} rel="noopener" target="_blank">「三郎丸Ⅵ THE LOVERS カスクストレングス」がTWSC2026最高金賞</a>」（PR TIMES・2026年5月22日）</li>
             <li>若鶴酒造「<a href={off.pr_sf} className={linkCls} rel="noopener" target="_blank">「サンフランシスコ・ワールド・スピリッツ・コンペティション2026」でも最高金賞を2商品受賞</a>」（PR TIMES）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

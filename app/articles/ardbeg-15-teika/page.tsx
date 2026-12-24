@@ -198,7 +198,7 @@ export default function Ardbeg15TeikaPage() {
 
           <h2 id="souba">4. ヤフオクでの落札</h2>
           <p>
-            ヤフオクの落札済みオークションを「アードベッグ ベヒルズ」「アードベッグ アンソロジー 15」「アードベッグ 15年」で検索し、重複を除いた{ya?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「アードベッグ ベヒルズ」「アードベッグ アンソロジー 15」「アードベッグ 15年」で検索し、重複を除いた{ya?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             アンソロジー13年・14年との3本セット、ハンターレインなど独立瓶詰めの15年、1970年代の旧ボトルは別の商品として除いています。
             年数を「14年」と誤って記載したベヒルズ・テールの出品は、商品名で同じ商品と判断して含めました。
           </p>
@@ -255,7 +255,7 @@ export default function Ardbeg15TeikaPage() {
             <li>MHD モエ ヘネシー ディアジオ「<a href={off.prtimes_anthology15} className={linkCls} rel="noopener" target="_blank">「アードベッグ アンソロジー 15年 ベヒルズ・テール」2025年8月7日（木）コミッティースペシャルライブにて先行受注 2025年8月26日（火）より一般発売開始</a>」（2025/8/4・PR TIMES・{off.checked_at}確認）</li>
             <li>モエ ヘネシー ジャパン「<a href={off.prtimes_trudernish} className={linkCls} rel="noopener" target="_blank">アードベッグ、コアレンジのパッケージデザインを刷新…新たな定番、15年熟成「アードベッグ トゥルーダーニッシュ15年」も登場</a>」（2026/9/2・PR TIMES・{off.checked_at}確認）</li>
             <li>モエ ヘネシー ジャパン「<a href={off.prtimes_rarecask} className={linkCls} rel="noopener" target="_blank">アードベッグ史に刻まれた“一樽”が、日本限定で登場「アードベッグ レアカスク No.20080」</a>」（2026/7/6・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{ya?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{ya?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

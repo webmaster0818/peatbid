@@ -254,7 +254,7 @@ export default function Miyagikyo10TeikaPage() {
             <li>アサヒビール「<a href={off.asahi_2025_1006} className={linkCls} rel="noopener" target="_blank">アサヒビール全6工場稼働・一部出荷再開および新商品発売延期のお知らせ</a>」（2025年10月6日・{off.checked_at}確認）</li>
             <li>アサヒビール「<a href={off.asahi_2015_0615} className={linkCls} rel="noopener" target="_blank">『シングルモルト余市』『シングルモルト宮城峡』新発売</a>」（2015年6月15日・{off.checked_at}確認）</li>
             <li>アサヒビール「<a href={off.asahi_2011_0719} className={linkCls} rel="noopener" target="_blank">『竹鶴21年ピュアモルトWWA2011受賞記念ラベル』発売 同時に、モルトウイスキーシリーズのラベル・ボトルデザインをリニューアル</a>」（2011年7月19日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y700?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y700?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

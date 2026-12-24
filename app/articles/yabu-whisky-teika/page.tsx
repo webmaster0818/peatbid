@@ -165,7 +165,7 @@ export default function YabuWhiskyTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札状況</h2>
           <p>
-            ヤフオクの落札済みオークションを「養父 ウイスキー」「養父 シングルモルト」で検索し、重複を除いた{rawN}件のタイトルを1件ずつ確認しました。養父シングルモルトウイスキー（700mL）と確認できた落札は{keptN}件でした（取得日 {fetchedAt}）。
+            ヤフオクの落札済みオークションを「養父 ウイスキー」「養父 シングルモルト」で検索し、重複を除いた{rawN}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。養父シングルモルトウイスキー（700mL）と確認できた落札は{keptN}件でした（取得日 {fetchedAt}）。
           </p>
           <p>
             検索結果のうち、養父蒸溜所のウイスキーとして確認できたのは、タイトルに「New Born Whisky」「Festival Edition in OSAKA」と記載された別の商品の1件（2026年10月終了）だけでした。シングルモルトは発売から間もないため、落札額の目安はまだありません。売却や購入を考える場合は、件数が増えてから落札額を確認し、手数料・送料を差し引いた手取りと買取店の査定額を比べてください。当サイトでは、落札データが20件以上集まった段階で中央値を掲載します。
@@ -188,7 +188,7 @@ export default function YabuWhiskyTeikaPage() {
             <li>株式会社ウィズワン「<a href={off.pr} className={linkCls} rel="noopener" target="_blank">養父蒸溜所から、初のシングルモルト「養父(やぶ)シングルモルトウイスキー」が2026年12月12日(土)遂にデビュー!!</a>」（PR TIMES・2026年12月1日）</li>
             <li>養父蒸溜所 公式オンラインショップ「<a href={off.shop} className={linkCls} rel="noopener" target="_blank">養父シングルモルトウイスキー</a>」（{off.checked_at}確認）</li>
             <li>養父蒸溜所 公式サイト「<a href={off.top} className={linkCls} rel="noopener" target="_blank">トップページ</a>」・「<a href={off.news_shop} className={linkCls} rel="noopener" target="_blank">お知らせ</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

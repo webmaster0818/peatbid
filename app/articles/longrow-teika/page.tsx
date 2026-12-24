@@ -228,7 +228,7 @@ export default function LongrowTeikaPage() {
             <li>ウィスク・イー「<a href={off.whiske_longrow} className={linkCls} rel="noopener" target="_blank">ロングロウ</a>」商品ページ（{off.checked_at}確認）</li>
             <li>ウィスク・イー「<a href={off.whiske_springbank10} className={linkCls} rel="noopener" target="_blank">スプリングバンク 10年</a>」商品ページ（{off.checked_at}確認）</li>
             <li>ウィスク・イー「<a href={off.whiske_hazelburn10} className={linkCls} rel="noopener" target="_blank">ヘーゼルバーン 10年</a>」商品ページ（製法の説明・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

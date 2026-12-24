@@ -170,7 +170,7 @@ export default function ArdbegDolcePage() {
 
           <h2 id="souba">3. ヤフオクの落札額と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「アードベッグ ドルチェ」「ardbeg dolce」で検索し、重複を除いた{y?.raw_n}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを「アードベッグ ドルチェ」「ardbeg dolce」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             ドルチェの700ml単品だけを数え、ほかの銘柄との2本セットや、アードベッグ・デーの記念Tシャツなどボトル以外の出品は除いています。外れ値はIQR（四分位範囲の1.5倍）で除きました。
           </p>
           <div className="table-wrapper">
@@ -244,7 +244,7 @@ export default function ArdbegDolcePage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>MHD モエ ヘネシー ディアジオ「<a href={off.mhd_2026_0401} className={linkCls} rel="noopener" target="_blank">「アードベッグ・デー 2026」限定ボトル『アードベッグ ドルチェ』誕生</a>」（2026年4月1日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

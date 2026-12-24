@@ -225,7 +225,7 @@ export default function TheNikkaLimited2025Page() {
             <li>アサヒビール「<a href={off.asahi_2025_0909} className={linkCls} rel="noopener" target="_blank">『ザ・ニッカ リミテッド』11月5日数量限定発売</a>」（2025年9月9日・{off.checked_at}確認）</li>
             <li>アサヒビール「<a href={off.prtimes_2025_0909} className={linkCls} rel="noopener" target="_blank">『ザ・ニッカ リミテッド』11月5日数量限定発売</a>」（2025年9月9日・PR TIMES 掲載版・発売延期の追記を含む・{off.checked_at}確認）</li>
             <li>ニッカウヰスキー「<a href={off.nikka_brand} className={linkCls} rel="noopener" target="_blank">ザ・ニッカ リミテッド</a>」商品ページ（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを目視で確認し、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

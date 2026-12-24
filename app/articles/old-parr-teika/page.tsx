@@ -264,7 +264,7 @@ export default function OldParrTeikaPage() {
             <li>MHD モエ ヘネシー ディアジオ「<a href={off.mhd_2025_10} className={linkCls} rel="noopener" target="_blank">「オールドパー シルバー」「オールドパー 12年」から年末年始のひとときを彩るギフトパックが数量限定発売</a>」（2025年10月17日・PR TIMES・{off.checked_at}確認）</li>
             <li>MHD モエ ヘネシー ディアジオ「<a href={off.mhd_2026_04} className={linkCls} rel="noopener" target="_blank">『オールドパー 父の日 ギフトセット』5月16日（土）より順次発売</a>」（2026年4月27日・PR TIMES・{off.checked_at}確認）</li>
             <li>ディアジオ ジャパン「<a href={off.diageo_2026_09} className={linkCls} rel="noopener" target="_blank">「オールド パー 12年」×現代美術作家・京森康平 限定デザインボトル</a>」（2026年9月15日・PR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y40?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y40?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

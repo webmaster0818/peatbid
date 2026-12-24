@@ -179,7 +179,7 @@ export default function KomagatakePeatedSherryTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札と定価の差</h2>
           <p>
-            ヤフオクの落札済みオークションを「駒ヶ岳 Peated」「駒ヶ岳 ピーテッド」「駒ヶ岳 シェリー ピーテッド」で検索し、重複を除いた{rawN}件のタイトルを1件ずつ確認しました。2本以上のセット、酒販店のプライベートボトル（穂坂レッドワインカスク＆ピーテッドモルト）、シングルカスクのピーテッド、他銘柄との組み合わせは除き、Peated × Sherryの単品だけを数えています。
+            ヤフオクの落札済みオークションを「駒ヶ岳 Peated」「駒ヶ岳 ピーテッド」「駒ヶ岳 シェリー ピーテッド」で検索し、重複を除いた{rawN}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。2本以上のセット、酒販店のプライベートボトル（穂坂レッドワインカスク＆ピーテッドモルト）、シングルカスクのピーテッド、他銘柄との組み合わせは除き、Peated × Sherryの単品だけを数えています。
           </p>
           <div className="table-wrapper">
             <table>
@@ -231,7 +231,7 @@ export default function KomagatakePeatedSherryTeikaPage() {
             <li>本坊酒造「<a href={off.news_px} className={linkCls} rel="noopener" target="_blank">新商品のご案内「シングルモルト駒ヶ岳 Peated × Sherry」</a>」（2026年9月30日・{off.checked_at}確認）</li>
             <li>本坊酒造「<a href={off.pdf_std} className={linkCls} rel="noopener" target="_blank">シングルモルトの定番となるジャパニーズウイスキー「シングルモルト駒ヶ岳」9月上旬 新発売</a>」（ニュースリリース PDF・2025年7月29日）</li>
             <li>本坊酒造「<a href={off.news_200} className={linkCls} rel="noopener" target="_blank">新商品のご案内「シングルモルト駒ヶ岳 200ml」</a>」（2026年8月24日）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。タイトルを目視で確認しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
