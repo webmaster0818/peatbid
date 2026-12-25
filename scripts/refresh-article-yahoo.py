@@ -58,7 +58,8 @@ def parse_items(html: str) -> list[dict]:
 
 
 class Fetcher:
-    def __init__(self, cache):
+    def __init__(self, cache, pages=None):
+        self.pages = pages or {}          # 検索語ごとの取得ページ数（登録表の pages。無い語は MAX_PAGES）
         self.cache = Path(cache) if cache else None
         self.memo, self.stopped, self.requests = {}, None, 0
 
@@ -72,7 +73,7 @@ class Fetcher:
         if self.stopped:
             raise Stop(self.stopped)
         seen = {}
-        for p in range(MAX_PAGES):
+        for p in range(self.pages.get(q, MAX_PAGES)):
             url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={urllib.parse.quote(q)}&b={1 + p * 50}&n=50"
             r = subprocess.run(["curl", "-s", "-L", "--max-time", "30", "-w", "\n%{http_code}", url],
                                capture_output=True, text=True, errors="replace").stdout
@@ -215,7 +216,7 @@ def main():
     reg = json.loads(LIST.read_text(encoding="utf-8"))
     targets = {s for s in o.only.split(",") if s} or set(reg["slugs"])
     unlisted = []
-    F = Fetcher(o.cache)
+    F = Fetcher(o.cache, reg.get("pages"))
     limit = (date.today() - timedelta(days=o.min_age)).isoformat()
     todo, holds, done = [], [], []
     for f in ART.glob("*/data.json"):

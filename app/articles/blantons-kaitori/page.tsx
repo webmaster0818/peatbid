@@ -5,8 +5,9 @@ import data from "./data.json";
 // 2026-11-11 新規「ブラントン 買取」受け皿（kw-expansion・手書き＝週次再生成の対象外）。
 // ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
-//    ブラントンの国内流通品は 750ml。ゴールド・ブラックは n<20 のため中央値を出さない（ゴールドは落札例のみ）。
-// 国内品の度数・容量は宝酒造の商品紹介、ブランドの由来・ダンプ日・ストッパーは Blanton's 公式サイトの記載のみ（2026-11-11 確認）。
+//    ブラントンの国内流通品は 750ml。n<20 の区分（2026-12-25 はゴールド）は中央値を出さない。ブラックは n>=20 のときだけ中央値を表示する。
+//    ブラントンは「レッド」のケース販売や衣類・楽器が混ざるため、検索結果は直近300件（data/article-yahoo-weekly.json の pages）。
+// 国内品の度数・容量は宝酒造の商品紹介、ブランドの由来・ダンプ日・ストッパーは Blanton's 公式サイトの記載のみ（2026-12-25 確認）。
 
 type Agg = {
   label: string;
@@ -35,13 +36,15 @@ const std = Y["standard"];
 const old = Y["old"];
 const gold = Y["gold"];
 const black = Y["black"];
-const fetchedAt = std?.fetched_at ?? "2026-11-11";
+const fetchedAt = std?.fetched_at ?? "2026-12-25";
+const goldEx = data.gold_examples as { price: number; title: string; end: string; year: number | null }[];
+const gold90 = goldEx.filter((e) => e.year !== null && e.year >= 1990 && e.year < 2000).map((e) => e.price);
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `ブラントンの買取相場【2026年11月】ヤフオク落札中央値${med("standard") ?? "集計中"}｜ゴールド・ブラック・旧ボトル（1980〜2000年代）別`,
-  description: `ブラントン（750ml・46.5%）の買取相場を、ヤフオク落札データの中央値${med("standard") ?? "集計中"}で掲載しています。1980〜2000年代のダンプ年表記の旧ボトル、ゴールド・ブラックの落札例、ラベルのダンプ日と馬のストッパーの確認方法をまとめています。`,
+  title: `ブラントンの買取相場【2026年12月】ヤフオク落札中央値${med("standard") ?? "集計中"}｜ゴールド・ブラック・旧ボトル（1980〜2000年代）別`,
+  description: `ブラントン（750ml・46.5%）の買取相場を、ヤフオク落札データの中央値${med("standard") ?? "集計中"}で掲載しています。1980〜2000年代のダンプ年表記の旧ボトル、ブラックの落札額、ゴールドの落札例、ラベルのダンプ日と馬のストッパーの確認方法をまとめています。`,
   alternates: { canonical: "/articles/blantons-kaitori/" },
 };
 
@@ -60,7 +63,7 @@ const faqs = [
   },
   {
     q: "ゴールドやブラックはいくらですか？",
-    a: `当サイトが確認した期間の1本出品は、ゴールド（750ml・51.5%）が${gold?.filtered_n ?? 0}件、ブラック（750ml・40%）が${black?.filtered_n ?? 0}件で、いずれも20件に満たないため中央値は出していません。ゴールドの落札例は5章をご覧ください。`,
+    a: `${ok(black) ? `ブラック（750ml・40%）の落札中央値は${med("black")}です（n=${black.filtered_n}件）。` : `ブラック（750ml・40%）は${black?.filtered_n ?? 0}件で、20件に満たないため中央値は出していません。`}${ok(gold) ? `ゴールド（750ml・51.5%）の落札中央値は${med("gold")}です（n=${gold.filtered_n}件）。` : `ゴールド（750ml・51.5%）は${gold?.filtered_n ?? 0}件で、20件に満たないため中央値は出していません。`}ゴールドの落札例は5章をご覧ください。`,
   },
   {
     q: "ラベルの日付は瓶詰め日ですか？",
@@ -133,7 +136,8 @@ export default function BlantonsKaitoriPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               {ok(std) && <li><strong>ブラントン（750ml・46.5%）</strong>のヤフオク落札中央値は<strong>{med("standard")}</strong>です（n={std.filtered_n}件・中央の半数は{yenFmt(std.q1 as number)}〜{yenFmt(std.q3 as number)}）。</li>}
               {ok(old) && <li><strong>1980〜2000年代のダンプ年が書かれた旧ボトル</strong>は中央値<strong>{med("old")}</strong>（n={old.filtered_n}件）で、現行品より高い一方、状態による差が大きくなっています。</li>}
-              <li><strong>ゴールド・ブラック</strong>は件数が少ないため中央値を出していません（ゴールドの落札例は<a href="#gold" className={linkCls}>5章</a>）。</li>
+              {ok(black) && <li><strong>ブラック（40%）</strong>は中央値<strong>{med("black")}</strong>です（n={black.filtered_n}件・中央の半数は{yenFmt(black.q1 as number)}〜{yenFmt(black.q3 as number)}）。</li>}
+              {!ok(gold) && <li><strong>ゴールド（51.5%）</strong>は件数が少ないため中央値を出していません（落札例は<a href="#gold" className={linkCls}>5章</a>）。</li>}
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -150,7 +154,7 @@ export default function BlantonsKaitoriPage() {
           <h2 id="current-price">1. 落札価格の中央値（ボトル別）</h2>
           <p>
             ヤフオクの落札済みオークションを「{std?.query}」で検索し、取得できた直近{std?.raw_n}件の出品タイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
-            750mlの1本出品だけを残し、セット・まとめ出品、375ml、空瓶、ブラントン以外の商品（手袋・楽器・書籍など）、「訳アリ」「液面低下」「封印切れ」と書かれた出品は除いています。
+            750mlの1本出品だけを残し、セット・まとめ出品、375ml、空瓶、ブラントン以外の商品（手袋・楽器・書籍など）、「訳あり」「難あり」「液面低下」「液漏れ」「封印切れ」など、状態に問題があると書かれた出品は除いています。
             IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
           <div className="table-wrapper">
@@ -175,7 +179,7 @@ export default function BlantonsKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}・終了日 {fmtDate(std?.end_date_from ?? null)}〜{fmtDate(std?.end_date_to ?? null)}（検索1回あたり最大150件のため、直近に終了した出品だけが対象です）。
+            ※取得日 {fetchedAt}・終了日 {fmtDate(std?.end_date_from ?? null)}〜{fmtDate(std?.end_date_to ?? null)}（検索結果の直近{std?.raw_n}件を対象にしているため、それより前に終了した出品は含みません）。
             旧ボトルは、タイトルに1980〜2000年代の年が書かれた出品です。2010年代の年が書かれた出品はどちらの区分にも入れていません。これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
 
@@ -215,7 +219,7 @@ export default function BlantonsKaitoriPage() {
 
           <h2 id="gold">5. ゴールドの落札例</h2>
           <p>
-            ゴールド（750ml）の1本出品は、当サイトが確認した期間で{gold?.filtered_n ?? 0}件でした。件数が20件に満たないため中央値は出していません。以下は実際の落札例です（タイトルは要約）。
+            ゴールド（750ml）の1本出品は、当サイトが確認した期間で{gold?.filtered_n ?? 0}件でした。件数が20件に満たないため中央値は出していません。以下は1本出品の落札例です（タイトルは要約・{fmtDate(data.gold_examples_at)}確認）。
           </p>
           <div className="table-wrapper">
             <table>
@@ -223,7 +227,7 @@ export default function BlantonsKaitoriPage() {
                 <tr><th>出品タイトル（要約）</th><th>落札額</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {data.gold_examples.map((e) => (
+                {goldEx.map((e) => (
                   <tr key={`${e.title}-${e.end}-${e.price}`}>
                     <td>{e.title}</td>
                     <td>{yenFmt(e.price)}</td>
@@ -233,12 +237,12 @@ export default function BlantonsKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">※ダンプ年が古いゴールド（1990年代など）は、2025〜2026年表記のものより高く落札された例がありました。状態と付属品で価格は大きく変わります。</p>
+          <p className="text-xs text-warm-gray">※1990年代の年が書かれたゴールドは{gold90.length}件で、落札額は{yenFmt(Math.min(...gold90))}〜{yenFmt(Math.max(...gold90))}と幅がありました。状態と付属品で価格は大きく変わります。</p>
 
           <h2 id="uru-mae">6. 売る前の確認事項</h2>
           <ul>
             <li><strong>ラベルの3点を控える</strong>: 商品名（ブラントン／ゴールド／ブラック）、ダンプ日、度数を写真に撮っておくと、オンライン査定で伝えやすくなります。</li>
-            <li><strong>封蝋と液面</strong>: ヤフオクでは「蝋キャップひび」「液面低下」と書かれた出品が低い価格で落札されていました。状態は正直に伝えてください。</li>
+            <li><strong>封蝋と液面</strong>: ヤフオクでは「液面低下」「キャップ劣化」と書かれた旧ボトルが、旧ボトルの中央値より低い価格で落札された例がありました。状態は正直に伝えてください。</li>
             <li><strong>未開栓か</strong>: 開栓済みのお酒は買取の対象外とする業者があります。事前に各業者の条件を確認してください。</li>
             <li><strong>相見積もり</strong>: 特に旧ボトルは価格の幅が大きいため、複数の業者で比較してください。手順は<Link href="/articles/whisky-takaku-uru/" className={linkCls}>ウイスキーを高く売るコツ</Link>にまとめています。</li>
           </ul>

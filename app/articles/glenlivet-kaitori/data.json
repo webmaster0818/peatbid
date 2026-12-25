@@ -4,21 +4,21 @@
     "12-double-oak": {
       "label": "ザ・グレンリベット 12年 ダブルオーク（700ml）",
       "query": "グレンリベット 12年",
-      "fetched_at": "2026-11-12",
-      "end_date_from": "2026-10-11",
-      "end_date_to": "2026-11-11",
-      "raw_n": 150,
-      "title_filtered_n": 26,
-      "filtered_n": 24,
-      "median": 3298,
-      "q1": 3078,
-      "q3": 3408,
-      "min": 2600,
-      "max": 3573,
+      "fetched_at": "2026-12-25",
+      "end_date_from": "2026-10-31",
+      "end_date_to": "2026-12-25",
+      "raw_n": 300,
+      "title_filtered_n": 47,
+      "filtered_n": 40,
+      "median": 3300,
+      "q1": 3133,
+      "q3": 3410,
+      "min": 2748,
+      "max": 3800,
       "insufficient": false,
       "regex": {
         "require": "(グレン\\s*リベット|GLENLIVET).*12\\s*年.*ダブル\\s*オーク|ダブル\\s*オーク.*12\\s*年",
-        "exclude": "15\\s*年|18\\s*年|ケイデンヘッド|CADENHEAD|カリラ|ライセンス|ファースト",
+        "exclude": "15\\s*年|18\\s*年|ケイデンヘッド|CADENHEAD|カリラ|ライセンス|ファースト|ロングモーン|LONGMORN|longmorn|アベラワー|ボウモア|HIGHLAND PARK|FIRST FILL",
         "ml": [
           700
         ]
@@ -27,21 +27,21 @@
     "18": {
       "label": "ザ・グレンリベット 18年（700ml）",
       "query": "グレンリベット 18年",
-      "fetched_at": "2026-11-12",
-      "end_date_from": "2026-08-25",
-      "end_date_to": "2026-11-11",
+      "fetched_at": "2026-12-25",
+      "end_date_from": "2026-10-15",
+      "end_date_to": "2026-12-23",
       "raw_n": 150,
-      "title_filtered_n": 104,
-      "filtered_n": 98,
-      "median": 8470,
-      "q1": 8052,
-      "q3": 8949,
-      "min": 7000,
+      "title_filtered_n": 86,
+      "filtered_n": 85,
+      "median": 8327,
+      "q1": 7973,
+      "q3": 8999,
+      "min": 6688,
       "max": 10230,
       "insufficient": false,
       "regex": {
         "require": "(グレン\\s*リベット|GLENLIVET|Glenlivet).*18\\s*(年|YEAR)|18\\s*年.*(グレン\\s*リベット)",
-        "exclude": "12\\s*年|15\\s*年|21\\s*年|25\\s*年|特級|旧|古酒",
+        "exclude": "12\\s*年|15\\s*年|21\\s*年|25\\s*年|特級|旧|古酒|ロングモーン|LONGMORN|longmorn|アベラワー|ボウモア|HIGHLAND PARK|FIRST FILL",
         "ml": [
           700
         ]
@@ -50,21 +50,21 @@
     "founders": {
       "label": "ザ・グレンリベット ファウンダーズリザーブ（700ml・40%）",
       "query": "グレンリベット ファウンダーズリザーブ",
-      "fetched_at": "2026-11-12",
-      "end_date_from": "2026-05-19",
-      "end_date_to": "2026-10-25",
-      "raw_n": 34,
-      "title_filtered_n": 27,
-      "filtered_n": 26,
-      "median": 2343,
-      "q1": 2000,
-      "q3": 2554,
-      "min": 1980,
+      "fetched_at": "2026-12-25",
+      "end_date_from": "2026-06-28",
+      "end_date_to": "2026-12-23",
+      "raw_n": 32,
+      "title_filtered_n": 20,
+      "filtered_n": 19,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 1870,
       "max": 3520,
-      "insufficient": false,
+      "insufficient": true,
       "regex": {
         "require": "ファウンダーズ\\s*リザーブ|FOUNDER",
-        "exclude": "12\\s*年|18\\s*年",
+        "exclude": "12\\s*年|18\\s*年|ロングモーン|LONGMORN|longmorn|アベラワー|ボウモア|HIGHLAND PARK|FIRST FILL",
         "ml": [
           700
         ]
@@ -73,21 +73,21 @@
     "12": {
       "label": "ザ・グレンリベット 12年（ダブルオーク以外・700ml）",
       "query": "グレンリベット 12年",
-      "fetched_at": "2026-11-12",
-      "end_date_from": "2026-10-08",
-      "end_date_to": "2026-11-10",
-      "raw_n": 150,
-      "title_filtered_n": 8,
-      "filtered_n": 8,
-      "median": 3465,
-      "q1": 3000,
-      "q3": 4400,
-      "min": 2126,
-      "max": 5190,
+      "fetched_at": "2026-12-25",
+      "end_date_from": "2026-10-28",
+      "end_date_to": "2026-12-23",
+      "raw_n": 300,
+      "title_filtered_n": 17,
+      "filtered_n": 15,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 2600,
+      "max": 5445,
       "insufficient": true,
       "regex": {
         "require": "(グレン\\s*リベット|GLENLIVET|Glenlivet).*12\\s*(年|YEAR)|12\\s*年.*(グレン\\s*リベット)",
-        "exclude": "15\\s*年|18\\s*年|21\\s*年|25\\s*年|特級|旧|古酒|ナデューラ|ファウンダー|ダブルオーク|イリシット|ILLICIT|カリビアン|フレンチ|ライセンス|ファースト|ピュアモルト|イタリア|ダブル|オールド|ケイデンヘッド|CADENHEAD|カリラ|記念|エディション",
+        "exclude": "15\\s*年|18\\s*年|21\\s*年|25\\s*年|特級|旧|古酒|ナデューラ|ファウンダー|ダブルオーク|イリシット|ILLICIT|カリビアン|フレンチ|ライセンス|ファースト|ピュアモルト|イタリア|ダブル|オールド|ケイデンヘッド|CADENHEAD|カリラ|記念|エディション|ロングモーン|LONGMORN|longmorn|アベラワー|ボウモア|HIGHLAND PARK|FIRST FILL",
         "ml": [
           700
         ]
@@ -96,6 +96,6 @@
   },
   "official": {
     "pernod": "https://www.pernod-ricard.com/en/brands/the-glenlivet",
-    "checked_at": "2026-11-12"
+    "checked_at": "2026-12-25"
   }
 }

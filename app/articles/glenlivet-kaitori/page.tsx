@@ -7,6 +7,7 @@ import data from "./data.json";
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
 //    12年はダブルオーク表記の出品が大半のため、ダブルオークを主区分にした。ダブルオーク以外の12年（記念ボトル等を除く）は n<20 で中央値なし。
 // 製品・ブランドの情報は Pernod Ricard 公式のブランドページのみ（theglenlivet.com は 11/12 時点で 403）。
+// 12年の検索結果は直近300件（data/article-yahoo-weekly.json の pages）。ファウンダーズリザーブは n<20 になることがある＝中央値がないときは件数と範囲を表示する。
 
 type Agg = {
   label: string;
@@ -36,13 +37,14 @@ const y12 = Y["12-double-oak"];
 const y18 = Y["18"];
 const yfr = Y["founders"];
 const y12o = Y["12"];
-const fetchedAt = y18?.fetched_at ?? "2026-11-12";
+const frText = ok(yfr) ? `中央値は${med("founders")}（n=${yfr.filtered_n}件）` : `範囲は${range(yfr)}（${yfr?.filtered_n ?? 0}件。20件に満たないため中央値は出していません）`;
+const fetchedAt = y18?.fetched_at ?? "2026-12-25";
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `グレンリベットの買取相場【2026年11月】12年 ${med("12-double-oak") ?? "集計中"}・18年 ${med("18") ?? "集計中"}｜ヤフオク落札中央値`,
-  description: `グレンリベットの買取相場を、ヤフオクの落札データで掲載しています。12年 ダブルオークの落札中央値は${med("12-double-oak") ?? "集計中"}、18年は${med("18") ?? "集計中"}、ファウンダーズリザーブは${med("founders") ?? "集計中"}。Pernod Ricard の公式情報と売る前の確認事項もまとめています。`,
+  title: `グレンリベットの買取相場【2026年12月】12年 ${med("12-double-oak") ?? "集計中"}・18年 ${med("18") ?? "集計中"}｜ヤフオク落札中央値`,
+  description: `グレンリベットの買取相場を、ヤフオクの落札データで掲載しています。12年 ダブルオークの落札中央値は${med("12-double-oak") ?? "集計中"}、18年は${med("18") ?? "集計中"}です。ファウンダーズリザーブの落札額、Pernod Ricard の公式情報と売る前の確認事項もまとめています。`,
   alternates: { canonical: "/articles/glenlivet-kaitori/" },
 };
 
@@ -59,7 +61,7 @@ const faqs = [
   },
   {
     q: "ファウンダーズリザーブとは何ですか？",
-    a: `Pernod Ricard の公式ページは、ファウンダーズリザーブを創業者ジョージ・スミスの構想に敬意を表した年数表記のないシングルモルトと説明しています。ヤフオクでの落札中央値は${med("founders") ?? "（集計中）"}でした（n=${yfr?.filtered_n ?? 0}件）。`,
+    a: `Pernod Ricard の公式ページは、ファウンダーズリザーブを創業者ジョージ・スミスの構想に敬意を表した年数表記のないシングルモルトと説明しています。ヤフオクでの落札額の${frText}。`,
   },
   {
     q: "200周年記念ボトルや限定品はいくらですか？",
@@ -125,7 +127,7 @@ export default function GlenlivetKaitoriPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               {ok(y18) && <li><strong>18年</strong>のヤフオク落札中央値は<strong>{med("18")}</strong>です（n={y18.filtered_n}件・中央の半数は{yenFmt(y18.q1 as number)}〜{yenFmt(y18.q3 as number)}）。</li>}
               {ok(y12) && <li><strong>12年 ダブルオーク</strong>は<strong>{med("12-double-oak")}</strong>です（n={y12.filtered_n}件）。</li>}
-              {ok(yfr) && <li><strong>ファウンダーズリザーブ</strong>は<strong>{med("founders")}</strong>です（n={yfr.filtered_n}件）。</li>}
+              <li><strong>ファウンダーズリザーブ</strong>の落札額の{frText}。</li>
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -169,7 +171,7 @@ export default function GlenlivetKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、出品の多い区分ほど集計の対象期間が短くなります（終了日の範囲は表のとおりです）。
+            ※取得日 {fetchedAt}。検索結果は12年が直近{y12?.raw_n}件、18年が直近{y18?.raw_n}件までを対象にしているため、出品の多い区分ほど集計の対象期間が短くなります（終了日の範囲は表のとおりです）。
             ダブルオーク表記のない12年は{y12o?.filtered_n ?? 0}件のみでした。これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
 
