@@ -32,6 +32,7 @@ const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
 const ok = (a: Agg | undefined): a is Agg => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
 const med = (k: string) => (ok(Y[k]) ? yenFmt(Y[k].median as number) : null);
+const cnt = (k: string) => Y[k]?.filtered_n ?? 0;
 const std = Y["standard"];
 const old = Y["old"];
 const gold = Y["gold"];
@@ -63,7 +64,7 @@ const faqs = [
   },
   {
     q: "ゴールドやブラックはいくらですか？",
-    a: `${ok(black) ? `ブラック（750ml・40%）の落札中央値は${med("black")}です（n=${black.filtered_n}件）。` : `ブラック（750ml・40%）は${black?.filtered_n ?? 0}件で、20件に満たないため中央値は出していません。`}${ok(gold) ? `ゴールド（750ml・51.5%）の落札中央値は${med("gold")}です（n=${gold.filtered_n}件）。` : `ゴールド（750ml・51.5%）は${gold?.filtered_n ?? 0}件で、20件に満たないため中央値は出していません。`}ゴールドの落札例は5章をご覧ください。`,
+    a: `${ok(black) ? `ブラック（750ml・40%）の落札中央値は${med("black")}です（n=${black.filtered_n}件）。` : `ブラック（750ml・40%）は${cnt("black")}件で、20件に満たないため中央値は出していません。`}${ok(gold) ? `ゴールド（750ml・51.5%）の落札中央値は${med("gold")}です（n=${gold.filtered_n}件）。` : `ゴールド（750ml・51.5%）は${cnt("gold")}件で、20件に満たないため中央値は出していません。`}ゴールドの落札例は5章をご覧ください。`,
   },
   {
     q: "ラベルの日付は瓶詰め日ですか？",

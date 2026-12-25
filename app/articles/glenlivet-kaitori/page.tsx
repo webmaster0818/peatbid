@@ -33,11 +33,12 @@ const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
 const ok = (a: Agg | undefined): a is Agg => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
 const med = (k: string) => (ok(Y[k]) ? yenFmt(Y[k].median as number) : null);
 const range = (a: Agg | undefined) => (a && a.min && a.max ? `${yenFmt(a.min)}〜${yenFmt(a.max)}` : "—");
+const cnt = (k: string) => Y[k]?.filtered_n ?? 0;
 const y12 = Y["12-double-oak"];
 const y18 = Y["18"];
 const yfr = Y["founders"];
 const y12o = Y["12"];
-const frText = ok(yfr) ? `中央値は${med("founders")}（n=${yfr.filtered_n}件）` : `範囲は${range(yfr)}（${yfr?.filtered_n ?? 0}件。20件に満たないため中央値は出していません）`;
+const frText = ok(yfr) ? `中央値は${med("founders")}（n=${yfr.filtered_n}件）` : `範囲は${range(Y["founders"])}（${cnt("founders")}件。20件に満たないため中央値は出していません）`;
 const fetchedAt = y18?.fetched_at ?? "2026-12-25";
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
