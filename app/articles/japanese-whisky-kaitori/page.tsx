@@ -269,6 +269,7 @@ export default function JapaneseWhiskyKaitoriPage() {
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキー市場相場一覧</Link></li>
               <li><Link href="/articles/whisky-nv-toha/" className={linkCls}>ウイスキーの「年代指定なし（NV）」とは</Link></li>
               <li><Link href="/articles/whisky-sell-guide/" className={linkCls}>ウイスキーを売る前に知るべき基礎ガイド</Link></li>
+              <li><Link href="/articles/kurayoshi-single-malt-teika/" className={linkCls}>倉吉シングルモルトの定価</Link></li>
             </ul>
           </div>
         </article>

@@ -1,0 +1,75 @@
+{
+  "slug": "kurayoshi-single-malt-teika",
+  "official": {
+    "sm": "https://matsuiwhisky.com/item/singlemalt_kurayoshi/",
+    "pm": "https://matsuiwhisky.com/item/kurayoshi/",
+    "sh": "https://matsuiwhisky.com/item/kurayoshi-sherry/",
+    "y8": "https://matsuiwhisky.com/item/kurayoshi-8year/",
+    "y12": "https://matsuiwhisky.com/item/kurayoshi-12year/",
+    "y18": "https://matsuiwhisky.com/item/kurayoshi-18year/",
+    "p24": "https://kyodonewsprwire.jp/release/202310301947",
+    "p25": "https://kyodonewsprwire.jp/release/202410288890",
+    "p26": "https://kyodonewsprwire.jp/release/202510177318",
+    "checked_at": "2026-12-26"
+  },
+  "yahoo": {
+    "queries": [
+      "倉吉 シングルモルト",
+      "松井酒造 倉吉 シングルモルト"
+    ],
+    "fetched_at": "2026-12-26",
+    "raw_n": 27,
+    "sold": [
+      {
+        "label": "通常ボトル（箱付き）",
+        "price": 2750,
+        "end": "2026-09-24"
+      },
+      {
+        "label": "通常ボトル",
+        "price": 2200,
+        "end": "2026-09-28"
+      },
+      {
+        "label": "通常ボトル",
+        "price": 1500,
+        "end": "2026-07-20"
+      },
+      {
+        "label": "干支ボトル 2026（午）",
+        "price": 5500,
+        "end": "2026-08-25"
+      },
+      {
+        "label": "干支ボトル 2026（午）",
+        "price": 2418,
+        "end": "2026-08-11"
+      },
+      {
+        "label": "干支ボトル 2025（巳）",
+        "price": 2344,
+        "end": "2026-08-02"
+      },
+      {
+        "label": "干支ボトル 2024（辰）",
+        "price": 7258,
+        "end": "2026-12-18"
+      },
+      {
+        "label": "干支ボトル 2024（辰）",
+        "price": 6598,
+        "end": "2026-08-31"
+      },
+      {
+        "label": "干支ボトル 2024（辰）",
+        "price": 11000,
+        "end": "2026-08-21"
+      },
+      {
+        "label": "干支ボトル 2023（卯）",
+        "price": 4233,
+        "end": "2026-09-07"
+      }
+    ]
+  }
+}

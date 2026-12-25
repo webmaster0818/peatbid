@@ -303,6 +303,9 @@ export default function ArticlesIndexPage() {
               { name: "十年明", slug: "junenmyo-teika" },
               { name: "尾張", slug: "owari-whisky-teika" },
               { name: "KOBE WHISKY", slug: "kobe-whisky-teika" },
+              { name: "倉吉 シングルモルト", slug: "kurayoshi-single-malt-teika" },
+              { name: "ワイルドフォックス ハイボール", slug: "wild-fox-highball-teika" },
+              { name: "ルーレット", slug: "roulette-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

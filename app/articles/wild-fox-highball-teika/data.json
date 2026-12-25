@@ -1,0 +1,19 @@
+{
+  "slug": "wild-fox-highball-teika",
+  "official": {
+    "hb": "https://www.topvalu.net/items/detail/4549414715293/",
+    "wh": "https://www.topvalu.net/items/detail/4549414609264/",
+    "bt": "https://www.topvalu.net/items/detail/4549414688993/",
+    "checked_at": "2026-12-26"
+  },
+  "yahoo": {
+    "queries": [
+      "ワイルドフォックス ウイスキー",
+      "WildFox トップバリュ"
+    ],
+    "fetched_at": "2026-12-26",
+    "raw_n": 200,
+    "matched_n": 0,
+    "sold": []
+  }
+}
