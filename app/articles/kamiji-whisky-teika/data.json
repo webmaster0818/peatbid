@@ -1,0 +1,50 @@
+{
+  "slug": "kamiji-whisky-teika",
+  "official": {
+    "bl": "https://iseman.raku-uru.jp/item-detail/1117665",
+    "pm": "https://iseman.raku-uru.jp/item-detail/1512983",
+    "pr": "https://sotokoto-online.jp/uncategorized/30438",
+    "checked_at": "2026-12-26"
+  },
+  "yahoo": {
+    "queries": [
+      "神路 ウイスキー",
+      "神路 伊勢萬",
+      "KAMIJI ウイスキー"
+    ],
+    "fetched_at": "2026-12-26",
+    "raw_n": 7,
+    "sold": [
+      {
+        "label": "種類の記載なし（1円開始）",
+        "price": 1881,
+        "end": "2026-12-13"
+      },
+      {
+        "label": "ブレンデッド",
+        "price": 7500,
+        "end": "2026-11-09"
+      },
+      {
+        "label": "ピュアモルト（化粧箱入り）",
+        "price": 6980,
+        "end": "2026-11-08"
+      },
+      {
+        "label": "種類の記載なし",
+        "price": 7500,
+        "end": "2026-08-06"
+      },
+      {
+        "label": "ブレンデッド（澱あり）",
+        "price": 2640,
+        "end": "2026-07-26"
+      },
+      {
+        "label": "ブレンデッド",
+        "price": 7000,
+        "end": "2026-07-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "kobe-whisky-teika",
+  "official": {
+    "site": "https://kobe-distillery.com/kobe-whisky.html",
+    "news": "https://kobe-distillery.com/news.html",
+    "pr": "https://www.zaikei.co.jp/releases/3682890/",
+    "checked_at": "2026-12-26"
+  },
+  "yahoo": {
+    "queries": [
+      "KOBE WHISKY",
+      "神戸蒸溜所 ウイスキー",
+      "神戸 シングルモルト 1st edition"
+    ],
+    "fetched_at": "2026-12-26",
+    "raw_n": 157,
+    "sold": [
+      {
+        "label": "シングルモルト",
+        "price": 9636,
+        "end": "2026-12-19"
+      },
+      {
+        "label": "シングルモルト",
+        "price": 9355,
+        "end": "2026-12-19"
+      },
+      {
+        "label": "シングルモルト",
+        "price": 8900,
+        "end": "2026-11-29"
+      },
+      {
+        "label": "シングルバーボンカスク",
+        "price": 14330,
+        "end": "2026-12-19"
+      },
+      {
+        "label": "シングルバーボンカスク",
+        "price": 13970,
+        "end": "2026-12-19"
+      }
+    ]
+  }
+}

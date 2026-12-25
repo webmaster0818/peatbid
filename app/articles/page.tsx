@@ -298,6 +298,11 @@ export default function ArticlesIndexPage() {
               { name: "スカリーワグ ウインターエディション", slug: "scallywag-winter-edition-teika" },
               { name: "ベンロマック 12年", slug: "benromach-12-teika" },
               { name: "コーヴァル ライ アメリカ250", slug: "koval-rye-america-250-teika" },
+              { name: "アードベッグ 10年 カスクストレングス", slug: "ardbeg-10-cask-strength-teika" },
+              { name: "神路", slug: "kamiji-whisky-teika" },
+              { name: "十年明", slug: "junenmyo-teika" },
+              { name: "尾張", slug: "owari-whisky-teika" },
+              { name: "KOBE WHISKY", slug: "kobe-whisky-teika" },
             ].map((b) => (
               <Link key={b.slug} href={`/articles/${b.slug}/`} className="text-sm bg-white border border-warm-border text-ink rounded-lg px-3 py-2 hover:border-amber/50 hover:text-amber-dark">
                 {b.name}の定価

@@ -243,6 +243,7 @@ export default function SaburomaruLoversTeikaPage() {
               <li><Link href="/articles/saburomaru-ryuko-teika/" className={linkCls}>三郎丸 龍虎の定価</Link></li>
               <li><Link href="/articles/saburomaru-gyokuto/" className={linkCls}>三郎丸 玉兎の定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/junenmyo-teika/" className={linkCls}>十年明の値段</Link></li>
             </ul>
           </div>
         </article>

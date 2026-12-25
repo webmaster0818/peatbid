@@ -279,6 +279,7 @@ export default function KanosukeKaitoriPage() {
               <li><Link href="/articles/chichibu-the-first-kaitori/" className={linkCls}>秩父 ザ・ファーストの買取価格</Link></li>
               <li><Link href="/articles/kanosuke-artist-edition/" className={linkCls}>嘉之助 アーティストエディション #001〜#005の価格と落札額</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキー買取相場ガイド</Link></li>
+              <li><Link href="/articles/kamiji-whisky-teika/" className={linkCls}>神路 ウイスキーの値段</Link></li>
             </ul>
           </div>
         </article>

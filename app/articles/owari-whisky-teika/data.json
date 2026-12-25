@@ -1,0 +1,30 @@
+{
+  "slug": "owari-whisky-teika",
+  "official": {
+    "std": "https://tokaishuzo.com/item/blended_standard/",
+    "royal": "https://tokaishuzo.com/item/malt_royalmalt/",
+    "shop": "https://tokaishuzo.com/company/shop/",
+    "news": "https://tokaishuzo.com/news/20250930news/",
+    "checked_at": "2026-12-26"
+  },
+  "yahoo": {
+    "queries": [
+      "尾張 ウイスキー",
+      "尾張ウイスキー 東海酒造"
+    ],
+    "fetched_at": "2026-12-26",
+    "raw_n": 140,
+    "sold": [
+      {
+        "label": "ロイヤルモルト 700ml",
+        "price": 2033,
+        "end": "2026-10-29"
+      },
+      {
+        "label": "ロイヤルモルト 700ml",
+        "price": 1813,
+        "end": "2026-10-29"
+      }
+    ]
+  }
+}

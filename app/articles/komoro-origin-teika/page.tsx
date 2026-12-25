@@ -215,6 +215,7 @@ export default function KomoroOriginTeikaPage() {
               <li><Link href="/articles/kanosuke-highball-teika/" className={linkCls}>嘉之助 ハイボールの定価</Link></li>
               <li><Link href="/articles/uma-musume-whisky-teika/" className={linkCls}>ウマ娘ウイスキーの定価</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/owari-whisky-teika/" className={linkCls}>尾張ウイスキーの値段</Link></li>
             </ul>
           </div>
         </article>

@@ -208,6 +208,7 @@ export default function Whisky963TeikaPage() {
               <li><Link href="/articles/amahagan-world-malt/" className={linkCls}>アマハガン ワールドモルトの定価と相場</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/kobe-whisky-teika/" className={linkCls}>KOBE WHISKYの値段</Link></li>
             </ul>
           </div>
         </article>
