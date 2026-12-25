@@ -1474,3 +1474,5 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 夜の新規10本（オーチャードハウス・デュワーズ12年・ノーブルレブル・クロナキルティ・イーガンズ・アードナッホー5年・プロヴァンス・スカリーワグ冬・ベンロマック12年・コーヴァル ライ）：価格・度数・容量・発売日・発売元を出典（PR TIMES 12本・@Press・highball-can.com・国分 PDF・JIS 商品ページ・都光ニュース）で照合し、すべて一致＝修正なし。
 - ⚠️ヤフオクの robots.txt は `/closedsearch/` を拒否し `/closedsearch/closedsearch` を許可している。使ってよいのは後者の URL だけ。
 - HOLD の残り11本：white-horse（11/14）・old-parr・harrison-ford・kameda・nikka-limited-2025・isle-of-raasay・iwai-wine-cask・malt-duo・nagahama-inazuma・ancnoc-12・yabu。
+- build（heap8192・go ファイル後 共有ロック）：1回目は型エラーで EXIT1（型ガード `ok()` の否定側で変数が never になる → 件数は `cnt(key)` で取る）→ 直して EXIT0 ×2（09:36〜09:45）。*.txt 削除（robots 保全）・precheck ✅（3,183）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 59545034e・1ed48283b・3c92cf891・a19e45c91／deploy aad5a3a2369＋空 7a2c5e65bff → 10:17 本番確認（兵庫51頁とも10店・旧9店 0）。Indexing は枠切れ → sitemap 再送。
+- 1記事だけ先に型検査するときは、files にそのページと next-env.d.ts だけを書いた tsconfig で `npx tsc -p`（数秒・OOM しない）。
