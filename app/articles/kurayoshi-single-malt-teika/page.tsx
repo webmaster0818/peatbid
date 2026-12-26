@@ -150,7 +150,7 @@ export default function KurayoshiSingleMaltTeikaPage() {
 
           <h2 id="eto">3. 干支ボトルの定価</h2>
           <p>
-            年末になると、翌年の干支をデザインしたシングルモルトが数量限定で発売されます。年によって価格が異なります。
+            2024年から2026年の干支では、シングルモルトの限定ボトルが発売されました。年によって価格が異なります。
           </p>
           <div className="table-wrapper">
             <table>
@@ -168,7 +168,7 @@ export default function KurayoshiSingleMaltTeikaPage() {
             ※松井酒造の各年のプレスリリース（{off.checked_at}確認）によります。
           </p>
           <p>
-            同じ年に、4,400円のピュアモルトも発売されています。「干支の倉吉」だけでは区別できないため、シングルモルトの表示を見てください。
+            同じ年に、4,400円のピュアモルトも発売されています。「干支の倉吉」だけでは区別できないため、シングルモルトの表示を見てください。2027年（未）の干支ボトルとして発表されたのは、4,400円のピュアモルト「倉吉 未帯 2027 Special Release」と、2,200円のブレンデッド「大山ミズナラカスク 干支ラベル」の2種類です。このリリースにシングルモルトは含まれていません。
           </p>
 
           <h2 id="souba">4. ヤフオクでの落札額</h2>
@@ -216,7 +216,7 @@ export default function KurayoshiSingleMaltTeikaPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>松井酒造 <a href={off.sm} className={linkCls} rel="noopener" target="_blank">「シングルモルトウイスキー 倉吉」</a>・<a href={off.pm} className={linkCls} rel="noopener" target="_blank">「ピュアモルトウイスキー 倉吉」</a>・<a href={off.sh} className={linkCls} rel="noopener" target="_blank">「シェリーカスク」</a>・<a href={off.y8} className={linkCls} rel="noopener" target="_blank">「8年」</a>・<a href={off.y12} className={linkCls} rel="noopener" target="_blank">「12年」</a>・<a href={off.y18} className={linkCls} rel="noopener" target="_blank">「18年」</a>（{off.checked_at}確認）</li>
-            <li>松井酒造 プレスリリース <a href={off.p24} className={linkCls} rel="noopener" target="_blank">2024年（辰）</a>・<a href={off.p25} className={linkCls} rel="noopener" target="_blank">2025年（巳）</a>・<a href={off.p26} className={linkCls} rel="noopener" target="_blank">2026年（午）</a>（共同通信PRワイヤー掲載・{off.checked_at}確認）</li>
+            <li>松井酒造 プレスリリース <a href={off.p24} className={linkCls} rel="noopener" target="_blank">2024年（辰）</a>・<a href={off.p25} className={linkCls} rel="noopener" target="_blank">2025年（巳）</a>・<a href={off.p26} className={linkCls} rel="noopener" target="_blank">2026年（午）</a>・<a href={off.p27} className={linkCls} rel="noopener" target="_blank">2027年（未）</a>（共同通信PRワイヤー掲載・{off.checked_at}確認）</li>
             <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 

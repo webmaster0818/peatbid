@@ -9,6 +9,8 @@ import data from "./data.json";
 //    グレンエルギン・ラガヴーリン・レアード ローガン・セラー・グッズ類・干支／記念ボトル・内容量未記載・複数本セットは除外。
 // 製品・ブランドの情報は Kirin 公式（ホワイトホースのページ・なごみのページ）と Diageo Japan のブランド一覧のみ。
 // 希望小売価格は公式ページに記載がないため書かない。
+// 2026-12-26: 「特級表記」の区分に「特級」のないファインオールドが混ざっていたため、require を「特級」に限定。
+//    内容量の記載がない出品（ml_required）・「2点」・1L・CELLAR 表記も本文の説明どおり除外。2700ml は件数が少なく区分を外した。
 
 type Agg = {
   label: string;
@@ -45,8 +47,8 @@ const yNagomi = Y["nagomi"];
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `ホワイトホースの買取相場【2026年11月】特級表記の旧ボトル ${med("fine-old-tokkyu") ?? "集計中"}｜ヤフオク落札中央値`,
-  description: `ホワイトホースの買取相場を、ヤフオクの落札データで掲載しています。特級表記のファインオールドは中央値${med("fine-old-tokkyu") ?? "集計中"}（n=${yTok?.filtered_n ?? 0}件）。現行の12年・なごみ、ティンキャップの落札額と、キリンの公式情報もまとめています。`,
+  title: `ホワイトホースの買取相場【2026年12月】特級表記の旧ボトル ${med("fine-old-tokkyu") ?? "集計中"}｜ヤフオク落札中央値`,
+  description: `ホワイトホースの買取相場を、ヤフオクの落札データで掲載しています。特級表記の旧ボトルは中央値${med("fine-old-tokkyu") ?? "集計中"}（n=${yTok?.filtered_n ?? 0}件）。現行の12年・なごみ、ティンキャップの落札額と、キリンの公式情報もまとめています。`,
   alternates: { canonical: "/articles/white-horse-kaitori/" },
 };
 
@@ -54,7 +56,7 @@ const faqs = [
   {
     q: "ホワイトホースの買取相場はいくらですか？",
     a: ok(yTok)
-      ? `当サイトの集計では、出品タイトルに「特級」とあるファインオールド（750ml・760ml）のヤフオク落札中央値は${med("fine-old-tokkyu")}です（n=${yTok.filtered_n}件・中央の半数は${yenFmt(yTok.q1 as number)}〜${yenFmt(yTok.q3 as number)}・取得日 ${fetchedAt}）。現行の700mlのボトルは、これより低い価格帯で落札されていました。落札された市場価格であり、業者の買取額はここから手数料等を引いた水準になります。`
+      ? `当サイトの集計では、出品タイトルに「特級」とあるボトル（750ml・760ml、12年とエクストラファインを除く）のヤフオク落札中央値は${med("fine-old-tokkyu")}です（n=${yTok.filtered_n}件・中央の半数は${yenFmt(yTok.q1 as number)}〜${yenFmt(yTok.q3 as number)}・取得日 ${fetchedAt}）。現行の700mlのボトルは、これより低い価格帯で落札されていました。落札された市場価格であり、業者の買取額はここから手数料等を引いた水準になります。`
       : "落札データの件数が20件に満たないため、中央値は掲載していません。",
   },
   {
@@ -63,7 +65,7 @@ const faqs = [
   },
   {
     q: "古いホワイトホース（特級・ティンキャップ）は高く売れますか？",
-    a: `出品タイトルに「ティンキャップ」とある出品は${yTin?.filtered_n ?? 0}件で、${range(yTin)}で落札されていました。特級表記のファインオールドの中央値（${med("fine-old-tokkyu") ?? "集計中"}）と比べて高い価格帯です。ただし件数が少なく、ボトルの年代や状態で価格は大きく変わります。ラベルとキャップの写真を添えて、複数の業者に査定を依頼してください。`,
+    a: `出品タイトルに「ティンキャップ」とある出品は${yTin?.filtered_n ?? 0}件で、${range(yTin)}で落札されていました。特級表記のボトルの中央値（${med("fine-old-tokkyu") ?? "集計中"}）と比べて高い価格帯です。ただし件数が少なく、ボトルの年代や状態で価格は大きく変わります。ラベルとキャップの写真を添えて、複数の業者に査定を依頼してください。`,
   },
   {
     q: "ホワイトホース なごみは買取できますか？",
@@ -71,7 +73,7 @@ const faqs = [
   },
   {
     q: "4000mlや2700mlのペットボトルも売れますか？",
-    a: `4000mlのファインオールドは${Y["fine-old-4000"]?.filtered_n ?? 0}件が${range(Y["fine-old-4000"])}、2700mlは${Y["fine-old-2700"]?.filtered_n ?? 0}件が${range(Y["fine-old-2700"])}で落札されていました。キリンの公式ページによると、ペットボトル入りはスコットランド産ウイスキーを輸入し、日本で製造しています。大容量品は買取の対象外とする業者もあるため、事前に確認してください。`,
+    a: `4000mlのファインオールドは${Y["fine-old-4000"]?.filtered_n ?? 0}件が${range(Y["fine-old-4000"])}で落札されていました。2700mlは落札が少ないため、金額を掲載していません。キリンの公式ページによると、ペットボトル入りはスコットランド産ウイスキーを輸入し、日本で製造しています。大容量品は買取の対象外とする業者もあるため、事前に確認してください。`,
   },
 ];
 
@@ -104,7 +106,7 @@ const tocItems = [
 ];
 
 const rows: { key: string; name: string; spec: string }[] = [
-  { key: "fine-old-tokkyu", name: "ファインオールド（特級表記）", spec: "750ml・760ml" },
+  { key: "fine-old-tokkyu", name: "特級表記のボトル（12年・エクストラファインを除く）", spec: "750ml・760ml" },
   { key: "fine-old-750", name: "ファインオールド（特級表記なし）", spec: "750ml・760ml" },
   { key: "logan-12", name: "12年 デラックス／ローガン", spec: "750ml" },
   { key: "extra-fine", name: "エクストラファイン（年数表記なし）", spec: "750ml" },
@@ -113,7 +115,6 @@ const rows: { key: string; name: string; spec: string }[] = [
   { key: "fine-old-700", name: "ファインオールド", spec: "700ml・40%" },
   { key: "nagomi", name: "なごみ", spec: "700ml・40%" },
   { key: "fine-old-4000", name: "ファインオールド ペットボトル", spec: "4000ml" },
-  { key: "fine-old-2700", name: "ファインオールド ペットボトル", spec: "2700ml" },
   { key: "tincap", name: "ティンキャップ（旧ボトル）", spec: "750ml・760ml" },
 ];
 
@@ -139,7 +140,7 @@ export default function WhiteHorseKaitoriPage() {
           <div className="bg-gold-bg border-2 border-amber/30 rounded-xl p-5 my-6 not-prose">
             <p className="font-bold text-ink mb-2">落札価格の概要</p>
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
-              {ok(yTok) && <li>出品タイトルに<strong>「特級」とあるファインオールド</strong>（750ml・760ml）のヤフオク落札中央値は<strong>{med("fine-old-tokkyu")}</strong>です（n={yTok.filtered_n}件）。</li>}
+              {ok(yTok) && <li>出品タイトルに<strong>「特級」とあるボトル</strong>（750ml・760ml、12年とエクストラファインを除く）のヤフオク落札中央値は<strong>{med("fine-old-tokkyu")}</strong>です（n={yTok.filtered_n}件）。</li>}
               {ok(yLogan) && <li><strong>12年 デラックス／ローガン</strong>（750ml）は中央値<strong>{med("logan-12")}</strong>（n={yLogan.filtered_n}件）でした。</li>}
               {y12 && <li>現行の容量（700ml・40%）の<strong>12年</strong>は{y12.filtered_n}件・{range(y12)}、<strong>ファインオールド</strong>は{Y["fine-old-700"]?.filtered_n ?? 0}件・{range(Y["fine-old-700"])}でした（いずれも中央値なし）。</li>}
               {yTin && <li><strong>ティンキャップ</strong>の旧ボトルは{yTin.filtered_n}件が{range(yTin)}で落札されていました（件数不足のため中央値なし）。</li>}
@@ -194,8 +195,8 @@ export default function WhiteHorseKaitoriPage() {
           <h2 id="old-new">2. 旧ボトルと現行品の価格差</h2>
           <p>
             今回の集計では、容量が750ml・760mlのボトル（出品タイトルに「古酒」「特級」の表記が多く見られました）のほうが、現在の公式ページに載っている700mlのボトルより高く落札されていました。
-            特級表記のファインオールドの中央値は{med("fine-old-tokkyu") ?? "集計中"}、特級表記のないファインオールド（750ml・760ml）は{med("fine-old-750") ?? "集計中"}で、
-            同じファインオールドでも出品タイトルの表記によって差がありました。
+            特級表記のボトルの中央値は{med("fine-old-tokkyu") ?? "集計中"}、特級表記のないファインオールド（750ml・760ml）は{med("fine-old-750") ?? "集計中"}で、
+            出品タイトルの表記によって差がありました。
             一方、700mlのファインオールドは{range(Y["fine-old-700"])}、12年（700ml）は{range(y12)}の範囲にとどまっています。
           </p>
           <p>
