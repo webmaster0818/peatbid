@@ -1487,3 +1487,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - old-parr-teika（12/2→12/26）：「液面低下」「汚れ」等の除外が regex に入っていなかったので追加。検索語「オールドパー」「オールドパー 12年」は6ページに拡大（登録表の `pages`）。12年40% 1,790→1,900円（n=43）・43% 1,755→1,705円（n=58）・シルバー 1,760→1,800円（n=25）。40%と43%の差は計算値で表示。PR TIMES 4本の価格は一致。
 - 夜の8本：価格・度数・容量・発売元を出典で照合し一致。直したのは2本＝kurayoshi（2027年の干支は 2026/10/23 に発表済み＝ピュアモルト 未帯 4,400円と大山ミズナラカスク 2,200円の2種で、シングルモルトは無い。前の回の「毎年秋にシングルモルトの表を足す」は不要）・kobe-whisky（シングルバーボンカスクは直売所と公式オンラインショップ限定）。
 - HOLD の残り8本：harrison-ford・kameda・nikka-limited-2025・isle-of-raasay・iwai-wine-cask・nagahama-inazuma・ancnoc-12・yabu（12/26 の dry-run でも HOLD）。malt-duo は解消（次の週次で更新される）。
+- build（heap8192・go ファイル後 共有ロック 09:32〜09:36）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,191）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 90696a3f5・deploy 3fb0e890eb6 → 10:07 本番確認（push から30分・空コミットなし）。Indexing 1本（white-horse）200。
