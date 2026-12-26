@@ -239,6 +239,7 @@ export default function NagahamaCoffeeCaskTeikaPage() {
               <li><Link href="/articles/nagahama-fifth-batch-teika/" className={linkCls}>長濱 フィフスの定価</Link></li>
               <li><Link href="/articles/nagahama-inazuma/" className={linkCls}>長濱 INAZUMAの定価</Link></li>
               <li><Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取</Link></li>
+              <li><Link href="/articles/nagahama-umeshu-teika/" className={linkCls}>長濱 梅酒の定価</Link></li>
             </ul>
           </div>
         </article>

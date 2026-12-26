@@ -213,6 +213,7 @@ export default function JohnnieWalkerKaitoriPage() {
               <li><Link href="/articles/jack-daniels-kaitori/" className={linkCls}>ジャックダニエルの買取相場</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキー買取相場ガイド</Link></li>
               <li><Link href="/articles/whisky-sell-guide/" className={linkCls}>ウイスキーを売る手順</Link></li>
+              <li><Link href="/articles/johnnie-walker-speyside-origin-teika/" className={linkCls}>ジョニーウォーカー スペイサイドオリジンの値段</Link></li>
             </ul>
           </div>
         </article>

@@ -305,6 +305,8 @@ export default function ArticlesIndexPage() {
               { name: "KOBE WHISKY", slug: "kobe-whisky-teika" },
               { name: "松井 ピーテッド", slug: "matsui-peated-teika" },
               { name: "マツイウイスキー 山陰", slug: "sanin-whisky-teika" },
+              { name: "長濱 梅酒", slug: "nagahama-umeshu-teika" },
+              { name: "ジョニーウォーカー スペイサイドオリジン", slug: "johnnie-walker-speyside-origin-teika" },
               { name: "倉吉 シングルモルト", slug: "kurayoshi-single-malt-teika" },
               { name: "ワイルドフォックス ハイボール", slug: "wild-fox-highball-teika" },
               { name: "ルーレット", slug: "roulette-whisky-teika" },

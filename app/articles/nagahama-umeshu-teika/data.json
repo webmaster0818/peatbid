@@ -1,0 +1,17 @@
+{
+  "slug": "nagahama-umeshu-teika",
+  "official": {
+    "nw": "https://www.romanbeer.com/news/20240123_id1323/",
+    "checked_at": "2026-12-27"
+  },
+  "yahoo": {
+    "queries": [
+      "長濱 梅酒 ウイスキー",
+      "長濱蒸溜所 チョーヤ 梅酒 SINGLE MALT"
+    ],
+    "fetched_at": "2026-12-27",
+    "raw_n": 165,
+    "matched_n": 0,
+    "sold": []
+  }
+}

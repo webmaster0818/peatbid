@@ -1492,3 +1492,7 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 ## 2026-12-27 深夜02時の回：/articles/ に2ページ追加（queue）
 - matsui-peated-teika・sanin-whisky-teika（どちらも松井酒造公式の希望小売価格・手書き＝週次再生成の対象外）。リンク元は kurayoshi-single-malt-teika・japanese-whisky-kaitori。落札は各5件＝中央値なし
 - 月光川・許田は「触らない語」のため未公開（下書き＝kw-expansion/peatbid/drafts-20261227/）
+
+## 2026-12-27 深夜04時の回：定価ページ2本（queue 12/26 追加分）
+- nagahama-umeshu-teika（公式お知らせ 20,000円＋税・落札0件）／johnnie-walker-speyside-origin-teika（2019年の公式リリース 1L 5,000円。700ml の国内希望小売価格は公式で未確認＝書かない。落札 700ml 15件・1L 3件＝中央値なし）
+- build EXIT0・precheck 3,195頁 全OK・heading-lint 0・trust 0

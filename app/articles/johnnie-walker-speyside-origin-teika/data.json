@@ -1,0 +1,108 @@
+{
+  "slug": "johnnie-walker-speyside-origin-teika",
+  "official": {
+    "pr": "https://kyodonewsprwire.jp/release/201907028239",
+    "ki": "https://www.kirinholdings.com/jp/newsroom/release/2021/1014_01.html",
+    "checked_at": "2026-12-27"
+  },
+  "yahoo": {
+    "queries": [
+      "ジョニーウォーカー スペイサイドオリジン",
+      "ジョニーウォーカー ブラックラベル オリジン"
+    ],
+    "fetched_at": "2026-12-27",
+    "raw_n": 66,
+    "sold": [
+      {
+        "label": "700ml",
+        "price": 4838,
+        "end": "2026-12-26"
+      },
+      {
+        "label": "700ml",
+        "price": 4401,
+        "end": "2026-11-30"
+      },
+      {
+        "label": "700ml",
+        "price": 4838,
+        "end": "2026-11-28"
+      },
+      {
+        "label": "700ml（箱付き）",
+        "price": 2999,
+        "end": "2026-11-10"
+      },
+      {
+        "label": "700ml",
+        "price": 4840,
+        "end": "2026-11-01"
+      },
+      {
+        "label": "700ml（箱あり）",
+        "price": 6600,
+        "end": "2026-10-11"
+      },
+      {
+        "label": "700ml",
+        "price": 4620,
+        "end": "2026-10-04"
+      },
+      {
+        "label": "700ml",
+        "price": 4070,
+        "end": "2026-09-16"
+      },
+      {
+        "label": "700ml",
+        "price": 4400,
+        "end": "2026-09-13"
+      },
+      {
+        "label": "700ml",
+        "price": 3891,
+        "end": "2026-09-13"
+      },
+      {
+        "label": "700ml",
+        "price": 6105,
+        "end": "2026-08-23"
+      },
+      {
+        "label": "700ml",
+        "price": 6158,
+        "end": "2026-08-14"
+      },
+      {
+        "label": "700ml",
+        "price": 4070,
+        "end": "2026-08-05"
+      },
+      {
+        "label": "700ml（箱あり）",
+        "price": 4910,
+        "end": "2026-08-02"
+      },
+      {
+        "label": "700ml",
+        "price": 4838,
+        "end": "2026-07-15"
+      },
+      {
+        "label": "1,000ml",
+        "price": 6325,
+        "end": "2026-11-24"
+      },
+      {
+        "label": "1,000ml",
+        "price": 7686,
+        "end": "2026-09-01"
+      },
+      {
+        "label": "1,000ml（箱付き）",
+        "price": 8250,
+        "end": "2026-07-27"
+      }
+    ]
+  }
+}
