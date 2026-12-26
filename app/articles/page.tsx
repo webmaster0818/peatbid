@@ -303,6 +303,8 @@ export default function ArticlesIndexPage() {
               { name: "十年明", slug: "junenmyo-teika" },
               { name: "尾張", slug: "owari-whisky-teika" },
               { name: "KOBE WHISKY", slug: "kobe-whisky-teika" },
+              { name: "松井 ピーテッド", slug: "matsui-peated-teika" },
+              { name: "マツイウイスキー 山陰", slug: "sanin-whisky-teika" },
               { name: "倉吉 シングルモルト", slug: "kurayoshi-single-malt-teika" },
               { name: "ワイルドフォックス ハイボール", slug: "wild-fox-highball-teika" },
               { name: "ルーレット", slug: "roulette-whisky-teika" },

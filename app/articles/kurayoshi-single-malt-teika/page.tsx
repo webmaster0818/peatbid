@@ -227,6 +227,7 @@ export default function KurayoshiSingleMaltTeikaPage() {
               <li><Link href="/articles/owari-whisky-teika/" className={linkCls}>尾張ウイスキーの値段</Link></li>
               <li><Link href="/articles/kamiji-whisky-teika/" className={linkCls}>神路 ウイスキーの値段</Link></li>
               <li><Link href="/articles/whisky-kaitori-souba/" className={linkCls}>ウイスキーの買取相場一覧</Link></li>
+              <li><Link href="/articles/matsui-peated-teika/" className={linkCls}>松井 ピーテッドの定価</Link></li>
             </ul>
           </div>
         </article>

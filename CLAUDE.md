@@ -1488,3 +1488,7 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 夜の8本：価格・度数・容量・発売元を出典で照合し一致。直したのは2本＝kurayoshi（2027年の干支は 2026/10/23 に発表済み＝ピュアモルト 未帯 4,400円と大山ミズナラカスク 2,200円の2種で、シングルモルトは無い。前の回の「毎年秋にシングルモルトの表を足す」は不要）・kobe-whisky（シングルバーボンカスクは直売所と公式オンラインショップ限定）。
 - HOLD の残り8本：harrison-ford・kameda・nikka-limited-2025・isle-of-raasay・iwai-wine-cask・nagahama-inazuma・ancnoc-12・yabu（12/26 の dry-run でも HOLD）。malt-duo は解消（次の週次で更新される）。
 - build（heap8192・go ファイル後 共有ロック 09:32〜09:36）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,191）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 90696a3f5・deploy 3fb0e890eb6 → 10:07 本番確認（push から30分・空コミットなし）。Indexing 1本（white-horse）200。
+
+## 2026-12-27 深夜02時の回：/articles/ に2ページ追加（queue）
+- matsui-peated-teika・sanin-whisky-teika（どちらも松井酒造公式の希望小売価格・手書き＝週次再生成の対象外）。リンク元は kurayoshi-single-malt-teika・japanese-whisky-kaitori。落札は各5件＝中央値なし
+- 月光川・許田は「触らない語」のため未公開（下書き＝kw-expansion/peatbid/drafts-20261227/）

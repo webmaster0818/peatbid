@@ -1,0 +1,44 @@
+{
+  "slug": "matsui-peated-teika",
+  "official": {
+    "pe": "https://matsuiwhisky.com/item/matsui-peated/",
+    "sa": "https://matsuiwhisky.com/item/matsui-sakura/",
+    "mi": "https://matsuiwhisky.com/item/matsui-mizunara/",
+    "checked_at": "2026-12-27"
+  },
+  "yahoo": {
+    "queries": [
+      "松井 ピーテッド",
+      "松井 シングルモルト ピーテッド"
+    ],
+    "fetched_at": "2026-12-27",
+    "raw_n": 12,
+    "sold": [
+      {
+        "label": "ピーテッド（題名に48%の記載）",
+        "price": 3000,
+        "end": "2026-12-10"
+      },
+      {
+        "label": "ピーテッド",
+        "price": 3000,
+        "end": "2026-08-01"
+      },
+      {
+        "label": "サクラカスク 43%（箱付き）",
+        "price": 4400,
+        "end": "2026-07-20"
+      },
+      {
+        "label": "ミズナラカスク 43%",
+        "price": 2000,
+        "end": "2026-12-26"
+      },
+      {
+        "label": "ミズナラカスク 43%",
+        "price": 1332,
+        "end": "2026-07-14"
+      }
+    ]
+  }
+}

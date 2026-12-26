@@ -1,0 +1,43 @@
+{
+  "slug": "sanin-whisky-teika",
+  "official": {
+    "sa": "https://matsuiwhisky.com/item/sanin/",
+    "bb": "https://matsuiwhisky.com/item/sanin-bourbon/",
+    "hb": "https://matsuiwhisky.com/item/highball-sanin/",
+    "checked_at": "2026-12-27"
+  },
+  "yahoo": {
+    "queries": [
+      "マツイウイスキー 山陰"
+    ],
+    "fetched_at": "2026-12-27",
+    "raw_n": 9,
+    "sold": [
+      {
+        "label": "山陰 700ml（タグ付き・箱なし）",
+        "price": 760,
+        "end": "2026-11-07"
+      },
+      {
+        "label": "山陰 700ml",
+        "price": 682,
+        "end": "2026-09-27"
+      },
+      {
+        "label": "山陰 700ml",
+        "price": 550,
+        "end": "2026-08-28"
+      },
+      {
+        "label": "山陰 700ml（箱なし）",
+        "price": 500,
+        "end": "2026-11-07"
+      },
+      {
+        "label": "山陰 700ml（タグ付き）",
+        "price": 500,
+        "end": "2026-09-19"
+      }
+    ]
+  }
+}
