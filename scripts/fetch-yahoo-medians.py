@@ -216,7 +216,7 @@ def median_for_query_filtered(base_query: str, flt: dict, keep_titles: bool = Fa
     pages_fetched = 0
     for page in range(1, MAX_PAGES + 1):
         b = 1 + (page - 1) * 50
-        url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={urllib.parse.quote(query)}&b={b}&n=50"
+        url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={urllib.parse.quote(query)}&b={b}"  # n= は robots.txt の拒否指定なので付けない（既定50件・2026-12-28）
         try:
             html = fetch(url)
         except Exception as e:
@@ -265,7 +265,7 @@ def median_for_query(base_query: str) -> dict:
     for page in range(1, MAX_PAGES + 1):
         b = 1 + (page - 1) * 50
         q = urllib.parse.quote(query)
-        url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}&b={b}&n=50"
+        url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}&b={b}"  # n= は robots.txt の拒否指定なので付けない（既定50件・2026-12-28）
         try:
             html = fetch(url)
         except Exception as e:

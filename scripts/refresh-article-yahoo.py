@@ -74,7 +74,7 @@ class Fetcher:
             raise Stop(self.stopped)
         seen = {}
         for p in range(self.pages.get(q, MAX_PAGES)):
-            url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={urllib.parse.quote(q)}&b={1 + p * 50}&n=50"
+            url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={urllib.parse.quote(q)}&b={1 + p * 50}"  # n= は robots.txt の拒否指定なので付けない（既定50件・2026-12-28）
             r = subprocess.run(["curl", "-s", "-L", "--max-time", "30", "-w", "\n%{http_code}", url],
                                capture_output=True, text=True, errors="replace").stdout
             self.requests += 1
