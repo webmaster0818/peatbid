@@ -1503,3 +1503,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - `refresh-article-yahoo.py`：JUNK_RE の「ミニ」が「ジェミニ」に当たっていたのを修正。
 - 夜の4本（松井 ピーテッド・山陰・スペイサイドオリジン・長濱 梅酒）：価格・度数・容量・発売元は公式とすべて一致。直したのは2本＝matsui-peated（検索語が足りずミズナラカスク 4,200円・4,950円の2件が漏れており「5件とも定価を下回った」が誤り → 7件に訂正・「サクラカスク 5年」6,000円は本文に別記）・speyside-origin（リリースの表記に合わせて「ハイランド／ローランド・オリジン」）。
 - HOLD の残り6本：nikka-limited-2025（12/7・19→20件で中央値が出る側。nikka.com は 403）・isle-of-raasay・iwai-wine-cask（12/8）・nagahama-inazuma（12/9）・ancnoc-12（12/10）・yabu。
+- build（heap8192・go ファイル後 共有ロック 09:40〜09:44）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 5fa697898・3bb70ed7d／deploy c7423c78ef8 → 10:07 本番確認（push から22分・空コミットなし）。Indexing 1本（kameda）送信。
