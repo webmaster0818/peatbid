@@ -1,11 +1,11 @@
 {
   "slug": "hibiki-21",
   "label": "響21年",
-  "fetched_at": "2026-12-18T09:00:20",
+  "fetched_at": "2026-12-25T09:00:20",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%9F%BF21%E5%B9%B4",
-  "avg": 81590,
+  "avg": 82003,
   "max": 887700,
   "min": null,
-  "count": 1303,
+  "count": 1314,
   "ok": true
 }

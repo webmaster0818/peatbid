@@ -37,7 +37,7 @@ export default function Hibiki30AuctionSuiiPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">響30年のオークション相場推移</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-21 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-28 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
 
           <MarketPriceCard data={priceData as Parameters<typeof MarketPriceCard>[0]["data"]} />
 
@@ -65,34 +65,34 @@ export default function Hibiki30AuctionSuiiPage() {
 
           <div className="bg-cream/40 border-l-4 border-amber rounded-r-xl p-4 my-6 not-prose">
             <p className="text-xs text-amber-dark font-bold tracking-wider mb-1">この銘柄の市場データ</p>
-            <p className="text-sm text-ink leading-relaxed">直近180日のYahoo!オークションでは響30年の落札が約172件確認でき、落札額の中央値は535,125円でした。取引が活発で、換金しやすい銘柄で、本記事の査定目安はこの実勢中央値を基準に算出しています。</p>
+            <p className="text-sm text-ink leading-relaxed">直近180日のYahoo!オークションでは響30年の落札が約176件確認でき、落札額の中央値は535,125円でした。取引が活発で、換金しやすい銘柄で、本記事の査定目安はこの実勢中央値を基準に算出しています。</p>
           </div>
 
           <div className="bg-white border border-warm-border rounded-xl p-5 my-6 not-prose">
             <p className="text-sm font-bold text-ink mb-3">響30年の買取相場 直近12週の推移（ヤフオク落札中央値・毎週更新）</p>
             <svg viewBox="0 0 640 210" role="img" aria-label="響30年のヤフオク落札中央値の週次推移グラフ" className="w-full h-auto">
-              <line x1="66" y1="38.9" x2="622" y2="38.9" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="42.4" fontSize="10" fill="#807565" textAnchor="end">536,800</text>
-              <line x1="66" y1="97.0" x2="622" y2="97.0" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="100.5" fontSize="10" fill="#807565" textAnchor="end">533,450</text>
+              <line x1="66" y1="38.9" x2="622" y2="38.9" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="42.4" fontSize="10" fill="#807565" textAnchor="end">536,525</text>
+              <line x1="66" y1="97.0" x2="622" y2="97.0" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="100.5" fontSize="10" fill="#807565" textAnchor="end">533,312</text>
               <line x1="66" y1="155.1" x2="622" y2="155.1" stroke="#E5DCC4" strokeDasharray="3 3" strokeWidth="1" /><text x="60" y="158.6" fontSize="10" fill="#807565" textAnchor="end">530,099</text>
-              <polyline points="66.0,38.9 116.5,68.0 167.1,96.1 217.6,87.5 268.2,43.7 318.7,155.1 369.3,43.7 419.8,87.5 470.4,68.0 520.9,68.0 571.5,43.7 622.0,68.0" fill="none" stroke="#C9923D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-              <circle cx="66.0" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-05: 536,800円（サンプル n=116件）</title></circle>
-              <circle cx="116.5" cy="68.0" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-12: 535,125円（サンプル n=124件）</title></circle>
-              <circle cx="167.1" cy="96.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-19: 533,500円（サンプル n=132件）</title></circle>
-              <circle cx="217.6" cy="87.5" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-26: 534,000円（サンプル n=130件）</title></circle>
-              <circle cx="268.2" cy="43.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-02: 536,525円（サンプル n=128件）</title></circle>
-              <circle cx="318.7" cy="155.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-09: 530,099円（サンプル n=152件）</title></circle>
-              <circle cx="369.3" cy="43.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-16: 536,525円（サンプル n=140件）</title></circle>
-              <circle cx="419.8" cy="87.5" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-23: 534,000円（サンプル n=142件）</title></circle>
-              <circle cx="470.4" cy="68.0" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-30: 535,125円（サンプル n=148件）</title></circle>
-              <circle cx="520.9" cy="68.0" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-07: 535,125円（サンプル n=160件）</title></circle>
-              <circle cx="571.5" cy="43.7" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-14: 536,525円（サンプル n=160件）</title></circle>
-              <circle cx="622.0" cy="68.0" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-21: 535,125円（サンプル n=172件）</title></circle>
-              <text x="618.0" y="58.0" fontSize="11" fontWeight="bold" fill="#8A5A18" textAnchor="end">535,125円</text>
-              <text x="66.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">10/5</text>
-              <text x="318.7" y="198" fontSize="10" fill="#807565" textAnchor="middle">11/9</text>
-              <text x="622.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">12/21</text>
+              <polyline points="66.0,64.2 116.5,93.6 167.1,84.6 217.6,38.9 268.2,155.1 318.7,38.9 369.3,84.6 419.8,64.2 470.4,64.2 520.9,38.9 571.5,64.2 622.0,64.2" fill="none" stroke="#C9923D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="66.0" cy="64.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-12: 535,125円（サンプル n=124件）</title></circle>
+              <circle cx="116.5" cy="93.6" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-19: 533,500円（サンプル n=132件）</title></circle>
+              <circle cx="167.1" cy="84.6" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-10-26: 534,000円（サンプル n=130件）</title></circle>
+              <circle cx="217.6" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-02: 536,525円（サンプル n=128件）</title></circle>
+              <circle cx="268.2" cy="155.1" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-09: 530,099円（サンプル n=152件）</title></circle>
+              <circle cx="318.7" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-16: 536,525円（サンプル n=140件）</title></circle>
+              <circle cx="369.3" cy="84.6" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-23: 534,000円（サンプル n=142件）</title></circle>
+              <circle cx="419.8" cy="64.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-11-30: 535,125円（サンプル n=148件）</title></circle>
+              <circle cx="470.4" cy="64.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-07: 535,125円（サンプル n=160件）</title></circle>
+              <circle cx="520.9" cy="38.9" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-14: 536,525円（サンプル n=160件）</title></circle>
+              <circle cx="571.5" cy="64.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-21: 535,125円（サンプル n=172件）</title></circle>
+              <circle cx="622.0" cy="64.2" r="3.5" fill="#C9923D" stroke="#fff" strokeWidth="1.5"><title>2026-12-28: 535,125円（サンプル n=176件）</title></circle>
+              <text x="618.0" y="54.2" fontSize="11" fontWeight="bold" fill="#8A5A18" textAnchor="end">535,125円</text>
+              <text x="66.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">10/12</text>
+              <text x="318.7" y="198" fontSize="10" fill="#807565" textAnchor="middle">11/16</text>
+              <text x="622.0" y="198" fontSize="10" fill="#807565" textAnchor="middle">12/28</text>
             </svg>
-            <p className="text-[11px] text-warm-gray leading-relaxed mt-2">期間 2026-10-05〜2026-12-21（週次12点・各点のサンプル数 n=116〜172件）。出典: ヤフオク実落札データの週次中央値（過去180日・IQR外れ値除去）・毎週月曜に更新。買取額を保証するものではありません。</p>
+            <p className="text-[11px] text-warm-gray leading-relaxed mt-2">期間 2026-10-12〜2026-12-28（週次12点・各点のサンプル数 n=124〜176件）。出典: ヤフオク実落札データの週次中央値（過去180日・IQR外れ値除去）・毎週月曜に更新。買取額を保証するものではありません。</p>
           </div>
 
 
@@ -102,10 +102,10 @@ export default function Hibiki30AuctionSuiiPage() {
           </div>
 
           <h2 id="section-0">1. 響30年の市場ポジションとデータ分析</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p><strong>響30年</strong>はジャパニーズウイスキー（サントリー）の30年熟成、度数43%、希少度は超希少に分類される銘柄です。</p><p>直近180日の実勢中央値は<strong>535,125円</strong>（流通サンプル172件、当サイトの集計）。価格帯としては<strong>超高額帯（1本数十万円規模）</strong>にあたり、真贋・状態の評価が特に厳しい価格帯で、専門知識を持つ業者ほど適正に評価する傾向があります。</p><p>流通量は<strong>潤沢</strong>の水準です。流通量が多く相場が安定しているため、付属品・状態の差が査定額に直接影響します。</p><p>ジャパニーズウイスキーは世界的な評価の高まりにより需要が強く、特に終売・長期熟成の銘柄は中長期で価格が上昇しやすい傾向があります。一方で、短期的には為替やオークションの結果により変動するため、売却の時期の判断が重要です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p><strong>響30年</strong>はジャパニーズウイスキー（サントリー）の30年熟成、度数43%、希少度は超希少に分類される銘柄です。</p><p>直近180日の実勢中央値は<strong>535,125円</strong>（流通サンプル176件、当サイトの集計）。価格帯としては<strong>超高額帯（1本数十万円規模）</strong>にあたり、真贋・状態の評価が特に厳しい価格帯で、専門知識を持つ業者ほど適正に評価する傾向があります。</p><p>流通量は<strong>潤沢</strong>の水準です。流通量が多く相場が安定しているため、付属品・状態の差が査定額に直接影響します。</p><p>ジャパニーズウイスキーは世界的な評価の高まりにより需要が強く、特に終売・長期熟成の銘柄は中長期で価格が上昇しやすい傾向があります。一方で、短期的には為替やオークションの結果により変動するため、売却の時期の判断が重要です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
 
           <h2 id="section-1">2. 週次の落札中央値の推移</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p>PeatBid がヤフオク落札中央値の週次集計を始めた 2026-05-25 の響30年は <strong>549,503円</strong>（n=72件）、最新の 2026-12-21 は <strong>535,125円</strong>（n=172件）で、この間の変化は <strong>-2.6%</strong> です。</p><p>集計した31週のうち、最も高い週は <strong>550,000円</strong>（2026-06-01）、最も低い週は <strong>530,099円</strong>（2026-11-09）です。</p><p>各週の値は過去180日分の落札結果の集計のため、週ごとの変化は緩やかに表れます。集計期間が31週分のため、数年単位の値動きについては、このデータからは判断できません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p>PeatBid がヤフオク落札中央値の週次集計を始めた 2026-05-25 の響30年は <strong>549,503円</strong>（n=72件）、最新の 2026-12-28 は <strong>535,125円</strong>（n=176件）で、この間の変化は <strong>-2.6%</strong> です。</p><p>集計した32週のうち、最も高い週は <strong>550,000円</strong>（2026-06-01）、最も低い週は <strong>530,099円</strong>（2026-11-09）です。</p><p>各週の値は過去180日分の落札結果の集計のため、週ごとの変化は緩やかに表れます。集計期間が32週分のため、数年単位の値動きについては、このデータからは判断できません。</p>` }} />
 
           <h2 id="section-2">3. 落札中央値の集計方法</h2>
           <div dangerouslySetInnerHTML={{ __html: `<p>集計の手順は、以下のとおりです（<a href="/methodology/">算出方法</a>）。</p><ol><li>銘柄ごとに定めた検索語で、700mlボトルの落札結果を取得します</li><li>第1・第3四分位から四分位範囲の1.5倍を超えて離れた値を、外れ値として除外します</li><li>残った落札価格の中央値と件数を算出します</li><li>件数が20件未満の場合は、データ不足として中央値を掲載しません</li></ol>` }} />
@@ -157,7 +157,7 @@ export default function Hibiki30AuctionSuiiPage() {
             <Link href="/articles/hibiki-nisemono-mikata/" className="block bg-white border border-burgundy/30 rounded-xl p-4 hover:shadow-md transition-shadow"><span className="text-xs text-burgundy font-bold">真贋の確認</span><p className="text-sm font-bold mt-1">響（全種）の偽物の見分け方</p></Link>
           </div>
 
-          <p className="text-xs text-warm-gray mt-8">※本記事の市場相場は Yahoo Auctions 過去180日落札データの中央値（取得日 2026-12-21）です。業者の買取査定額は各社の在庫状況・キャンペーンにより変動するため、最新の査定額は各業者のページでご確認ください。PRリンクを含みます。</p>
+          <p className="text-xs text-warm-gray mt-8">※本記事の市場相場は Yahoo Auctions 過去180日落札データの中央値（取得日 2026-12-28）です。業者の買取査定額は各社の在庫状況・キャンペーンにより変動するため、最新の査定額は各業者のページでご確認ください。PRリンクを含みます。</p>
         </article>
       </div>
     </>

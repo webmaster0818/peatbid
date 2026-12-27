@@ -1,11 +1,11 @@
 {
   "slug": "hibiki-17",
   "label": "響17年",
-  "fetched_at": "2026-12-18T09:00:18",
+  "fetched_at": "2026-12-25T09:00:17",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%9F%BF17%E5%B9%B4",
-  "avg": 42356,
+  "avg": 42066,
   "max": 619999,
   "min": null,
-  "count": 1054,
+  "count": 1071,
   "ok": true
 }

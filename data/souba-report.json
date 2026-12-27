@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "base_date": "2026-05-25",
-  "weeks": 25,
+  "weeks": 26,
   "n_brands": 36,
   "excluded": {
     "data_quality": [
@@ -157,11 +157,16 @@
         "date": "2026-12-21",
         "value": 100.13,
         "n": 36
+      },
+      {
+        "date": "2026-12-28",
+        "value": 99.17,
+        "n": 36
       }
     ],
-    "latest": 100.13,
-    "change_1w_pct": 0.2,
-    "change_4w_pct": -1.58
+    "latest": 99.17,
+    "change_1w_pct": -0.96,
+    "change_4w_pct": -1.52
   },
   "categories": {
     "japanese-whisky": {
@@ -292,10 +297,15 @@
           "date": "2026-12-21",
           "value": 98.81,
           "n": 22
+        },
+        {
+          "date": "2026-12-28",
+          "value": 97.68,
+          "n": 22
         }
       ],
-      "latest": 98.81,
-      "change_1w_pct": 0.86
+      "latest": 97.68,
+      "change_1w_pct": -1.14
     },
     "scotch-whisky": {
       "label": "スコッチ",
@@ -425,115 +435,120 @@
           "date": "2026-12-21",
           "value": 102.2,
           "n": 14
+        },
+        {
+          "date": "2026-12-28",
+          "value": 101.5,
+          "n": 14
         }
       ],
-      "latest": 102.2,
-      "change_1w_pct": -0.79
+      "latest": 101.5,
+      "change_1w_pct": -0.68
     }
   },
   "movers": {
     "up": [
       {
-        "slug": "mars-komagatake",
-        "name": "マルス駒ヶ岳",
+        "slug": "yoichi-20",
+        "name": "余市20年",
         "category": "japanese-whisky",
-        "median": 8441,
-        "prev_median": 7349,
-        "diff_jpy": 1092,
-        "change_pct": 14.86,
-        "sample_n": 284
+        "median": 250000,
+        "prev_median": 242000,
+        "diff_jpy": 8000,
+        "change_pct": 3.31,
+        "sample_n": 62
       },
       {
-        "slug": "bowmore-25",
-        "name": "ボウモア25年",
+        "slug": "glenfarclas-25",
+        "name": "グレンファークラス25年",
         "category": "scotch-whisky",
-        "median": 58307,
-        "prev_median": 55660,
-        "diff_jpy": 2647,
-        "change_pct": 4.76,
-        "sample_n": 44
+        "median": 21625,
+        "prev_median": 21000,
+        "diff_jpy": 625,
+        "change_pct": 2.98,
+        "sample_n": 72
       },
       {
-        "slug": "karuizawa-12",
-        "name": "軽井沢12年",
-        "category": "japanese-whisky",
-        "median": 79800,
-        "prev_median": 76998,
-        "diff_jpy": 2802,
-        "change_pct": 3.64,
-        "sample_n": 114
+        "slug": "macallan-30",
+        "name": "マッカラン30年",
+        "category": "scotch-whisky",
+        "median": 371550,
+        "prev_median": 366725,
+        "diff_jpy": 4825,
+        "change_pct": 1.32,
+        "sample_n": 68
       },
       {
-        "slug": "yoichi-10",
-        "name": "余市10年",
-        "category": "japanese-whisky",
-        "median": 25436,
-        "prev_median": 25000,
-        "diff_jpy": 436,
-        "change_pct": 1.74,
-        "sample_n": 244
+        "slug": "macallan-18",
+        "name": "マッカラン18年",
+        "category": "scotch-whisky",
+        "median": 49800,
+        "prev_median": 49280,
+        "diff_jpy": 520,
+        "change_pct": 1.06,
+        "sample_n": 218
       },
       {
         "slug": "taketsuru-25",
         "name": "竹鶴25年",
         "category": "japanese-whisky",
-        "median": 196650,
-        "prev_median": 194450,
-        "diff_jpy": 2200,
-        "change_pct": 1.13,
-        "sample_n": 56
+        "median": 198000,
+        "prev_median": 196650,
+        "diff_jpy": 1350,
+        "change_pct": 0.69,
+        "sample_n": 58
       }
     ],
     "down": [
       {
-        "slug": "macallan-12",
-        "name": "マッカラン12年",
-        "category": "scotch-whisky",
-        "median": 7975,
-        "prev_median": 9823,
-        "diff_jpy": -1848,
-        "change_pct": -18.81,
-        "sample_n": 238
-      },
-      {
-        "slug": "yoichi-20",
-        "name": "余市20年",
+        "slug": "mars-komagatake",
+        "name": "マルス駒ヶ岳",
         "category": "japanese-whisky",
-        "median": 242000,
-        "prev_median": 246000,
-        "diff_jpy": -4000,
-        "change_pct": -1.63,
-        "sample_n": 66
+        "median": 7698,
+        "prev_median": 8441,
+        "diff_jpy": -743,
+        "change_pct": -8.8,
+        "sample_n": 282
       },
       {
-        "slug": "miyagikyo-12",
-        "name": "宮城峡12年",
+        "slug": "yoichi-10",
+        "name": "余市10年",
         "category": "japanese-whisky",
-        "median": 35200,
-        "prev_median": 35599,
-        "diff_jpy": -399,
-        "change_pct": -1.12,
-        "sample_n": 30
+        "median": 23650,
+        "prev_median": 25436,
+        "diff_jpy": -1786,
+        "change_pct": -7.02,
+        "sample_n": 250
       },
       {
-        "slug": "ardbeg-uigeadail",
-        "name": "アードベッグ ウーガダール",
+        "slug": "bowmore-25",
+        "name": "ボウモア25年",
         "category": "scotch-whisky",
-        "median": 7700,
-        "prev_median": 7750,
-        "diff_jpy": -50,
-        "change_pct": -0.65,
-        "sample_n": 102
+        "median": 55005,
+        "prev_median": 58307,
+        "diff_jpy": -3302,
+        "change_pct": -5.66,
+        "sample_n": 40
+      },
+      {
+        "slug": "macallan-25",
+        "name": "マッカラン25年",
+        "category": "scotch-whisky",
+        "median": 190000,
+        "prev_median": 199999,
+        "diff_jpy": -9999,
+        "change_pct": -5.0,
+        "sample_n": 214
       },
       {
         "slug": "hibiki-nv",
         "name": "響ジャパニーズハーモニー",
         "category": "japanese-whisky",
-        "median": 10946,
-        "prev_median": 11013,
-        "diff_jpy": -67,
-        "change_pct": -0.61,
-        "sample_n": 280
+        "median": 10500,
+        "prev_median": 10946,
+        "diff_jpy": -446,
+        "change_pct": -4.07,
+        "sample_n": 274
       }
     ]
   },

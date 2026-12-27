@@ -1,11 +1,11 @@
 {
   "slug": "hakushu-25",
   "label": "白州25年",
-  "fetched_at": "2026-12-18T09:00:34",
+  "fetched_at": "2026-12-25T09:00:34",
   "source_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E7%99%BD%E5%B7%9E25%E5%B9%B4",
-  "avg": 159357,
+  "avg": 165731,
   "max": 1901000,
   "min": null,
-  "count": 89,
+  "count": 88,
   "ok": true
 }
