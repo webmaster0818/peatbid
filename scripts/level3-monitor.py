@@ -104,7 +104,7 @@ BRANDS = [
     {"slug": "glenmorangie-signet", "label": "グレンモーレンジ シグネット", "query": "グレンモーレンジ シグネット"},
 ]
 
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36"
+UA = "Python-urllib/3"  # ブラウザを装わない（2026-12-27）
 
 # 変動検知の閾値
 PRICE_THRESHOLD_PCT = 5.0
