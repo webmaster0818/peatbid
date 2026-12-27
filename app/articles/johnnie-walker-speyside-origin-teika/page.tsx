@@ -134,8 +134,8 @@ export default function JohnnieWalkerSpeysideOriginTeikaPage() {
               </thead>
               <tbody>
                 <tr><td><strong>スペイサイド・オリジン</strong></td><td>スペイサイド</td><td>軽くてフルーティー。青りんごや果樹園の果物の風味</td></tr>
-                <tr><td>ハイランズ・オリジン</td><td>ハイランド</td><td>豊かな味わい</td></tr>
-                <tr><td>ローランズ・オリジン</td><td>ローランド</td><td>甘い風味</td></tr>
+                <tr><td>ハイランド・オリジン</td><td>ハイランド</td><td>豊かな味わい</td></tr>
+                <tr><td>ローランド・オリジン</td><td>ローランド</td><td>甘い風味</td></tr>
                 <tr><td>アイラ・オリジン</td><td>アイラ島</td><td>スモーキーな余韻</td></tr>
               </tbody>
             </table>

@@ -9,6 +9,7 @@ import data from "./data.json";
 //   2025/5/19 TWSC2025（ニューボーン シェリーカスクフィニッシュ＝ジャパングランプリ・最高金賞。クラウドファンディング製造で一般販売なし）
 //   会社概要（創業2019年・2021年製造開始・新潟市江南区亀田工業団地）はリリース末尾の記載。
 // ⚠️ 公式ネットショップ（kameda-distillery.com）の products.json は 429＝回避せず使っていない。Capricorn 以外の価格は書かない。
+// 2026-12-27 取り直し：検索を6ページに広げて直近180日を全件集計。第3弾 Gemini（2026年）を追加＝公式リリースは確認できず、価格は販売店ページの税込10,978円。第4弾 Sagittarius（2026/11/25 発売・販売店ページ）は落札が少なく表に入れない。
 // ⚠️ 落札額は data.json（ヤフオク落札の実測値）のみ。n<20 は範囲のみ。ニューボーンは各エディション合算の参考値。
 
 type Agg = {
@@ -37,8 +38,9 @@ const range = (a: Agg | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const cap = Y["capricorn"];
 const pis = Y["pisces"];
+const gem = Y["gemini"];
 const nb = Y["newborn200"];
-const fetchedAt = cap?.fetched_at ?? "2026-12-07";
+const fetchedAt = cap?.fetched_at ?? "2026-12-27";
 
 const P_CAP = 10978; // Capricorn 税込（化粧箱入）
 
@@ -47,7 +49,8 @@ const linkCls = "text-amber-dark underline hover:text-burgundy";
 const rows: { key: string; name: string; spec: string; price: string; a: Agg | undefined }[] = [
   { key: "capricorn", name: "Zodiac Sign Series「Capricorn」（No.2）", spec: "700ml・50%", price: `${yenFmt(P_CAP)}（税込）`, a: cap },
   { key: "pisces", name: "Zodiac Sign Series「Pisces」（第1弾）", spec: "700ml・50%（出品タイトルの表記）", price: "リリースに記載なし", a: pis },
-  { key: "newborn200", name: "新潟亀田 ニューボーン（各エディション合算）", spec: "200ml・55%", price: "リリースに記載なし", a: nb },
+  { key: "gemini", name: "Zodiac Sign Series「Gemini」（第3弾）", spec: "700ml・50%", price: `リリース未確認（販売店 ${yenFmt(P_CAP)}・税込）`, a: gem },
+  { key: "newborn200", name: "新潟亀田 ニューボーン（各エディション合算）", spec: "200ml・主に55%", price: "リリースに記載なし", a: nb },
 ];
 
 export const metadata: Metadata = {
@@ -130,6 +133,7 @@ export default function KamedaDistilleryWhiskyPage() {
               <li>新潟亀田蒸溜所は、株式会社新潟小規模蒸溜所が<strong>2021年</strong>にウイスキーの製造を始めた新潟市江南区の蒸溜所です。</li>
               <li>2025年12月22日発売の Zodiac Sign Series 第2弾<strong>「Capricorn」は700ml・50%・{yenFmt(P_CAP)}（税込）</strong>です。</li>
               {cap && <li>ヤフオクでのCapricornの落札額は<strong>{range(cap)}</strong>（{cap.filtered_n}件・中央値は20件未満のため非掲載）です。</li>}
+              {ok(gem) && <li>第3弾「Gemini」の落札中央値は<strong>{yenFmt(gem.median as number)}</strong>（n={gem.filtered_n}件）です。</li>}
               <li>200mlのニューボーン・ニューポットは、WWA2025・TWSC2025で金賞などを受賞しています。</li>
             </ul>
           </div>
@@ -186,6 +190,10 @@ export default function KamedaDistilleryWhiskyPage() {
             ラベルと外箱はイラストレーターの飯田淳氏によるもので、第1弾「Pisces」から続くパッケージは、横に並べると1枚の絵になる構成と説明されています。
             第1弾 Pisces の価格はこのリリースに記載がないため、当ページでは掲載していません。
           </p>
+          <p>
+            シリーズはその後も続いています。第3弾「Gemini（双子座）」と、2026年11月25日発売の「Sagittarius（射手座）」は、どちらも700ml・50%で、販売店のページでは税込10,978円です（{off.checked_at}確認）。
+            この2本は蒸溜所のリリースを確認できていないため、価格は販売店の表示として掲載しています。
+          </p>
 
           <h2 id="awards">3. 受賞した商品（WWA2025・TWSC2025）</h2>
           <p>2025年の2つの品評会で受賞した商品を、各リリースの記載から抜き出しました。いずれも200ml（ライオンエディション2のみ500ml）の商品です。</p>
@@ -237,12 +245,12 @@ export default function KamedaDistilleryWhiskyPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。検索1回あたり最大150件、IQR外れ値除去後。ニューボーンはノンピート・ピーテッド・2年・ワインカスクなど複数のエディションを合算した参考値です。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。
+            ※取得日 {fetchedAt}。検索1回あたり最大300件、IQR外れ値除去後。ニューボーンはノンピート・ピーテッド・2年・ワインカスクなど、度数の異なるものを含む複数のエディションを合算した参考値です。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。
           </p>
           {cap && cap.min && cap.max && (
             <p>
               Capricornの落札額は、下限（{yenFmt(cap.min)}）が発売時の税込価格（{yenFmt(P_CAP)}）の約{Math.round((cap.min / P_CAP) * 100)}%、上限（{yenFmt(cap.max)}）が約{Math.round((cap.max / P_CAP) * 100)}%でした。
-              発売から1年未満で件数も少ないため、相場はまだ定まっていないと考えられます。売却を検討する場合は、複数の業者の査定額も比べてください。
+              件数が20件に満たないため、相場の目安としては幅をもって見てください。売却を検討する場合は、複数の業者の査定額も比べてください。
               国産クラフトウイスキー全体の相場は<Link href="/articles/japanese-whisky-kaitori/" className={linkCls}>ジャパニーズウイスキーの買取相場</Link>にまとめています。
             </p>
           )}
@@ -264,6 +272,7 @@ export default function KamedaDistilleryWhiskyPage() {
             <li>株式会社新潟小規模蒸溜所「<a href={off.capricorn_2025_1222} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所 Zodiac Sign Series第2弾「Capricorn」を12月22日に全国発売</a>」（2025年12月22日・PR TIMES・{off.checked_at}確認）</li>
             <li>同「<a href={off.wwa_2025_0225} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所「ワールド ウイスキー アワード 2025」2年連続で出品全商品入賞</a>」（2025年2月25日・PR TIMES・{off.checked_at}確認）</li>
             <li>同「<a href={off.twsc_2025_0519} className={linkCls} rel="noopener" target="_blank">アジア最大級の酒類品評会『TWSC 2025』にて新潟亀田ニューボーン「シェリーカスクフィニッシュ」がジャパングランプリと最高金賞をダブル受賞！</a>」（2025年5月19日・PR TIMES・{off.checked_at}確認）</li>
+            <li>販売店の商品ページ：銘酒館倉松「<a href={off.shop_gemini} className={linkCls} rel="noopener" target="_blank">Gemini</a>」、三代目 酒やしもだいら「<a href={off.shop_sagittarius} className={linkCls} rel="noopener" target="_blank">Sagittarius</a>」（{off.checked_at}確認）</li>
             <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{cap?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 

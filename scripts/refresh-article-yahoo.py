@@ -38,8 +38,8 @@ MIN_SAMPLE, MAX_PAGES, WAIT = 20, 3, 2.0
 KNOWN = {"label", "query", "fetched_at", "end_date_from", "end_date_to", "raw_n", "title_filtered_n", "filtered_n",
          "median", "q1", "q3", "min", "max", "insufficient", "regex"}
 JUNK_RE = re.compile(
-    r"空[瓶箱]|空き[瓶箱]|空ボトル|箱のみ|ボトルなし|冊子のみ|小冊子|\d\s*枚|ミニ|miniature|検[:：]|検索|好きの方"
-    r"|セット|まとめ|[2-9２-９]\s*本(?!物)|[×x]\s*\d")          # fetch-yahoo-medians.py と同じ
+    r"空[瓶箱]|空き[瓶箱]|空ボトル|箱のみ|ボトルなし|冊子のみ|小冊子|\d\s*枚|(?<!ジェ)ミニ|miniature|検[:：]|検索|好きの方"
+    r"|セット|まとめ|[2-9２-９]\s*本(?!物)|[×x]\s*\d")          # fetch-yahoo-medians.py と同じ（ジェミニ＝Gemini は除外しない）
 ML_RE = re.compile(r"(\d+)\s*(?:ml|ｍｌ|mL|ML)")
 NUM_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:,\d{3})+|\d{3,7})(?![\d,]|\.\d)")
 
