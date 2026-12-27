@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "どのような賞を受賞していますか？",
-    a: "発表資料によると、ワールド・ウイスキー・アワード（WWA）では2022年の初出品以来4年連続で入賞し、2023年に「World Best」を受賞しています。東京ウイスキー＆スピリッツコンペティション（TWSC）2025では、ニューボーン「シェリーカスクフィニッシュ」がジャパングランプリと最高金賞を受賞しました。",
+    a: "発表資料によると、ワールド・ウイスキー・アワード（WWA）では2022年の初出品以来5年連続で入賞し、2023年と2026年に世界最高賞（World's Best）を受賞しています。2026年の受賞商品は「ニューポット ピーテッド 2026エディション」です。東京ウイスキー＆スピリッツコンペティション（TWSC）2025では、ニューボーン「シェリーカスクフィニッシュ」がジャパングランプリと最高金賞を受賞しました。",
   },
   {
     q: "ヤフオクではいくらで落札されていますか？",
@@ -102,7 +102,7 @@ function FaqSchema() {
 const tocItems = [
   { id: "about", label: "1. 新潟亀田蒸溜所の概要" },
   { id: "capricorn", label: "2. Zodiac Sign Series「Capricorn」の価格" },
-  { id: "awards", label: "3. 受賞した商品（WWA2025・TWSC2025）" },
+  { id: "awards", label: "3. 受賞した商品（WWA2026・WWA2025・TWSC2025）" },
   { id: "souba", label: "4. ヤフオクの落札額" },
   { id: "faq", label: "5. よくある質問" },
   { id: "sources", label: "6. 出典・集計方法" },
@@ -134,7 +134,7 @@ export default function KamedaDistilleryWhiskyPage() {
               <li>2025年12月22日発売の Zodiac Sign Series 第2弾<strong>「Capricorn」は700ml・50%・{yenFmt(P_CAP)}（税込）</strong>です。</li>
               {cap && <li>ヤフオクでのCapricornの落札額は<strong>{range(cap)}</strong>（{cap.filtered_n}件・中央値は20件未満のため非掲載）です。</li>}
               {ok(gem) && <li>第3弾「Gemini」の落札中央値は<strong>{yenFmt(gem.median as number)}</strong>（n={gem.filtered_n}件）です。</li>}
-              <li>200mlのニューボーン・ニューポットは、WWA2025・TWSC2025で金賞などを受賞しています。</li>
+              <li>200mlのニューボーン・ニューポットは、WWA2025・TWSC2025で金賞などを受賞しています。2026年のWWAでは「ニューポット ピーテッド 2026エディション」が<strong>世界最高賞</strong>に選ばれました。</li>
             </ul>
           </div>
 
@@ -195,14 +195,18 @@ export default function KamedaDistilleryWhiskyPage() {
             この2本は蒸溜所のリリースを確認できていないため、価格は販売店の表示として掲載しています。
           </p>
 
-          <h2 id="awards">3. 受賞した商品（WWA2025・TWSC2025）</h2>
-          <p>2025年の2つの品評会で受賞した商品を、各リリースの記載から抜き出しました。いずれも200ml（ライオンエディション2のみ500ml）の商品です。</p>
+          <h2 id="awards">3. 受賞した商品（WWA2026・WWA2025・TWSC2025）</h2>
+          <p>2025年と2026年の品評会で受賞した商品を、各リリースの記載から抜き出しました。いずれも200ml（ライオンエディション2のみ500ml）の商品です。</p>
           <div className="table-wrapper">
             <table>
               <thead>
                 <tr><th>品評会</th><th>商品</th><th>度数</th><th>結果</th></tr>
               </thead>
               <tbody>
+                <tr><td>WWA2026</td><td>ニューポット ピーテッド2026エディション</td><td>60%</td><td>世界最高賞・国内最高賞・部門最高賞・金賞</td></tr>
+                <tr><td>WWA2026</td><td>カスクストレングス シェリーブランデー</td><td>58%</td><td>国内最高賞・部門最高賞・金賞</td></tr>
+                <tr><td>WWA2026</td><td>スイート＆ピーテッド</td><td>55%</td><td>国内最高賞・部門最高賞・金賞</td></tr>
+                <tr><td>WWA2026</td><td>カスクストレングス シェリーカスクフィニッシュ</td><td>58%</td><td>銀賞</td></tr>
                 <tr><td>WWA2025</td><td>ニューボーン Sweet &amp; Peated</td><td>55%</td><td>金賞・部門最高賞</td></tr>
                 <tr><td>WWA2025</td><td>ニューボーン 2Year／Sherry Cask</td><td>55%</td><td>銀賞</td></tr>
                 <tr><td>WWA2025</td><td>ニューポット2025 Peated／Nonpeat</td><td>60%</td><td>銀賞／銅賞</td></tr>
@@ -214,7 +218,7 @@ export default function KamedaDistilleryWhiskyPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※リリース（2025年2月25日・5月19日）より。TWSC2025でジャパングランプリを受けたシェリーカスクフィニッシュは、クラウドファンディングで製造した商品で一般販売は行っていないと記載されています。
+            ※リリース（2025年2月25日・4月17日・5月19日、2026年2月13日・3月26日）より。TWSC2025でジャパングランプリを受けたシェリーカスクフィニッシュは、クラウドファンディングで製造した商品で一般販売は行っていないと記載されています。
           </p>
 
           <h2 id="souba">4. ヤフオクの落札額</h2>
@@ -272,6 +276,9 @@ export default function KamedaDistilleryWhiskyPage() {
             <li>株式会社新潟小規模蒸溜所「<a href={off.capricorn_2025_1222} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所 Zodiac Sign Series第2弾「Capricorn」を12月22日に全国発売</a>」（2025年12月22日・PR TIMES・{off.checked_at}確認）</li>
             <li>同「<a href={off.wwa_2025_0225} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所「ワールド ウイスキー アワード 2025」2年連続で出品全商品入賞</a>」（2025年2月25日・PR TIMES・{off.checked_at}確認）</li>
             <li>同「<a href={off.twsc_2025_0519} className={linkCls} rel="noopener" target="_blank">アジア最大級の酒類品評会『TWSC 2025』にて新潟亀田ニューボーン「シェリーカスクフィニッシュ」がジャパングランプリと最高金賞をダブル受賞！</a>」（2025年5月19日・PR TIMES・{off.checked_at}確認）</li>
+            <li>同「<a href={off.twsc_2025_0417} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所「東京ウイスキー＆スピリッツコンペティション 2025」ジャパングランプリ受賞</a>」（2025年4月17日・PR TIMES・{off.checked_at}確認）</li>
+            <li>同「<a href={off.wwa_2026_0213} className={linkCls} rel="noopener" target="_blank">新潟亀田蒸溜所が「ワールドウイスキーアワード2026」国内最高賞・部門最高賞・金賞・銀賞を受賞！入賞は5年連続で世界評価を獲得！</a>」（2026年2月13日・PR TIMES・{off.checked_at}確認）</li>
+            <li>同「<a href={off.wwa_2026_0326} className={linkCls} rel="noopener" target="_blank">新潟亀田ニューポット ピーテッド 2026 EDITIONが「WORLD WHISKIES AWARDS 2026」にて世界最高賞 “WORLD&apos;S BEST”を受賞</a>」（2026年3月26日・PR TIMES・{off.checked_at}確認）</li>
             <li>販売店の商品ページ：銘酒館倉松「<a href={off.shop_gemini} className={linkCls} rel="noopener" target="_blank">Gemini</a>」、三代目 酒やしもだいら「<a href={off.shop_sagittarius} className={linkCls} rel="noopener" target="_blank">Sagittarius</a>」（{off.checked_at}確認）</li>
             <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{cap?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
