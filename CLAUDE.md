@@ -1504,3 +1504,13 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 夜の4本（松井 ピーテッド・山陰・スペイサイドオリジン・長濱 梅酒）：価格・度数・容量・発売元は公式とすべて一致。直したのは2本＝matsui-peated（検索語が足りずミズナラカスク 4,200円・4,950円の2件が漏れており「5件とも定価を下回った」が誤り → 7件に訂正・「サクラカスク 5年」6,000円は本文に別記）・speyside-origin（リリースの表記に合わせて「ハイランド／ローランド・オリジン」）。
 - HOLD の残り6本：nikka-limited-2025（12/7・19→20件で中央値が出る側。nikka.com は 403）・isle-of-raasay・iwai-wine-cask（12/8）・nagahama-inazuma（12/9）・ancnoc-12（12/10）・yabu。
 - build（heap8192・go ファイル後 共有ロック 09:40〜09:44）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 5fa697898・3bb70ed7d／deploy c7423c78ef8 → 10:07 本番確認（push から22分・空コミットなし）。Indexing 1本（kameda）送信。
+
+### 2026-12-28 ①朝ルーチン（G）: フォアローゼズ・ジャックダニエル・グレングラントを週次のデータ連動に登録／ザ・ニッカ リミテッド・ラッセイ 取り直し
+- 登録（既定案・slugs 61→64）：本文の直書き（「1万5,000円前後」「3,000〜5,000円台」「4万〜5万円台」）を data.json からの計算に変えた。集計方法の文も「1件ずつ目視」→「条件で絞り込み（条件は目視で設定）」。4章の落札例（limited_examples・ten_year_examples）だけは手で更新（`examples_fetched_at`）。
+- four-roses-kaitori（11/11→12/28）：検索語の区切りを「／」に直し、2表記とも6ページに拡大＝前回と条件差あり。プラチナ 6,875→6,861円（n=98）・ブラック 2,530円（n=35）・シングルバレル 4,145円（n=20・新たに中央値）・イエロー 1,500円（n=21・同）。灰皿・非売品・43%のシングルバレル（リザーブ相当）・シングルバレルの限定品の混入を除外。公式は Four Roses Bourbon に 100プルーフが加わっていたので追記。
+- jack-daniels-kaitori（11/11→12/28）：「ジャックダニエル 700ml」を6ページに拡大。Old No.7 1,648→1,595円（n=67）・シングルバレル セレクト 4,400→4,505円（n=72）・10年は n=17 で範囲 13,500〜15,820円。公式の Single Barrel Collection を出典に追加（「バレルハウスの最上段」の記載元）。
+- glen-grant-kaitori（11/12→12/28）：「グレン・グラント」表記の漏れを直した。10年 2,565→2,548円（n=48）・12年43% 3,628円（n=21）。12年40%でシェリーの記載がない出品（n=5・2,333〜3,333円）があり「12年は2種類」が誤りだったので区分を追加。
+- the-nikka-limited-2025：除外語「本」が「日本」に当たっていたのを修正（21件）→ 中央値 104,940円を新たに表示。asahibeer.co.jp・nikka.com は 403＝12/07 確認のまま、PR TIMES だけ 12/28 に再確認。isle-of-raasay：ライカスク・5年の限定品を除外（21件）→ 中央値 3,960円。どちらも中央値あり・なしの両方の表示に対応。
+- `refresh-article-yahoo.py`：件数がちょうど20件のとき、定型文「20件未満」を直書きと誤判定して HOLD していたのを修正。
+- HOLD の残り4本：iwai-tradition-wine-cask・nagahama-inazuma・ancnoc-12-teika・yabu-whisky-teika。
+- build（heap8192・go ファイル後 共有ロック 09:33〜09:42 に2回）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 0655c4502・9a007a244・7b7991bd5／deploy 0342e1636fb → 10:07 本番確認（push から24分・空コミットなし）。Indexing 1本（jack-daniels）。
