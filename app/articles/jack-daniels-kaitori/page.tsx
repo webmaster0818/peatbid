@@ -4,7 +4,7 @@ import data from "./data.json";
 
 // 2026-11-11 新規「ジャックダニエル 買取」受け皿（kw-expansion・手書き）。2026-12-28 から落札の値は週次更新（data/article-yahoo-weekly.json）＝本文に落札額・件数を直書きしない。
 // 4章の落札例（ten_year_examples）だけは手で更新（取得日 examples_fetched_at・例ごとに終了日を表示）。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
+// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。絞り込み条件は出品タイトルを目視で確認して設定（12/28 に全件を見直し）。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
 //    Old No.7 は 700ml、シングルバレル セレクトは国内流通の 750ml／700ml を対象。10年は件数が20件前後のため、本文は中央値あり・なしの両方に対応。
 // 製品情報はジャックダニエル公式サイト（日本語版）の記載のみ（2026-12-28 確認）。
@@ -149,7 +149,7 @@ export default function JackDanielsKaitoriPage() {
 
           <h2 id="current-price">1. 落札価格の中央値（Old No.7・シングルバレル セレクト）</h2>
           <p>
-            ヤフオクの落札済みオークションを検索し、出品タイトルを1件ずつ確認して、対象ボトルの1本出品だけを残しました。
+            ヤフオクの落札済みオークションを検索し、出品タイトルを条件（銘柄名・容量・除外する語）で絞り込んで、対象ボトルの1本出品だけを残しました。
             複数本のセット・まとめ出品、ミニボトル、空瓶、別のボトル（ハニー・ゴールド・ジェントルマンジャック等）を含む出品は除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
           <div className="table-wrapper">
@@ -253,7 +253,7 @@ export default function JackDanielsKaitoriPage() {
           <ul className="text-sm">
             <li>ジャックダニエル公式「<a href={off.old_no_7} className={linkCls} rel="noopener" target="_blank">Old No. 7</a>」「<a href={off.single_barrel_select} className={linkCls} rel="noopener" target="_blank">Single Barrel Select</a>」「<a href={off.single_barrel_collection} className={linkCls} rel="noopener" target="_blank">Single Barrel Collection</a>」「<a href={off.ten_year} className={linkCls} rel="noopener" target="_blank">10-Year-Old</a>」「<a href={off.gentleman_jack} className={linkCls} rel="noopener" target="_blank">Gentleman Jack</a>」（{off.checked_at}確認）</li>
             <li>ジャックダニエル公式「<a href={off.history} className={linkCls} rel="noopener" target="_blank">歴史</a>」「<a href={off.process} className={linkCls} rel="noopener" target="_blank">製法</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{no7?.query}」「{sbs?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{no7?.query}」「{sbs?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

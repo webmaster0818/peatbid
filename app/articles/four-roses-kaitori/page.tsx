@@ -4,7 +4,7 @@ import data from "./data.json";
 
 // 2026-11-11 新規「フォアローゼス 買取」受け皿（kw-expansion・手書き）。2026-12-28 から落札の値は週次更新（data/article-yahoo-weekly.json）＝本文に落札額・件数を直書きしない。
 // 4章の落札例（limited_examples）だけは手で更新（取得日 examples_fetched_at・例ごとに終了日を表示）。本文の「◯万円」は例の値から計算する。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
+// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。絞り込み条件は出品タイトルを目視で確認して設定（12/28 に全件を見直し）。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
 //    検索は「フォアローゼズ」「フォアローゼス」の2表記を合算（同じオークションIDは1件）。n<20 の区分は中央値を出さず範囲だけ。
 // 製品・歴史の情報は Four Roses 公式サイト（英語）の記載のみ（2026-12-28 確認）。
@@ -158,7 +158,7 @@ export default function FourRosesKaitoriPage() {
 
           <h2 id="current-price">1. 落札価格の中央値（ボトル別）</h2>
           <p>
-            ヤフオクの落札済みオークションを「フォアローゼズ」「フォアローゼス」の2表記で検索し（重複は1件として扱い、合計{black?.raw_n}件）、出品タイトルを1件ずつ確認して対象ボトルの1本出品だけを残しました。
+            ヤフオクの落札済みオークションを「フォアローゼズ」「フォアローゼス」の2表記で検索し（重複は1件として扱い、合計{black?.raw_n}件）、出品タイトルを条件（銘柄名・容量・除外する語）で絞り込んで対象ボトルの1本出品だけを残しました。
             セット・まとめ出品、ミニボトル、空瓶、グラスやライターなどのノベルティ、旧ボトルと分かる出品は除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
           <div className="table-wrapper">
@@ -263,7 +263,7 @@ export default function FourRosesKaitoriPage() {
           <ul className="text-sm">
             <li>Four Roses 公式「<a href={off.heritage} className={linkCls} rel="noopener" target="_blank">Our Story</a>」「<a href={off.process} className={linkCls} rel="noopener" target="_blank">Our Process</a>」（{off.checked_at}確認）</li>
             <li>Four Roses 公式 商品ページ「<a href={off.bourbon} className={linkCls} rel="noopener" target="_blank">Four Roses Bourbon</a>」「<a href={off.small_batch} className={linkCls} rel="noopener" target="_blank">Small Batch</a>」「<a href={off.small_batch_select} className={linkCls} rel="noopener" target="_blank">Small Batch Select</a>」「<a href={off.single_barrel} className={linkCls} rel="noopener" target="_blank">Single Barrel</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索「フォアローゼズ」「フォアローゼス」（取得日 {fetchedAt}）。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索「フォアローゼズ」「フォアローゼス」（取得日 {fetchedAt}）。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

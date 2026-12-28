@@ -3,7 +3,7 @@ import Link from "next/link";
 import data from "./data.json";
 
 // 2026-11-12 新規「グレングラント 買取」受け皿（kw-expansion・手書き）。2026-12-28 から落札の値は週次更新（data/article-yahoo-weekly.json）＝本文に落札額・件数を直書きしない。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
+// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。絞り込み条件は出品タイトルを目視で確認して設定（12/28 に全件を見直し）。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
 //    12年は 43%・40%（シェリーの記載なし）・40% のオロロソシェリーカスクフィニッシュを別に集計。n<20 の区分は中央値を出さず範囲だけ。
 // 製品・蒸溜所の情報は Campari Group の公式トレーニングサイト Campari Academy の記載のみ（glengrant.com は 11/12 時点で名前解決できず）。
@@ -149,7 +149,7 @@ export default function GlenGrantKaitoriPage() {
 
           <h2 id="current-price">1. 年数別の落札価格</h2>
           <p>
-            ヤフオクの落札済みオークションを年数ごとに検索し、出品タイトルを1件ずつ確認して、対象ボトルの1本出品だけを残しました。
+            ヤフオクの落札済みオークションを年数ごとに検索し、出品タイトルを条件（銘柄名・容量・除外する語）で絞り込んで、対象ボトルの1本出品だけを残しました。
             セット・まとめ出品、ミニボトル、ほかの年数を含む出品、「特級」「旧」「古酒」と書かれた旧ボトルは除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。
             <strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
@@ -221,7 +221,7 @@ export default function GlenGrantKaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>Campari Academy「<a href={off.campari_academy} className={linkCls} rel="noopener" target="_blank">Glen Grant&apos;s whiskey portfolio and history</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y10?.query}」「{y12?.query}」「{y18?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y10?.query}」「{y12?.query}」「{y18?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
