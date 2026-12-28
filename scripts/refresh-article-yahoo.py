@@ -134,7 +134,7 @@ def check_page(src: str, yahoo: dict) -> str | None:
             if v and v >= 1000 and v % 500 and re.search(rf"(?<![\d,]){fmt(v)}(?![\d,])", src):
                 return f"{key} {fmt(v)} の直書き（{k}）"
         n = a.get("filtered_n")
-        if n and re.search(rf"(?:n\s*[=＝]\s*{n}(?!\d)|(?<![\d,.]){n}件)", src):
+        if n and re.search(rf"(?:n\s*[=＝]\s*{n}(?!\d)|(?<![\d,.]){n}件(?!未満|に満たない|に達しない|以上))", src):
             return f"件数 {n}件 の直書き（{k}）"
         d = a.get("fetched_at") or ""
         if d:

@@ -7,7 +7,8 @@ import data from "./data.json";
 //   ザ・ニッカ リミテッド＝700ml・48%・日本4,000本／海外4,000本・国内の参考小売価格 15万円（税別）/16万5,000円（税込）・発売日「11月5日」。
 //   PR TIMES 掲載版の冒頭に「サイバー攻撃に起因するシステム障害の影響により、本商品の発売を延期します」の注記あり（新しい発売日の記載なし）。
 //   → 実際の発売日は書かない（公式で確認できないため）。ニッカ公式の商品ページは参考小売価格（税抜）150,000円・700ml・48%（2026-12-07 確認）。
-// ⚠️ 落札額はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。n<20 のため範囲だけを出す。
+// ⚠️ 落札額はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。件数は20件前後を行き来するため、本文は中央値あり・なしの両方に対応（2026-12-28）。
+//    asahibeer.co.jp・nikka.com は 12/28 に 403（robots.txt も読めない）＝再確認は PR TIMES だけ。
 
 type Agg = {
   label: string;
@@ -64,7 +65,7 @@ const faqs = [
   {
     q: "ザ・ニッカ リミテッドはヤフオクでいくらで落札されていますか？",
     a: y
-      ? `当サイトの集計（取得日 ${fetchedAt}）では、700mlの単品の落札額は${range(y)}（${y.filtered_n}件）でした。20件に満たないため中央値は出していません。`
+      ? `当サイトの集計（取得日 ${fetchedAt}）では、700mlの単品の${med ? `落札中央値は${med}（${y.filtered_n}件・範囲 ${range(y)}）でした。` : `落札額は${range(y)}（${y.filtered_n}件）でした。20件に満たないため中央値は出していません。`}`
       : "落札データを集計中です。",
   },
 ];
@@ -121,7 +122,14 @@ export default function TheNikkaLimited2025Page() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li>ザ・ニッカ リミテッドの国内の参考小売価格は<strong>700ml {yenFmt(P_EX)}（税別）・{yenFmt(P_IN)}（税込）</strong>です（2025年9月9日 アサヒビール発表）。</li>
               <li>販売本数は<strong>日本4,000本・海外4,000本</strong>の数量限定です。</li>
-              {y && <li>ヤフオクの700ml単品の落札額は<strong>{range(y)}</strong>（{y.filtered_n}件・中央値は20件未満のため非掲載）で、税込の参考小売価格を下回っています。</li>}
+              {y && (
+                <li>
+                  {med
+                    ? <>ヤフオクの700ml単品の落札中央値は<strong>{med}</strong>（{y.filtered_n}件・範囲 {range(y)}）</>
+                    : <>ヤフオクの700ml単品の落札額は<strong>{range(y)}</strong>（{y.filtered_n}件・中央値は20件未満のため非掲載）</>}
+                  {y.max && y.max < P_IN ? "で、税込の参考小売価格を下回っています。" : "です。"}
+                </li>
+              )}
               <li>掲載している落札額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -153,7 +161,7 @@ export default function TheNikkaLimited2025Page() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※アサヒビールのリリース（2025年9月9日・同社サイトと PR TIMES）とニッカウヰスキーの商品ページより（{off.checked_at}確認）。参考小売価格は特約店・販売店の価格設定を拘束するものではないと記載されています。
+            ※アサヒビールのリリース（2025年9月9日・同社サイトと PR TIMES）とニッカウヰスキーの商品ページより（{off.checked_at}確認・PR TIMES 掲載版は{off.prtimes_checked_at}に再確認）。参考小売価格は特約店・販売店の価格設定を拘束するものではないと記載されています。
           </p>
           <p>
             商品名に年の表記はありませんが、ヤフオクの出品タイトルでは「ザ・ニッカ リミテッド 2025」「プレミアム・ブレンデッド・ウイスキー リミテッド 2025」と書かれることが多く、当サイトでは同じ商品（700ml・48%）として扱っています。
@@ -171,7 +179,7 @@ export default function TheNikkaLimited2025Page() {
           <h2 id="souba">3. ヤフオクの落札額と定価の比較</h2>
           <p>
             ヤフオクの落札済みオークションを3つの検索語（「ザ・ニッカ リミテッド」「ザ ニッカ リミテッド」「ニッカ リミテッド 2025」）で検索し、重複を除いた{y?.raw_n}件の出品タイトルを確認しました。
-            700mlの単品だけを残し、空き瓶を除いたうえで、IQR（四分位範囲の1.5倍）で外れ値を除いています。件数が20件に満たないため、中央値は出さずに範囲だけを掲載します。
+            700mlの単品だけを残し、空き瓶を除いたうえで、IQR（四分位範囲の1.5倍）で外れ値を除いています。{med ? "" : "件数が20件に満たないため、中央値は出さずに範囲だけを掲載します。"}
           </p>
           <div className="table-wrapper">
             <table>
@@ -196,8 +204,9 @@ export default function TheNikkaLimited2025Page() {
           </p>
           {y && y.max && y.min && (
             <p>
+              {med ? `落札中央値は、税込の参考小売価格の約${Math.round(((y.median as number) / P_IN) * 100)}%です。` : ""}
               集計した落札額の上限（{yenFmt(y.max)}）は、税込の参考小売価格（{yenFmt(P_IN)}）の約{Math.round((y.max / P_IN) * 100)}%、下限（{yenFmt(y.min)}）は約{Math.round((y.min / P_IN) * 100)}%でした。
-              集計した期間では、定価を上回る取引は見られませんでした。高額品のため、売却の際は複数の業者の査定額を比べてください。
+              {y.max < P_IN ? "集計した範囲では、定価を上回る取引は見られませんでした。" : ""}高額品のため、売却の際は複数の業者の査定額を比べてください。
             </p>
           )}
 
@@ -223,7 +232,7 @@ export default function TheNikkaLimited2025Page() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>アサヒビール「<a href={off.asahi_2025_0909} className={linkCls} rel="noopener" target="_blank">『ザ・ニッカ リミテッド』11月5日数量限定発売</a>」（2025年9月9日・{off.checked_at}確認）</li>
-            <li>アサヒビール「<a href={off.prtimes_2025_0909} className={linkCls} rel="noopener" target="_blank">『ザ・ニッカ リミテッド』11月5日数量限定発売</a>」（2025年9月9日・PR TIMES 掲載版・発売延期の追記を含む・{off.checked_at}確認）</li>
+            <li>アサヒビール「<a href={off.prtimes_2025_0909} className={linkCls} rel="noopener" target="_blank">『ザ・ニッカ リミテッド』11月5日数量限定発売</a>」（2025年9月9日・PR TIMES 掲載版・発売延期の追記を含む・{off.prtimes_checked_at}確認）</li>
             <li>ニッカウヰスキー「<a href={off.nikka_brand} className={linkCls} rel="noopener" target="_blank">ザ・ニッカ リミテッド</a>」商品ページ（{off.checked_at}確認）</li>
             <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y?.query}」。タイトルを条件で絞り込み（条件は目視で確認して設定）、IQR外れ値除去後の値を掲載。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>

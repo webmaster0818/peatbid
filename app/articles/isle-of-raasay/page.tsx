@@ -7,7 +7,8 @@ import data from "./data.json";
 //   「アイル・オブ・ラッセイ ヘブリディアン シングルモルト」ALC. 46.4%・700ml・希望小売価格 7,000円＋税。TWSC2025 ベスト・デザイン賞（来場者300名の一般投票）・TWSC2023 ベストクラフトスコッチウイスキー。
 //   ノンピートとピート（約50ppm）の2種の麦芽×3種の樽＝6種類の原酒・2017年設立（アラスデア・デイ氏ら）・硬水の仕込み水・フリッリ社製の蒸留器（同リリース）。
 //   限定品（シングルカスク・ダンカナ・ナ シア 等）の価格はリリースに無い＝書かない。税込額はリリースに無い＝書かない。
-// ⚠️ 落札額は data.json（ヤフオク落札の実測値・タイトル目視）のみ。ヘブリディアン（46.4%）単品だけ。n<20 のため範囲のみ。
+// ⚠️ 落札額は data.json（ヤフオク落札の実測値・タイトル目視）のみ。ヘブリディアン（46.4%）単品だけ。
+//    件数は20件前後を行き来するため、本文は中央値あり・なしの両方に対応。シングルカスク（ライカスク・5年）は除く（2026-12-28）。
 
 type Agg = {
   label: string;
@@ -34,6 +35,7 @@ const ok = (a: Agg | undefined): boolean => !!a && !a.insufficient && typeof a.m
 const range = (a: Agg | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const y = Y["heb"];
+const med = ok(y) ? yenFmt(y.median as number) : null;
 const fetchedAt = y?.fetched_at ?? "2026-12-08";
 
 const P_EX = 7000; // 希望小売価格（税別）2025年12月のリリース
@@ -62,7 +64,7 @@ const faqs = [
   {
     q: "ヤフオクではいくらで落札されていますか？",
     a: y
-      ? `当サイトが ${fetchedAt} に集計したヘブリディアン（700ml・46.4%）単品の落札額は${range(y)}（${y.filtered_n}件）です。20件未満のため中央値は掲載していません。`
+      ? `当サイトが ${fetchedAt} に集計したヘブリディアン（700ml・46.4%）単品の${med ? `落札中央値は${med}（${y.filtered_n}件・範囲 ${range(y)}）です。` : `落札額は${range(y)}（${y.filtered_n}件）です。20件未満のため中央値は掲載していません。`}`
       : "落札データを集計中です。",
   },
 ];
@@ -118,7 +120,9 @@ export default function IsleOfRaasayPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li>ヘブリディアン シングルモルトの希望小売価格は<strong>700ml {yenFmt(P_EX)}＋税</strong>です（国内正規販売代理店 都光・2025年12月25日のリリース）。</li>
               <li>アルコール度数は<strong>46.4%</strong>。TWSC2025で「ベスト・デザイン賞」を受賞しています。</li>
-              {y && <li>ヤフオクのヘブリディアン単品は<strong>{range(y)}</strong>で落札されています（{y.filtered_n}件・中央値は20件未満のため非掲載）。</li>}
+              {y && (med
+                ? <li>ヤフオクのヘブリディアン単品の落札中央値は<strong>{med}</strong>です（{y.filtered_n}件・範囲 {range(y)}）。</li>
+                : <li>ヤフオクのヘブリディアン単品は<strong>{range(y)}</strong>で落札されています（{y.filtered_n}件・中央値は20件未満のため非掲載）。</li>)}
               <li>落札額は個人間の取引価格です。買取業者の査定額は、ここから販売経費を差し引いた水準になるのが一般的です。</li>
             </ul>
           </div>
@@ -176,7 +180,7 @@ export default function IsleOfRaasayPage() {
           <p>
             ヤフオクの落札済みオークションを「アイル オブ ラッセイ」「ラッセイ ウイスキー」「raasay」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             出品の多くはシングルカスクや「ダンカナ」「ナ シア」などの限定品で、度数も50〜62%台に分かれます。
-            ここでは、商品名「ヘブリディアン」、バッチ表記（R-01・R-02 など）、または46.4%の記載がある700mlの単品だけを数えました。
+            ここでは、商品名「ヘブリディアン」、バッチ表記（R-01・R-02 など）、または46.4%の記載がある700mlの単品だけを数え、樽名や「5年」の記載がある限定品は除いています。
           </p>
           <div className="table-wrapper">
             <table>
@@ -187,7 +191,7 @@ export default function IsleOfRaasayPage() {
                 {y && (
                   <tr>
                     <td><strong>ヘブリディアン シングルモルト</strong>（700ml・46.4%・バッチ合算）</td>
-                    <td>{ok(y) ? yenFmt(y.median as number) : "データ不足（n<20）"}</td>
+                    <td>{med ?? "データ不足（n<20）"}</td>
                     <td>n={y.filtered_n}件</td>
                     <td>{range(y)}</td>
                     <td>{fmtDate(y.end_date_from)}〜{fmtDate(y.end_date_to)}</td>
@@ -201,7 +205,8 @@ export default function IsleOfRaasayPage() {
           </p>
           {y && y.max && (
             <p>
-              落札額の上限（{yenFmt(y.max)}）でも、希望小売価格（{yenFmt(P_EX)}＋税）を下回っていました。
+              {med ? `落札中央値（${med}）は、希望小売価格（税抜 ${yenFmt(P_EX)}）の約${Math.round(((y.median as number) / P_EX) * 100)}%です。` : ""}
+              {y.max < P_EX ? `落札額の上限（${yenFmt(y.max)}）でも、希望小売価格（${yenFmt(P_EX)}＋税）を下回っていました。` : ""}
               今回の範囲は希望小売価格（税抜）の約{Math.round(((y.min ?? 0) / P_EX) * 100)}〜{Math.round((y.max / P_EX) * 100)}%にあたります。出品の多い限定品とは価格帯が異なるため、売却の際はラベルの商品名・度数で定番品か限定品かを確かめてから査定に出すことをおすすめします。
             </p>
           )}

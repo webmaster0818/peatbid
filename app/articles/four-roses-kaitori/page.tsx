@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-11-11 新規「フォアローゼス 買取」受け皿（kw-expansion・手書き＝週次再生成の対象外）。
+// 2026-11-11 新規「フォアローゼス 買取」受け皿（kw-expansion・手書き）。2026-12-28 から落札の値は週次更新（data/article-yahoo-weekly.json）＝本文に落札額・件数を直書きしない。
+// 4章の落札例（limited_examples）だけは手で更新（取得日 examples_fetched_at・例ごとに終了日を表示）。本文の「◯万円」は例の値から計算する。
 // ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
-//    検索は「フォアローゼズ」「フォアローゼス」の2表記を合算（同じオークションIDは1件）。シングルバレル・イエロー・リミテッドは n<20 のため中央値を出さない。
-// 製品・歴史の情報は Four Roses 公式サイト（英語）の記載のみ（2026-11-11 確認）。
+//    検索は「フォアローゼズ」「フォアローゼス」の2表記を合算（同じオークションIDは1件）。n<20 の区分は中央値を出さず範囲だけ。
+// 製品・歴史の情報は Four Roses 公式サイト（英語）の記載のみ（2026-12-28 確認）。
 
 type Agg = {
   label: string;
@@ -29,18 +30,27 @@ const Y = data.yahoo as unknown as Record<string, Agg>;
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
-const ok = (a: Agg | undefined): a is Agg => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
+const ok = (a: Agg | undefined): boolean => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
 const med = (k: string) => (ok(Y[k]) ? yenFmt(Y[k].median as number) : null);
 const black = Y["black"];
 const plat = Y["platinum"];
 const sb = Y["single-barrel"];
 const yellow = Y["yellow"];
+const range = (a: Agg | undefined) => (a && a.min && a.max ? `${yenFmt(a.min)}〜${yenFmt(a.max)}` : "—");
+type Example = { kind: string; year?: number; price: number; title: string; end: string };
+const examples = data.limited_examples as Example[];
+const exAt = data.examples_fetched_at;
+const exRange = (k: string) => {
+  const p = examples.filter((e) => e.kind === k).map((e) => e.price);
+  return `${yenFmt(Math.min(...p))}〜${yenFmt(Math.max(...p))}`;
+};
+const leYears = Array.from(new Set(examples.filter((e) => e.kind === "le").map((e) => e.year as number))).sort((a, b) => a - b);
 const fetchedAt = black?.fetched_at ?? "2026-11-11";
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `フォアローゼス（フォアローゼズ）の買取相場【2026年11月】プラチナ ${med("platinum") ?? "集計中"}・ブラック ${med("black") ?? "集計中"}｜落札中央値`,
+  title: `フォアローゼス（フォアローゼズ）の買取相場【2026年12月】プラチナ ${med("platinum") ?? "集計中"}・ブラック ${med("black") ?? "集計中"}｜落札中央値`,
   description: `フォアローゼス（フォアローゼズ）の買取相場を、ヤフオクの落札データで掲載しています。プラチナ（750ml）の落札中央値は${med("platinum") ?? "集計中"}、ブラック（700ml）は${med("black") ?? "集計中"}。リミテッドエディション・旧ボトルの落札例と公式の製法情報もまとめています。`,
   alternates: { canonical: "/articles/four-roses-kaitori/" },
 };
@@ -58,15 +68,17 @@ const faqs = [
   },
   {
     q: "スモールバッチ リミテッドエディションは高く売れますか？",
-    a: "当サイトが確認した期間では、2014年版・2016年版・2017年版が4万〜5万円台、2024年版が3万円台で落札されていました（4章）。件数が少ないため中央値は出していません。発売年をラベルで確認して業者に伝えてください。",
+    a: `${fmtDate(exAt)}に確認した落札例は、${leYears.join("年版・")}年版で${exRange("le")}でした（4章）。発売年によって落札額が異なり、件数も少ないため中央値は出していません。発売年をラベルで確認して業者に伝えてください。`,
   },
   {
     q: "シングルバレルはいくらですか？",
-    a: `シングルバレルの1本出品は、当サイトが確認した期間で${sb?.filtered_n ?? 0}件と20件に満たないため中央値は出していません。50%表記の出品は3,000〜5,000円台の落札が中心でした。`,
+    a: ok(sb)
+      ? `シングルバレルの1本出品の落札中央値は${med("single-barrel")}（${sb.filtered_n}件・中央の半数は${yenFmt(sb.q1 as number)}〜${yenFmt(sb.q3 as number)}）です（取得日 ${fetchedAt}）。「リザーブ」や43%表記のボトルは別の商品として除いています。`
+      : `シングルバレルの1本出品は、当サイトが確認した期間で${sb?.filtered_n ?? 0}件と20件に満たないため中央値は出していません。落札額は${range(sb)}の範囲でした。「リザーブ」や43%表記のボトルは別の商品として除いています。`,
   },
   {
     q: "古いフォアローゼス（特級・6年・ボトルドインボンド）は売れますか？",
-    a: "当サイトが確認した期間では、「特級」「6年」「BOTTLED IN BOND」と書かれた旧ボトルが2万〜5万円台で落札された例がありました（4章）。状態と付属品で価格は大きく変わるため、複数の業者に個別に査定を依頼してください。",
+    a: `${fmtDate(exAt)}に確認した範囲では、「特級」と書かれた旧ボトルが${exRange("old")}で落札された例がありました（4章）。状態と付属品で価格は大きく変わるため、複数の業者に個別に査定を依頼してください。`,
   },
 ];
 
@@ -130,7 +142,7 @@ export default function FourRosesKaitoriPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               {ok(plat) && <li><strong>プラチナ（750ml）</strong>のヤフオク落札中央値は<strong>{med("platinum")}</strong>です（n={plat.filtered_n}件・中央の半数は{yenFmt(plat.q1 as number)}〜{yenFmt(plat.q3 as number)}）。</li>}
               {ok(black) && <li><strong>ブラック（700ml）</strong>は<strong>{med("black")}</strong>です（n={black.filtered_n}件）。</li>}
-              <li><strong>スモールバッチ リミテッドエディション</strong>や「特級」表記の旧ボトルは、3万〜5万円台で落札された例がありました（<a href="#examples" className={linkCls}>4章</a>）。</li>
+              <li><strong>スモールバッチ リミテッドエディション</strong>は{exRange("le")}、「特級」表記の旧ボトルは{exRange("old")}で落札された例があります（<a href="#examples" className={linkCls}>4章</a>）。</li>
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -147,7 +159,7 @@ export default function FourRosesKaitoriPage() {
           <h2 id="current-price">1. 落札価格の中央値（ボトル別）</h2>
           <p>
             ヤフオクの落札済みオークションを「フォアローゼズ」「フォアローゼス」の2表記で検索し（重複は1件として扱い、合計{black?.raw_n}件）、出品タイトルを1件ずつ確認して対象ボトルの1本出品だけを残しました。
-            セット・まとめ出品、ミニボトル、空瓶、グラスやライターなどのノベルティは除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
+            セット・まとめ出品、ミニボトル、空瓶、グラスやライターなどのノベルティ、旧ボトルと分かる出品は除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
           <div className="table-wrapper">
             <table>
@@ -172,7 +184,7 @@ export default function FourRosesKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。イエローラベルの落札額は{yellow?.min ? yenFmt(yellow.min) : "—"}〜{yellow?.max ? yenFmt(yellow.max) : "—"}（n={yellow?.filtered_n ?? 0}件）でした。
+            ※取得日 {fetchedAt}。落札額の範囲は、シングルバレルが{range(sb)}（n={sb?.filtered_n ?? 0}件）、イエローラベルが{range(yellow)}（n={yellow?.filtered_n ?? 0}件）でした。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
 
@@ -199,7 +211,7 @@ export default function FourRosesKaitoriPage() {
             </table>
           </div>
           <ul>
-            <li><strong>Four Roses Bourbon</strong>: 10種類すべてのレシピのブレンド。最低5年熟成（米国の商品ページの記載）。</li>
+            <li><strong>Four Roses Bourbon</strong>: 10種類すべてのレシピのブレンド。最低5年熟成で、80プルーフ（40%）と100プルーフ（50%）の2種類があります（米国の商品ページの記載）。</li>
             <li><strong>Small Batch</strong>: 4種類のレシピ・6〜7年熟成・90プルーフ（45%）。</li>
             <li><strong>Small Batch Select</strong>: 6種類のレシピ・6〜7年熟成・104プルーフ（52%）・ノンチルフィルター。</li>
             <li><strong>Single Barrel</strong>: レシピ OBSV（マッシュビルB×酵母V）・7〜9年熟成・100プルーフ（50%）。マスターディスティラーが選んだひと樽から瓶詰め。</li>
@@ -208,7 +220,7 @@ export default function FourRosesKaitoriPage() {
 
           <h2 id="examples">4. リミテッドエディション・旧ボトルの落札例</h2>
           <p>
-            スモールバッチ リミテッドエディションや「特級」「6年」表記の旧ボトルは件数が少なく、ボトルごとの差も大きいため中央値は出していません。以下は実際の落札例です（タイトルは要約）。
+            スモールバッチ リミテッドエディションや「特級」表記の旧ボトルは件数が少なく、ボトルごとの差も大きいため中央値は出していません。以下は{fmtDate(exAt)}に確認した実際の落札例です（タイトルは要約・1本出品のみ）。
           </p>
           <div className="table-wrapper">
             <table>
@@ -216,7 +228,7 @@ export default function FourRosesKaitoriPage() {
                 <tr><th>出品タイトル（要約）</th><th>落札額</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {data.limited_examples.map((e) => (
+                {examples.map((e) => (
                   <tr key={`${e.title}-${e.end}-${e.price}`}>
                     <td>{e.title}</td>
                     <td>{yenFmt(e.price)}</td>

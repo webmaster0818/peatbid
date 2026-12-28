@@ -3,22 +3,22 @@
   "yahoo": {
     "black": {
       "label": "フォアローゼズ ブラック（700ml・40%）",
-      "query": "フォアローゼズ / フォアローゼス",
-      "fetched_at": "2026-11-11",
-      "end_date_from": "2026-08-05",
-      "end_date_to": "2026-11-07",
-      "raw_n": 292,
-      "title_filtered_n": 22,
-      "filtered_n": 22,
+      "query": "フォアローゼズ／フォアローゼス",
+      "fetched_at": "2026-12-28",
+      "end_date_from": "2026-07-12",
+      "end_date_to": "2026-12-25",
+      "raw_n": 482,
+      "title_filtered_n": 36,
+      "filtered_n": 35,
       "median": 2530,
-      "q1": 2200,
-      "q3": 2858,
-      "min": 1400,
-      "max": 3628,
+      "q1": 2035,
+      "q3": 2860,
+      "min": 1300,
+      "max": 3700,
       "insufficient": false,
       "regex": {
         "require": "ブラック|BLACK|Black",
-        "exclude": "プラチナ|シングル|スモール|ファイン\\s*オールド|Fine\\s*Old|マッチ|ライター|ミラー|グラス",
+        "exclude": "プラチナ|シングル|スモール|ファイン\\s*オールド|Fine\\s*Old|マッチ|ライター|ミラー|グラス|旧ボトル|年代|19\\d\\d",
         "ml": [
           700
         ]
@@ -26,22 +26,22 @@
     },
     "platinum": {
       "label": "フォアローゼズ プラチナ（750ml・43%）",
-      "query": "フォアローゼズ / フォアローゼス",
-      "fetched_at": "2026-11-11",
-      "end_date_from": "2026-07-22",
-      "end_date_to": "2026-11-07",
-      "raw_n": 292,
-      "title_filtered_n": 58,
-      "filtered_n": 51,
-      "median": 6875,
+      "query": "フォアローゼズ／フォアローゼス",
+      "fetched_at": "2026-12-28",
+      "end_date_from": "2026-07-01",
+      "end_date_to": "2026-12-27",
+      "raw_n": 482,
+      "title_filtered_n": 109,
+      "filtered_n": 98,
+      "median": 6861,
       "q1": 6598,
       "q3": 7258,
-      "min": 6149,
-      "max": 7900,
+      "min": 5850,
+      "max": 8138,
       "insufficient": false,
       "regex": {
         "require": "プラチナ|PLATINUM|Platinum|スーパー\\s*プレミアム|Super\\s*premium",
-        "exclude": "シングル",
+        "exclude": "シングル|ブッカーズ|ブラントン",
         "ml": [
           750
         ]
@@ -49,22 +49,22 @@
     },
     "single-barrel": {
       "label": "フォアローゼズ シングルバレル（50%）",
-      "query": "フォアローゼズ / フォアローゼス",
-      "fetched_at": "2026-11-11",
-      "end_date_from": "2026-07-26",
-      "end_date_to": "2026-11-06",
-      "raw_n": 292,
-      "title_filtered_n": 25,
-      "filtered_n": 19,
-      "median": 4180,
+      "query": "フォアローゼズ／フォアローゼス",
+      "fetched_at": "2026-12-28",
+      "end_date_from": "2026-07-18",
+      "end_date_to": "2026-12-23",
+      "raw_n": 482,
+      "title_filtered_n": 22,
+      "filtered_n": 20,
+      "median": 4145,
       "q1": 4000,
-      "q3": 5010,
-      "min": 3410,
-      "max": 7000,
-      "insufficient": true,
+      "q3": 4948,
+      "min": 3190,
+      "max": 6280,
+      "insufficient": false,
       "regex": {
         "require": "シングル\\s*バレル|SINGLE\\s*BARREL|Single\\s*Barrel",
-        "exclude": "リザーブ|RESERVE|プライベート|PRIVATE|プラチナ",
+        "exclude": "リザーブ|RESERVE|プライベート|PRIVATE|プラチナ|リミテッド|ストレングス|旧ボトル|オールドボトル|スモール|43\\s*[%％度]",
         "ml": [
           700,
           750
@@ -73,22 +73,22 @@
     },
     "yellow": {
       "label": "フォアローゼズ（イエローラベル・700ml・40%）",
-      "query": "フォアローゼズ / フォアローゼス",
-      "fetched_at": "2026-11-11",
-      "end_date_from": "2026-07-26",
-      "end_date_to": "2026-11-05",
-      "raw_n": 292,
-      "title_filtered_n": 12,
-      "filtered_n": 12,
-      "median": 1410,
+      "query": "フォアローゼズ／フォアローゼス",
+      "fetched_at": "2026-12-28",
+      "end_date_from": "2026-07-03",
+      "end_date_to": "2026-12-23",
+      "raw_n": 482,
+      "title_filtered_n": 21,
+      "filtered_n": 21,
+      "median": 1500,
       "q1": 1034,
-      "q3": 1880,
-      "min": 508,
-      "max": 1923,
-      "insufficient": true,
+      "q3": 1760,
+      "min": 561,
+      "max": 2200,
+      "insufficient": false,
       "regex": {
         "require": "フォア\\s*ローゼ[ズス]|Four\\s*Roses|FOUR\\s*ROSES|FourRoses",
-        "exclude": "ブラック|BLACK|Black|プラチナ|PLATINUM|スーパー|シングル|SINGLE|スモール|SMALL|Small|ファイン|Fine|リミテッド|6\\s*年|特級|旧|古酒|ボトルド|グラス|ライター|ZIPPO|Zippo|マッチ|ミラー|看板|腕時計|タオル|コースター|アイストレー|ポスター|ジャックダニエル|ジムビーム",
+        "exclude": "ブラック|BLACK|Black|プラチナ|PLATINUM|スーパー|シングル|SINGLE|スモール|SMALL|Small|ファイン|Fine|リミテッド|6\\s*年|特級|旧|古酒|ボトルド|グラス|ライター|ZIPPO|Zippo|マッチ|ミラー|看板|腕時計|タオル|コースター|アイストレー|ポスター|ジャックダニエル|ジムビーム|灰皿|ノベルティ|オールドボトル|PREMIUM|PINT|年代|非売品|限定|Limited|タペストリー|キット",
         "ml": [
           700
         ]
@@ -96,21 +96,21 @@
     },
     "limited": {
       "label": "スモールバッチ リミテッドエディション",
-      "query": "フォアローゼズ / フォアローゼス",
-      "fetched_at": "2026-11-11",
+      "query": "フォアローゼズ／フォアローゼス",
+      "fetched_at": "2026-12-28",
       "end_date_from": "2026-08-18",
-      "end_date_to": "2026-10-31",
-      "raw_n": 292,
-      "title_filtered_n": 7,
-      "filtered_n": 7,
-      "median": 49500,
-      "q1": 32500,
-      "q3": 57000,
-      "min": 5262,
+      "end_date_to": "2026-12-13",
+      "raw_n": 482,
+      "title_filtered_n": 9,
+      "filtered_n": 9,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 28050,
       "max": 57200,
       "insufficient": true,
       "regex": {
-        "require": "リミテッド|LIMITED|Limited",
+        "require": "スモール\\s*バッチ.*リミテッド|Small\\s*Batch.*Limited|SMALL\\s*BATCH.*LIMITED",
         "exclude": "",
         "ml": [
           700,
@@ -121,53 +121,101 @@
   },
   "limited_examples": [
     {
+      "kind": "le",
+      "year": 2014,
       "price": 57200,
-      "title": "【未開栓】FOUR ROSES フォアローゼズ スモールバッチ リミテッドエディション 2014 ウイスキー 700ml 55.8% 箱/冊",
+      "title": "スモールバッチ リミテッドエディション 2014 700ml 55.8% 箱・冊子付",
       "end": "2026-09-24"
     },
     {
+      "kind": "le",
+      "year": 2014,
       "price": 57000,
-      "title": "ウイスキー フォアローゼス スモールバッチ リミテッドエディション 2014 ＊冊子 箱付 700ml 55.8% バーボン FOUR RO",
+      "title": "スモールバッチ リミテッドエディション 2014 700ml 55.8% 冊子・箱付",
       "end": "2026-10-31"
     },
     {
+      "kind": "le",
+      "year": 2016,
       "price": 56100,
-      "title": "【未開栓】FOUR ROSES フォアローゼズ スモールバッチ リミテッドエディション 2016 ウイスキー 700ml 55.4% 箱/冊",
+      "title": "スモールバッチ リミテッドエディション 2016 700ml 55.4% 箱・冊子付",
       "end": "2026-09-24"
     },
     {
-      "price": 50001,
-      "title": "【未開栓/希少】特級 フォアローゼズ 6年 BOTTLED IN BOND表記 43度 760ml(4/5QUART) 70年代 旧ボトル ",
-      "end": "2026-11-08"
-    },
-    {
+      "kind": "le",
+      "year": 2017,
       "price": 49500,
-      "title": "【未開栓】FOUR ROSES フォアローゼズ スモールバッチ リミテッドエディション 2017 ウイスキー 700ml 53.4% 箱付 ",
+      "title": "スモールバッチ リミテッドエディション 2017 700ml 53.4% 箱付",
       "end": "2026-08-18"
     },
     {
+      "kind": "le",
+      "year": 2017,
       "price": 44599,
-      "title": "1円～ フォアローゼス スモールバッチ リミテッドエディション 2017 バレルストレングス",
+      "title": "スモールバッチ リミテッドエディション 2017 バレルストレングス",
       "end": "2026-10-18"
     },
     {
+      "kind": "le",
+      "year": 2019,
+      "price": 42500,
+      "title": "スモールバッチ リミテッドエディション 2019",
+      "end": "2026-11-15"
+    },
+    {
+      "kind": "le",
+      "year": 2018,
+      "price": 39500,
+      "title": "スモールバッチ リミテッドエディション 2018",
+      "end": "2026-11-28"
+    },
+    {
+      "kind": "le",
+      "year": 2024,
       "price": 32500,
-      "title": "フォアローゼズ スモールバッチ リミテッドエディション 2024 54.1% 700ml Four Roses Small Batch Li",
+      "title": "スモールバッチ リミテッドエディション 2024 700ml 54.1%",
       "end": "2026-09-20"
     },
     {
+      "kind": "le",
+      "year": 2025,
+      "price": 28050,
+      "title": "スモールバッチ リミテッドエディション 2025 700ml 54.5% 箱付",
+      "end": "2026-12-13"
+    },
+    {
+      "kind": "old",
+      "price": 50001,
+      "title": "特級 6年 BOTTLED IN BOND表記 760ml（4/5QUART）43度 70年代 旧ボトル",
+      "end": "2026-11-08"
+    },
+    {
+      "kind": "old",
       "price": 29800,
-      "title": "【全国送料無料】特級 Four Roses 6years old KENTUCKY STRAIGHT BOURBON WHISKEY 43度",
+      "title": "特級 6years old 750ml 43度",
       "end": "2026-10-26"
+    },
+    {
+      "kind": "old",
+      "price": 23772,
+      "title": "特級 ブラックラベル 旧ボトル 750ml 43%",
+      "end": "2026-11-15"
+    },
+    {
+      "kind": "old",
+      "price": 14300,
+      "title": "特級 6年 4/5クォートボトル 760ml 43%",
+      "end": "2026-11-15"
     }
   ],
   "official": {
-    "checked_at": "2026-11-11",
+    "checked_at": "2026-12-28",
     "heritage": "https://www.fourrosesbourbon.com/heritage",
     "process": "https://www.fourrosesbourbon.com/our-process",
     "bourbon": "https://www.fourrosesbourbon.com/bourbon/four-roses-bourbon",
     "single_barrel": "https://www.fourrosesbourbon.com/bourbon/single-barrel",
     "small_batch": "https://www.fourrosesbourbon.com/bourbon/small-batch",
     "small_batch_select": "https://www.fourrosesbourbon.com/bourbon/small-batch-select"
-  }
+  },
+  "examples_fetched_at": "2026-12-28"
 }

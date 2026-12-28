@@ -4,27 +4,28 @@
   "prtimes_2025_0909": "https://prtimes.jp/main/html/rd/p/000001424.000016166.html",
   "asahi_2025_0909": "https://www.asahibeer.co.jp/news/2025/0909.html",
   "nikka_brand": "https://www.nikka.com/brands/thenikkalimited/",
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-07",
+  "prtimes_checked_at": "2026-12-28"
  },
  "yahoo": {
   "700": {
    "label": "ザ・ニッカ リミテッド（700ml・48%）",
    "query": "ザ・ニッカ リミテッド／ザ ニッカ リミテッド／ニッカ リミテッド 2025",
-   "fetched_at": "2026-12-07",
-   "end_date_from": "2026-06-22",
-   "end_date_to": "2026-12-06",
-   "raw_n": 23,
-   "title_filtered_n": 20,
-   "filtered_n": 19,
-   "median": null,
-   "q1": null,
-   "q3": null,
+   "fetched_at": "2026-12-28",
+   "end_date_from": "2026-07-24",
+   "end_date_to": "2026-12-09",
+   "raw_n": 22,
+   "title_filtered_n": 22,
+   "filtered_n": 21,
+   "median": 104940,
+   "q1": 100648,
+   "q3": 113848,
    "min": 89000,
    "max": 123000,
-   "insufficient": true,
+   "insufficient": false,
    "regex": {
     "require": "(?=.*(?:ニッカ|NIKKA|Nikka))(?=.*(?:リミテッド|LIMITED|Limited))",
-    "exclude": "セット|本|空瓶|空き瓶|ミニ",
+    "exclude": "セット|(?<!日)本|空瓶|空き瓶|ミニ",
     "ml": [
      700
     ]
