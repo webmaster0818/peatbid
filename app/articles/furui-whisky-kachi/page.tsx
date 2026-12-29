@@ -3,11 +3,12 @@ import Link from "next/link";
 import data from "./data.json";
 
 // 2026-11-17 新規「古いウイスキー 価値」受け皿（kw-expansion・手書き＝週次再生成の対象外）。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認して区分した。
+// 2026-12-29 取り直し。区分ごとの条件を data.json の regex に書き、週次（scripts/refresh-article-yahoo.py・computed）の対象にした。
+//   件数・金額・分布はすべて data.json からの計算。手で更新するのは第4節の例（examples_high・examples_checked_at）だけ。
+// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。条件は出品タイトルを目視で確認して設定した。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
 //    対象は出品タイトルに「特級」があり、容量 700/720/750/760ml の表記がある1本の出品。セット・ミニ・陶器・記念ボトル・ガロン・
 //    液面低下等の状態難・ブランデー等は除外。n<20 の区分は中央値なし。
-//    バーボン区分は 55件中54件が同一出品者の連続出品（11/15〜16終了）のため、中央値を出さない。
 // 制度の記述は国税庁（酒のしおり 付表・税務大学校 租税史料）・財務省 財務総合政策研究所（財政史）・e-Gov（食品表示基準）のみ。
 // 保管方法は whisky-hokan-houhou、相続・遺品の手順と税は whisky-souzoku-baikyaku、真贋は whisky-nisemono-miwakekata に任せ、ここでは重ねない。
 
@@ -26,7 +27,6 @@ type Agg = {
   min: number | null;
   max: number | null;
   insufficient: boolean;
-  single_seller_n?: number;
 };
 
 const Y = data.yahoo as unknown as Record<string, Agg>;
@@ -42,17 +42,18 @@ const med = (k: string) => {
 const range = (a: Agg | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const pct = (n: number) => `${Math.round((n / dist.n) * 100)}%`;
-const fetchedAt = Y["jp-all"]?.fetched_at ?? "2026-11-17";
+const fetchedAt = Y["jp-all"]?.fetched_at ?? data.examples_checked_at;
 const yJp = Y["jp-all"];
 const ySc = Y["sc-all"];
 const yYama = Y["jp-yamazaki"];
 const yBo = Y["bourbon-all"];
-const under5000 = dist.under3000 + dist["3000to5000"];
+const [u3000, u5000, u10000, over10000] = dist.counts;
+const under5000 = u3000 + u5000;
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `古いウイスキーに価値はある？特級表記の見分け方とヤフオク落札相場（中央値${med("jp-all") ?? "集計中"}）【2026年11月】`,
+  title: `古いウイスキーに価値はある？特級表記の見分け方とヤフオク落札相場（中央値${med("jp-all") ?? "集計中"}）【2026年12月】`,
   description: `家にある古いウイスキーの価値を、ヤフオクの落札データで掲載しています。特級表記の国産1本（山崎を除く）は中央値${med("jp-all") ?? "集計中"}（n=${yJp?.filtered_n ?? 0}）、スコッチは${med("sc-all") ?? "集計中"}（n=${ySc?.filtered_n ?? 0}）。特級表記の意味と高値で落札された例もご説明します。`,
   alternates: { canonical: "/articles/furui-whisky-kachi/" },
 };
@@ -60,7 +61,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "古いウイスキーには価値がありますか？",
-    a: `銘柄によって大きく異なります。当サイトの集計では、出品タイトルに「特級」とある国産（山崎を除く）とスコッチの1本出品${dist.n}件のうち、${under5000}件（${pct(under5000)}）が5,000円未満、10,000円以上は${dist["10000plus"]}件（${pct(dist["10000plus"])}）でした（ヤフオク落札・取得日 ${fetchedAt}）。普及価格帯の銘柄は数千円の落札が中心で、山崎のピュアモルトや一部のスコッチのように数万円以上で落札される銘柄もあります。`,
+    a: `銘柄によって大きく異なります。当サイトの集計では、出品タイトルに「特級」とある国産（山崎を除く）とスコッチの1本出品${dist.n}件のうち、${under5000}件（${pct(under5000)}）が5,000円未満、10,000円以上は${over10000}件（${pct(over10000)}）でした（ヤフオク落札・取得日 ${fetchedAt}）。普及価格帯の銘柄は数千円の落札が中心で、山崎のピュアモルトや一部のスコッチのように数万円以上で落札される銘柄もあります。`,
   },
   {
     q: "「特級」と書かれたウイスキーはいつ頃のものですか？",
@@ -126,10 +127,10 @@ const rows: { key: string; group: string; name: string }[] = [
 ];
 
 const distRows: { label: string; n: number }[] = [
-  { label: "3,000円未満", n: dist.under3000 },
-  { label: "3,000〜5,000円未満", n: dist["3000to5000"] },
-  { label: "5,000〜10,000円未満", n: dist["5000to10000"] },
-  { label: "10,000円以上", n: dist["10000plus"] },
+  { label: "3,000円未満", n: u3000 },
+  { label: "3,000〜5,000円未満", n: u5000 },
+  { label: "5,000〜10,000円未満", n: u10000 },
+  { label: "10,000円以上", n: over10000 },
 ];
 
 export default function FuruiWhiskyKachiPage() {
@@ -156,8 +157,8 @@ export default function FuruiWhiskyKachiPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               {ok(yJp) && <li>出品タイトルに「特級」とある<strong>国産ウイスキー</strong>（山崎を除く・1本）のヤフオク落札中央値は<strong>{med("jp-all")}</strong>です（n={yJp.filtered_n}件）。</li>}
               {ok(ySc) && <li>同じく<strong>スコッチ</strong>（1本）の落札中央値は<strong>{med("sc-all")}</strong>です（n={ySc.filtered_n}件）。</li>}
-              <li>国産（山崎を除く）とスコッチを合わせた{dist.n}件のうち、<strong>{pct(under5000)}が5,000円未満</strong>、10,000円以上は{pct(dist["10000plus"])}（{dist["10000plus"]}件）でした。</li>
-              {yYama && <li>一方、<strong>山崎のピュアモルト</strong>（特級表記・760ml）は{yYama.filtered_n}件が{range(yYama)}で落札されていました（件数不足のため中央値なし）。</li>}
+              <li>国産（山崎を除く）とスコッチを合わせた{dist.n}件のうち、<strong>{pct(under5000)}が5,000円未満</strong>、10,000円以上は{pct(over10000)}（{over10000}件）でした。</li>
+              {yYama && yYama.filtered_n > 0 && <li>一方、<strong>山崎のピュアモルト</strong>（特級表記・760ml）は{yYama.filtered_n}件が{range(yYama)}で落札されていました{ok(yYama) ? `（中央値 ${med("jp-yamazaki")}）` : "（件数不足のため中央値なし）"}。</li>}
               <li>「特級」の表記は、平成元年（1989年）4月に廃止された級別制度によるものです（国税庁・財務省の資料）。</li>
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
@@ -197,7 +198,7 @@ export default function FuruiWhiskyKachiPage() {
 
           <h2 id="meigara">2. 銘柄別の落札価格</h2>
           <p>
-            ヤフオクの落札済みオークションを12の検索語（「特級 ウイスキー」「ウイスキー 古酒」「サントリー オールド 特級」など）で検索し、重複を除いた{yJp?.raw_n}件の出品タイトルを確認しました。
+            ヤフオクの落札済みオークションを12の検索語（「特級 ウイスキー」「ウイスキー 古酒」「サントリー オールド 特級」など）で検索し、重複を除いた{yJp?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             出品タイトルに「特級」があり、容量（700・720・750・760ml）の記載がある1本の出品だけを対象とし、セット・ミニボトル・陶器や記念ボトル・ガロンボトル、
             「液面低下」「目減り」「状態難」などの表記がある出品、ブランデー等の他の酒類は除いています。
             IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
@@ -225,15 +226,13 @@ export default function FuruiWhiskyKachiPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、区分により約1〜6か月分の落札です。
+            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、対象の期間は検索語によって数日〜約6か月と異なります。
             「国産ウイスキー全体」「スコッチ全体」には、表の銘柄別の区分の出品も含まれます。
-            ニッカ キングスランドは、同じ出品者による同一ボトルの連続出品（6件）を含みます。
             「特級」は出品タイトルの表記で、当サイトがボトルを確認したものではありません。
           </p>
-          {yBo && (
+          {yBo && yBo.filtered_n > 0 && (
             <p>
-              なお、特級表記の<strong>バーボン</strong>（1本）は{yBo.title_filtered_n}件が落札されていましたが、そのうち{yBo.single_seller_n ?? 0}件が同じ出品者の連続出品（{fmtDate(yBo.end_date_from)}〜{fmtDate(yBo.end_date_to)}終了）でした。
-              市場全体の傾向を表さないおそれがあるため、中央値は掲載していません（外れ値を除いた範囲は{range(yBo)}）。
+              なお、特級表記の<strong>バーボン・カナディアン</strong>（1本）は{yBo.filtered_n}件が{range(yBo)}で落札されていました{ok(yBo) ? `（中央値 ${med("bourbon-all")}）` : "。件数が少ないため、中央値は掲載していません"}。
             </p>
           )}
           <p>
@@ -260,12 +259,12 @@ export default function FuruiWhiskyKachiPage() {
 
           <h2 id="takane">4. 高値で落札されていたボトルの例</h2>
           <p>
-            第2節の中央値は外れ値を除いた値です。外れ値として除いた出品の中には、次のような高値の落札がありました。
+            第2節の中央値は外れ値を除いた値です。外れ値として除いた出品の中には、次のような高値の落札がありました（{fmtDate(data.examples_checked_at)} 確認）。
             いずれも<strong>1件ごとの落札結果</strong>であり、同じ銘柄が同じ価格で売れることを示すものではありません。
           </p>
           <ul>
             {data.examples_high.map((e) => (
-              <li key={e.name}>{e.name}: {"note" in e && e.note ? e.note : yenFmt(e.price)}（{fmtDate(e.end)}終了）</li>
+              <li key={e.name}>{e.name}: {yenFmt(e.price)}（{fmtDate(e.end)}終了）</li>
             ))}
             {yYama && <li>サントリー 山崎（ピュアモルト・特級表記・760ml）: {yYama.filtered_n}件が{range(yYama)}</li>}
           </ul>
@@ -315,7 +314,7 @@ export default function FuruiWhiskyKachiPage() {
             <li>財務省 財務総合政策研究所「<a href={off.mof_history} className={linkCls} rel="noopener" target="_blank">財政史 平成元年度〜12年度 第2章第7節 間接税（消費税以外）</a>」（PDF・{off.checked_at}確認）</li>
             <li>e-Gov 法令検索「<a href={off.egov_hyoji} className={linkCls} rel="noopener" target="_blank">食品表示基準</a>」（平成27年内閣府令第10号）第3条第3項（{off.checked_at}確認）</li>
             <li>国税庁「<a href={off.nta_qa_hanbai} className={linkCls} rel="noopener" target="_blank">お酒に関するQ&A【販売業免許関係】</a>」Q5（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yJp?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yJp?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

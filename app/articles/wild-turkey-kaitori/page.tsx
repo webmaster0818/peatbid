@@ -3,14 +3,15 @@ import Link from "next/link";
 import data from "./data.json";
 
 // 2026-11-12 新規「ワイルドターキー 買取」受け皿（kw-expansion・手書き＝週次再生成の対象外）。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
+// 2026-12-29 取り直し・週次（scripts/refresh-article-yahoo.py・computed）の対象にした。手で更新するのは examples_8_high だけ。
+// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。条件は出品タイトルを目視で確認して設定した。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
-//    8年は同じ「8年 700ml 50.5%」表記で 1,200〜4,200円 と 15,000円以上 に分かれ、タイトルから区別できないため中央値を出さず件数のみ。
+//    8年は「古酒」「旧」「周年」「1L」等と書かれた出品を除いて集計する。現行品との違いがタイトルに無いのに1万円を超える出品が残り、IQR で外れ値になる。
 //    レアブリードは現行の 58.4%（58%）表記の出品だけを集計（54〜56%台の旧ロットは除外）。12年は旧ボトル・限定品が大半のため集計しない。
-// 製品・歴史の情報はワイルドターキー日本公式サイトの記載のみ（2026-11-12 確認）。
+// 製品・歴史の情報はワイルドターキー日本公式サイトの記載のみ（2026-12-29 再確認）。
 // 2026-12-05: スタンダード・8年の希望小売価格は輸入元 CAMPARI JAPAN「製品価格改定のお知らせ」（2026/9/4・PR TIMES の表〔画像〕を目視）の改定後の値
 //   （2026/10/1 出荷分〜：スタンダード 700ml 2,926→2,981円、8年 700ml 4,378→4,488円・1000ml 5,258→5,709円、いずれも税込）。
-//   ブランド日本公式サイトの製品ページは 12/5 時点で改定前の値のまま。レアブリードは改定対象外（6,798円のまま）。
+//   ブランド日本公式サイトの製品ページは 12/29 時点でも改定前の値のまま。レアブリードは改定対象外（6,798円のまま）。
 
 type Agg = {
   label: string;
@@ -28,24 +29,25 @@ type Agg = {
   max: number | null;
   insufficient: boolean;
 };
-type Bimodal = Agg & { all_n: number; low_n: number; low_min: number; low_max: number; high_n: number; high_min: number; high_max: number };
 
 const Y = data.yahoo as unknown as Record<string, Agg>;
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
-const ok = (a: Agg | undefined): a is Agg => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
+const ok = (a: Agg | undefined): boolean => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
 const med = (k: string) => (ok(Y[k]) ? yenFmt(Y[k].median as number) : null);
 const y13 = Y["13"];
 const yRb = Y["rare-breed-584"];
-const y8 = Y["8"] as Bimodal;
-const fetchedAt = y13?.fetched_at ?? "2026-11-12";
+const y8 = Y["8"];
+const hi8 = data.examples_8_high;
+const range = (a: Agg | undefined) => (a && a.min && a.max ? `${yenFmt(a.min)}〜${yenFmt(a.max)}` : "—");
+const fetchedAt = y13?.fetched_at ?? hi8.checked_at;
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `ワイルドターキーの買取相場【2026年11月】13年 ${med("13") ?? "集計中"}・レアブリード ${med("rare-breed-584") ?? "集計中"}｜ヤフオク落札中央値`,
-  description: `ワイルドターキーの買取相場を、ヤフオクの落札データで掲載しています。13年 ディスティラーズリザーブの落札中央値は${med("13") ?? "集計中"}、レアブリード（58.4%）は${med("rare-breed-584") ?? "集計中"}。8年の落札額の分布、公式サイトの希望小売価格、売る前の確認事項もまとめています。`,
+  title: `ワイルドターキーの買取相場【2026年12月】13年 ${med("13") ?? "集計中"}${med("rare-breed-584") ? `・レアブリード ${med("rare-breed-584")}` : ""}｜ヤフオク落札中央値`,
+  description: `ワイルドターキーの買取相場を、ヤフオクの落札データで掲載しています。13年 ディスティラーズリザーブの落札中央値は${med("13") ?? "集計中"}、レアブリード（58.4%）は${med("rare-breed-584") ?? range(yRb)}、8年（700ml）は${med("8") ?? range(y8)}。公式サイトの希望小売価格、売る前の確認事項もまとめています。`,
   alternates: { canonical: "/articles/wild-turkey-kaitori/" },
 };
 
@@ -58,7 +60,7 @@ const faqs = [
   },
   {
     q: "ワイルドターキー8年はいくらで売れますか？",
-    a: `8年（700ml・50.5%）の1本出品${y8?.all_n ?? 0}件のうち、${y8?.low_n ?? 0}件は${y8 ? yenFmt(y8.low_min) : "—"}〜${y8 ? yenFmt(y8.low_max) : "—"}、${y8?.high_n ?? 0}件は${y8 ? yenFmt(y8.high_min) : "—"}〜${y8 ? yenFmt(y8.high_max) : "—"}で落札されていました。出品タイトルだけではボトルの違いを区別できないため、中央値は出していません。輸入元CAMPARI JAPANの発表による希望小売価格は700mlで4,488円（税込・2026年10月1日出荷分から）です。`,
+    a: `${ok(y8) ? `当サイトの集計では、8年（700ml）のヤフオク落札中央値は${med("8")}（n=${y8.filtered_n}件・範囲${range(y8)}）です（取得日 ${fetchedAt}）。` : `当サイトの集計では、8年（700ml）の落札額は${range(y8)}（n=${y8?.filtered_n ?? 0}件）でした（取得日 ${fetchedAt}）。`}「古酒」「旧」などと書かれた出品は除いた値で、古いボトルはこれより高く落札される場合があります。輸入元CAMPARI JAPANの発表による希望小売価格は700mlで4,488円（税込・2026年10月1日出荷分から）です。`,
   },
   {
     q: "レアブリードの度数が58%ではないボトルは何ですか？",
@@ -91,7 +93,7 @@ function FaqSchema() {
 
 const tocItems = [
   { id: "current-price", label: "1. 落札価格の中央値" },
-  { id: "eight", label: "2. 8年の落札額は2つの価格帯に分かれます" },
+  { id: "eight", label: "2. 8年の落札額と古いボトルとの差" },
   { id: "about", label: "3. 主なボトルと公式の説明" },
   { id: "uru-mae", label: "4. 売る前の確認事項" },
   { id: "faq", label: "5. よくある質問" },
@@ -101,6 +103,7 @@ const tocItems = [
 const rows: { key: string; name: string; spec: string }[] = [
   { key: "13", name: "13年 ディスティラーズリザーブ", spec: "700ml・45.5%" },
   { key: "rare-breed-584", name: "レアブリード", spec: "700ml・58.4%表記" },
+  { key: "8", name: "8年", spec: "700ml・50.5%" },
 ];
 
 export default function WildTurkeyKaitoriPage() {
@@ -120,14 +123,14 @@ export default function WildTurkeyKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">ワイルドターキーの買取相場｜13年・レアブリード・8年のヤフオク落札価格</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-05 / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: {fetchedAt} / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
 
           <div className="bg-gold-bg border-2 border-amber/30 rounded-xl p-5 my-6 not-prose">
             <p className="font-bold text-ink mb-2">落札価格の概要</p>
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               {ok(y13) && <li><strong>13年 ディスティラーズリザーブ</strong>のヤフオク落札中央値は<strong>{med("13")}</strong>です（n={y13.filtered_n}件・中央の半数は{yenFmt(y13.q1 as number)}〜{yenFmt(y13.q3 as number)}）。</li>}
               {ok(yRb) && <li><strong>レアブリード（58.4%表記）</strong>は<strong>{med("rare-breed-584")}</strong>です（n={yRb.filtered_n}件）。</li>}
-              {y8 && <li><strong>8年</strong>は{y8.all_n}件中{y8.low_n}件が{yenFmt(y8.low_min)}〜{yenFmt(y8.low_max)}、{y8.high_n}件が{yenFmt(y8.high_min)}以上でした。価格帯が2つに分かれるため中央値は出していません。</li>}
+              {y8 && <li><strong>8年（700ml）</strong>は{ok(y8) ? <><strong>{med("8")}</strong>です（n={y8.filtered_n}件・範囲{range(y8)}）。</> : <>{range(y8)}でした（n={y8.filtered_n}件・20件未満のため中央値なし）。</>}</li>}
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -143,14 +146,14 @@ export default function WildTurkeyKaitoriPage() {
 
           <h2 id="current-price">1. 落札価格の中央値</h2>
           <p>
-            ヤフオクの落札済みオークションをボトルごとに検索し、出品タイトルを1件ずつ確認して、対象ボトルの1本出品だけを残しました。
+            ヤフオクの落札済みオークションをボトルごとに検索し、出品タイトルを銘柄名・年数・容量・除外する語の条件で絞り込み、対象ボトルの1本出品だけを残しました。
             レアブリードは公式表記と同じ58.4%（58%）と書かれた出品に限り、13年は「フリーダム（7〜13年）」を除いています。
             セット・ミニボトル・ジャンク品を除き、IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
           <div className="table-wrapper">
             <table>
               <thead>
-                <tr><th>ボトル</th><th>落札中央値</th><th>件数</th><th>中央の半数</th><th>終了日の範囲</th></tr>
+                <tr><th>ボトル</th><th>落札中央値</th><th>件数</th><th>中央の半数／範囲</th><th>終了日の範囲</th></tr>
               </thead>
               <tbody>
                 {rows.map((r) => {
@@ -161,7 +164,7 @@ export default function WildTurkeyKaitoriPage() {
                       <td><strong>{r.name}</strong>（{r.spec}）</td>
                       <td>{med(r.key) ?? "データ不足（n<20）"}</td>
                       <td>n={a.filtered_n}件</td>
-                      <td>{ok(a) ? `${yenFmt(a.q1 as number)}〜${yenFmt(a.q3 as number)}` : "—"}</td>
+                      <td>{ok(a) ? `${yenFmt(a.q1 as number)}〜${yenFmt(a.q3 as number)}` : `範囲 ${range(a)}`}</td>
                       <td>{fmtDate(a.end_date_from)}〜{fmtDate(a.end_date_to)}</td>
                     </tr>
                   );
@@ -170,19 +173,22 @@ export default function WildTurkeyKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。13年・レアブリードは約5〜6か月分の落札です。
+            ※取得日 {fetchedAt}。8年は出品が多く検索結果の上限に達するため、13年・レアブリードより対象期間が短くなっています。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
 
-          <h2 id="eight">2. 8年の落札額は2つの価格帯に分かれます</h2>
+          <h2 id="eight">2. 8年の落札額と古いボトルとの差</h2>
           {y8 && (
             <p>
-              「ワイルドターキー 8年」（700ml・50.5%）の1本出品を{fmtDate(y8.end_date_from)}〜{fmtDate(y8.end_date_to)}の範囲で確認したところ、{y8.all_n}件のうち{y8.low_n}件が{yenFmt(y8.low_min)}〜{yenFmt(y8.low_max)}、{y8.high_n}件が{yenFmt(y8.high_min)}〜{yenFmt(y8.high_max)}でした。
-              同じ年数・容量・度数の表記でも落札額に3倍以上の開きがあり、出品タイトルからはボトルの違いを判別できません。
-              このため当サイトでは中央値を掲載していません。参考として、輸入元CAMPARI JAPANの発表では、現行品の希望小売価格は700mlで4,488円（税込・2026年10月1日出荷分から。改定前は4,378円）です。
-              ラベルや瓶の形が現行品と異なる場合は、個別に査定を依頼してください。
+              「ワイルドターキー 8年」の1本出品のうち、「古酒」「旧」「周年」「液面低下」や1000mlなどの記載があるものを除いた{y8.title_filtered_n}件（{fmtDate(y8.end_date_from)}〜{fmtDate(y8.end_date_to)}終了）を集計しました。
+              外れ値を除いた{y8.filtered_n}件の落札額は{range(y8)}{ok(y8) ? `、中央値は${med("8")}` : ""}です。
             </p>
           )}
+          <p>
+            一方、{fmtDate(hi8.checked_at)}に確認した時点では、タイトルに古いボトルと分かる記載がない出品でも、{hi8.n}件が{yenFmt(hi8.min)}〜{yenFmt(hi8.max)}で落札されていました（中央値の計算では外れ値として除いています）。
+            出品タイトルからはボトルの違いを判別できないため、ラベルや瓶の形が現行品と異なる場合は、個別に査定を依頼してください。
+            参考として、輸入元CAMPARI JAPANの発表では、現行品の希望小売価格は700mlで4,488円（税込・2026年10月1日出荷分から。改定前は4,378円）です。
+          </p>
 
           <h2 id="about">3. 主なボトルと公式の説明</h2>
           <div className="table-wrapper">
@@ -227,7 +233,7 @@ export default function WildTurkeyKaitoriPage() {
           <ul className="text-sm">
             <li>ワイルドターキー日本公式「<a href={off.y8} className={linkCls} rel="noopener" target="_blank">ワイルドターキー 8年</a>」「<a href={off.rare_breed} className={linkCls} rel="noopener" target="_blank">レアブリード</a>」「<a href={off.standard} className={linkCls} rel="noopener" target="_blank">スタンダード</a>」「<a href={off.heritage} className={linkCls} rel="noopener" target="_blank">ヘリテージ</a>」（{off.checked_at}確認）</li>
             <li>CAMPARI JAPAN「<a href={off.campari_2026_09} className={linkCls} rel="noopener" target="_blank">製品価格改定のお知らせ</a>」（2026年9月4日・PR TIMES。{off.campari_checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y13?.query}」「{yRb?.query}」「{y8?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y13?.query}」「{yRb?.query}」「{y8?.query}」。絞り込みの条件は、出品タイトルを目視で確認して設定しています。IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

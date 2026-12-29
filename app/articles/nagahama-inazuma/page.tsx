@@ -8,6 +8,7 @@ import data from "./data.json";
 //   ・ブランドページ /whisky/other-whisky/inazuma/（2021/3/30 発売・シナジーブレンド 700ml 47% 700本 15,000円＋税／エクストラ セレクテッド 700ml 47% 6,000本 6,900円＋税）
 //   ・PR TIMES 000000014.000039741（ハイコースト×長濱 シナジーブレンド 2024/10/1・500ml・50%・700本・参考小売 10,000円＋税）
 //   容量は公式に記載のある3本だけ書く（他は「—」）。一覧の発売年月は「Relese」欄の年月。
+// 2026-12-29 公式2ページ・PR TIMES 再確認（変更なし）。20件以上・未満の両方の表示に対応（週次・computed）。
 // ⚠️ 落札額はこのディレクトリの data.json（ヤフオク落札の実測値・タイトル目視）のみ。エディション別に集計し、n<20 は範囲のみ。
 
 type Agg = {
@@ -36,7 +37,7 @@ const range = (a: Agg | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const es = Y["es"];
 const esMed = ok(es) ? yenFmt(es.median as number) : null;
-const fetchedAt = es?.fetched_at ?? "2026-12-09";
+const fetchedAt = es?.fetched_at ?? data.official.checked_at;
 const ES_EX = 6900; // エクストラ セレクテッド 参考小売価格（税抜）
 const ES_IN = 7590; // 当サイト計算（消費税10%）
 
@@ -62,8 +63,8 @@ const rows: { key: string; label: string }[] = [
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `長濱 INAZUMA（イナズマ）の定価｜公式一覧9本の参考小売価格とヤフオク落札中央値${esMed ?? ""}`,
-  description: `長濱蒸溜所のブレンデッドウイスキー「INAZUMA（イナズマ）」の参考小売価格を、公式の商品一覧に掲載された9本（2021〜2026年）で一覧にしました。エクストラ セレクテッドのヤフオク落札中央値（${esMed ?? "集計中"}）とエディション別の落札範囲も掲載しています。`,
+  title: `長濱 INAZUMA（イナズマ）の定価｜公式一覧9本の参考小売価格と${esMed ? `ヤフオク落札中央値${esMed}` : "ヤフオクの落札額"}`,
+  description: `長濱蒸溜所のブレンデッドウイスキー「INAZUMA（イナズマ）」の参考小売価格を、公式の商品一覧に掲載された9本（2021〜2026年）で一覧にしました。エクストラ セレクテッドのヤフオク${esMed ? `落札中央値（${esMed}）` : `落札額（${range(es)}）`}とエディション別の落札範囲も掲載しています。`,
   alternates: { canonical: "/articles/nagahama-inazuma/" },
 };
 
@@ -84,7 +85,7 @@ const faqs = [
     q: "ヤフオクではいくらで落札されていますか？",
     a: es && ok(es)
       ? `当サイトが ${fetchedAt} に集計したエクストラ セレクテッド（700ml・初回とNo.2・No.3の合算）の落札中央値は${esMed}（n=${es.filtered_n}件・範囲${range(es)}）でした。ほかのエディションは20件に届かず、範囲のみ掲載しています。`
-      : "当サイトの集計ではどのエディションも20件に届かず、中央値は出していません。",
+      : `当サイトが ${fetchedAt} に集計したエクストラ セレクテッド（700ml・初回とNo.2・No.3の合算）の落札は${es?.filtered_n ?? 0}件で、範囲は${range(es)}でした。どのエディションも20件に届かないため、中央値は出していません。`,
   },
 ];
 
@@ -139,7 +140,8 @@ export default function NagahamaInazumaPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li>長濱蒸溜所の公式商品一覧に、INAZUMAは<strong>2021〜2026年の9本</strong>が掲載されています（{off.checked_at}確認）。</li>
               <li>参考小売価格（税抜）は<strong>6,900円・10,000円・15,000円</strong>の3段階です。</li>
-              {esMed && es && <li>最も本数の多いエクストラ セレクテッド（各6,000本）のヤフオク落札中央値は<strong>{esMed}</strong>（n={es.filtered_n}件）で、参考小売価格の税込換算（{yenFmt(ES_IN)}）を下回っていました。</li>}
+              {esMed && es && <li>最も本数の多いエクストラ セレクテッド（各6,000本）のヤフオク落札中央値は<strong>{esMed}</strong>（n={es.filtered_n}件）で、参考小売価格の税込換算（{yenFmt(ES_IN)}）の約{Math.round(((es.median as number) / ES_IN) * 100)}%でした。</li>}
+              {!esMed && es && es.min && es.max && <li>最も本数の多いエクストラ セレクテッド（各6,000本）のヤフオクの落札は<strong>{es.filtered_n}件・{range(es)}</strong>でした（20件未満のため中央値は出していません）。</li>}
               <li>掲載している価格は発売時のものです。現在の店頭価格や在庫は確認していません。</li>
             </ul>
           </div>
@@ -233,8 +235,14 @@ export default function NagahamaInazumaPage() {
           {es && ok(es) && es.max && es.q1 && es.q3 && (
             <p>
               エクストラ セレクテッドの落札中央値（{esMed}）は、参考小売価格の税込換算（{yenFmt(ES_IN)}・当サイト計算）の約{Math.round(((es.median as number) / ES_IN) * 100)}%でした。
-              中央の半分（第1四分位〜第3四分位）は{yenFmt(es.q1)}〜{yenFmt(es.q3)}で、外れ値を除いた最高額（{yenFmt(es.max)}）も税抜の参考小売価格（{yenFmt(ES_EX)}）に届いていません。
+              中央の半分（第1四分位〜第3四分位）は{yenFmt(es.q1)}〜{yenFmt(es.q3)}です。外れ値を除いた最高額は{yenFmt(es.max)}で、税抜の参考小売価格（{yenFmt(ES_EX)}）{es.max < ES_EX ? "に届いていません" : "以上でした"}。
               ほかのエディションは件数が少なく、相場を判断できる段階ではありません。売却を考える場合は、買取業者の査定額もあわせて確認することをおすすめします。
+            </p>
+          )}
+          {es && !ok(es) && es.min && es.max && (
+            <p>
+              エクストラ セレクテッドの落札額（{range(es)}）は、参考小売価格の税込換算（{yenFmt(ES_IN)}・当サイト計算）の約{Math.round((es.min / ES_IN) * 100)}〜{Math.round((es.max / ES_IN) * 100)}%でした。
+              どのエディションも件数が少なく、相場を判断できる段階ではありません。売却を考える場合は、買取業者の査定額もあわせて確認することをおすすめします。
             </p>
           )}
 

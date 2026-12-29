@@ -12,6 +12,10 @@ weekly-yahoo-update.sh の [4.6/7] から呼ぶ。対象は data/article-yahoo-w
   - 前回と同じ期間に当てはめたとき、前回の件数をおおむね再現できる（絞り込み条件が今も効いている）
   - 20件以上／未満の区分が前回と変わらない・中央値の変化が 25% 以内
   - 落札値と page.tsx 内の金額（定価など）・区分どうしの中央値の大小関係が前回と変わらない（「定価を下回る」等の文を守る）
+登録表の computed に書いた記事は、件数・金額・定価との比較の文がすべて data.json からの計算（20件以上／未満の両方の表示あり）なので、
+20件の境・0件からの増加・大小関係の逆転では止めない（中央値の変化 25%・件数半減・件数の再現・直書きの検査は同じ。2026-12-29）。
+data.json に distribution（from＝合算する区分・bounds＝金額の境）がある記事は、外れ値を除く前の件数の分布も同時に計算し直す。
+
 検索が 200 以外を返したら、そこで取得を打ち切る（回避しない）。取得済みの分だけで判定し、足りないページは HOLD。
 
 使い方: refresh-article-yahoo.py [--dry-run] [--only slug,slug] [--cache DIR] [--min-age 日数(既定6)]
@@ -134,7 +138,7 @@ def check_page(src: str, yahoo: dict) -> str | None:
             if v and v >= 1000 and v % 500 and re.search(rf"(?<![\d,]){fmt(v)}(?![\d,])", src):
                 return f"{key} {fmt(v)} の直書き（{k}）"
         n = a.get("filtered_n")
-        if n and re.search(rf"(?:n\s*[=＝]\s*{n}(?!\d)|(?<![\d,.]){n}件(?!未満|に満たない|に達しない|以上))", src):
+        if n and re.search(rf"(?:n\s*[=＝]\s*{n}(?!\d)|(?<![\d,.]){n}件(?!未満|に満たない|に達しない|に届か|以上))", src):
             return f"件数 {n}件 の直書き（{k}）"
         d = a.get("fetched_at") or ""
         if d:
@@ -162,7 +166,7 @@ def order_flips(old: dict, new: dict, consts: set[int]) -> str | None:
     return None
 
 
-def refresh(k, a, query, F, force=False):
+def refresh(k, a, query, F, force=False, computed=False, prices=None):
     """→ (新しい区分, 理由)。理由があれば HOLD"""
     seen = {}
     parts = [x.strip() for x in query.split("／") if x.strip()]
@@ -188,19 +192,28 @@ def refresh(k, a, query, F, force=False):
     if not force and n < (a.get("filtered_n") or 0) * 0.5:
         return None, f"件数が半分未満（{k}: {a.get('filtered_n')}→{n}）"
     low = n < MIN_SAMPLE
-    if not force and low != bool(a.get("insufficient")):
+    if not (force or computed) and low != bool(a.get("insufficient")):
         return None, f"20件の境をまたぐ（{k}: {a.get('filtered_n')}→{n}）"
     med = None if low else int(statistics.median(f))
     if not force and med and a.get("median") and abs(med / a["median"] - 1) > 0.25:
         return None, f"中央値の変化が大きい（{k}: {fmt(a['median'])}→{fmt(med)}）"
-    if not force and n and not a.get("filtered_n"):
+    if not (force or computed) and n and not a.get("filtered_n"):
         return None, f"0件→{n}件（{k}）"
+    if prices is not None:
+        prices[k] = [x["p"] for x in kept]
     b = dict(a)
     b.update(fetched_at=TODAY, end_date_from=ends[0] if ends else None, end_date_to=ends[-1] if ends else None,
              raw_n=len(seen), title_filtered_n=len(kept), filtered_n=n, median=med,
              q1=None if low else f[n // 4], q3=None if low else f[3 * n // 4],
              min=f[0] if f else None, max=f[-1] if f else None, insufficient=low)
     return b, None
+
+
+def distribution(d: dict, prices: dict) -> dict:
+    """外れ値を除く前の件数を、金額の境ごとに数える（counts は bounds より1つ多い）"""
+    ps = [p for k in d["from"] for p in prices[k]]
+    edges = [0, *d["bounds"], float("inf")]
+    return {**d, "n": len(ps), "counts": [sum(lo <= p < hi for p in ps) for lo, hi in zip(edges, edges[1:])]}
 
 
 def main():
@@ -246,7 +259,7 @@ def main():
             todo.append((oldest, slug, f, raw, y, src))
     todo.sort(key=lambda t: (t[0], t[1]))   # 古い順＝途中で打ち切っても古いページから更新される
     for oldest, slug, f, raw, y, src in todo:
-        new, prev_q, bad = {}, "", None
+        new, prev_q, bad, prices, computed = {}, "", None, {}, slug in reg.get("computed", [])
         try:
             for k, a in y.items():
                 q = prev_q if a["query"].startswith("同上") else a["query"]
@@ -254,7 +267,7 @@ def main():
                 if not q:
                     bad = "検索語が「同上」だけ"
                     break
-                new[k], bad = refresh(k, a, q, F, o.force)
+                new[k], bad = refresh(k, a, q, F, o.force, computed, prices)
                 if bad:
                     break
         except (Stop, ValueError) as e:
@@ -262,7 +275,7 @@ def main():
         consts = {int(m.replace(",", "")) for m in NUM_RE.findall(src)}
         consts = {c for c in consts if c >= 1000 and not 2000 <= c <= 2035}
         consts |= {round(c * 1.1) for c in consts}          # 本文で計算している税込価格
-        bad = bad or (None if o.force else order_flips(y, new, consts))
+        bad = bad or (None if o.force or computed else order_flips(y, new, consts))
         if bad:
             holds.append((oldest, slug, bad))
             continue
@@ -273,6 +286,8 @@ def main():
         if not o.dry_run:
             d = json.loads(raw)
             d["yahoo"] = new
+            if (d.get("distribution") or {}).get("from"):
+                d["distribution"] = distribution(d["distribution"], prices)
             ind = 1 if raw.startswith('{\n "') else 2
             f.write_text(json.dumps(d, ensure_ascii=False, indent=ind) + ("\n" if raw.endswith("\n") else ""), encoding="utf-8")
             pg = f.parent / "page.tsx"

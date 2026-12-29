@@ -1514,3 +1514,11 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - `refresh-article-yahoo.py`：件数がちょうど20件のとき、定型文「20件未満」を直書きと誤判定して HOLD していたのを修正。
 - HOLD の残り4本：iwai-tradition-wine-cask・nagahama-inazuma・ancnoc-12-teika・yabu-whisky-teika。
 - build（heap8192・go ファイル後 共有ロック 09:33〜09:42 に2回）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。source 0655c4502・9a007a244・7b7991bd5／deploy 0342e1636fb → 10:07 本番確認（push から24分・空コミットなし）。Indexing 1本（jack-daniels）。
+
+### 2026-12-29 朝（G・tomomi-2）古い記事のデータ取り直しと週次登録（8頁）
+- 週次登録（data/article-yahoo-weekly.json）64→68本：furui-whisky-kachi・ichirosu-wwr-kaitori・wild-turkey-kaitori・grants-kaitori を追加。止まっていた iwai-tradition-wine-cask・nagahama-inazuma・ancnoc-12-teika・yabu-whisky-teika も再開。8頁とも本文を data.json からの計算に変え、中央値あり（20件以上）・なしの両方に対応した。
+- 新しい `computed`（登録表）：この一覧の記事は、20件境界・0件⇔n件・大小関係の逆転では HOLD しない。25%変化・半減・件数再現・直書き検査は残る。⚠️本文に数値を直書きしたら computed から外すこと。
+- `distribution`（data.json）：from・bounds を置くと価格帯の件数も再計算する（furui が使用）。
+- 主な値（取得 12/29）：furui は抽出条件も作り直したため前回（11/17）と単純比較しない。WWR 6,050円（n=157）。ワイルドターキー13年 23,999円（n=50）・レアブリード 3,630円（「レア・ブリード」表記の漏れを修正）・8年 2,285円（n=32・新たに中央値）。アンノック12年は n=17 で中央値を取り下げ。養父は 0→5件。
+- ストックラボの WWR・MWR 個別ページは、12/29 の HTML に月別実績グラフが見当たらない（12/23・24 は掲載あり）。WWR は「12/23 に確認した記載」に改めた。🔁 ichirosu-mwr-kaitori の月別グラフも次回同じ扱いにするか確認。
+- grantswhisky.com は年齢確認画面だけで本文を開けず＝確認日 11/13 のまま。

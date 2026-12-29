@@ -3,11 +3,12 @@ import Link from "next/link";
 import data from "./data.json";
 
 // 2026-11-13 新規「グランツ 買取」受け皿（kw-expansion・手書き＝週次再生成の対象外）。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
+// 2026-12-29 取り直し・週次（scripts/refresh-article-yahoo.py・computed）の対象にした。手で更新するのは data.json の examples だけ。
+// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。条件は出品タイトルを目視で確認して設定した。
 //    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
-//    6つの検索語の結果（重複除去 277件）を合わせ、区分ごとに require/exclude で絞り込み。他銘柄との組み合わせ（「/」表記・他銘柄名）は除外。
+//    6つの検索語の結果を重複を除いて合わせ、区分ごとに require/exclude で絞り込み。他銘柄との組み合わせ（「/」表記・他銘柄名）は除外。
 //    中央値を出すのはロイヤル12年・21年・ファイネスト（n>=20）。18年・トリプルウッド各種は n<20 で件数と範囲のみ。
-// 製品・蒸溜所の情報は Grant's 公式サイト（英語・/en/）の記載のみ（2026-11-13 確認）。日本語ページは無く、度数・容量の公式記載も無い。
+// 製品・蒸溜所の情報は Grant's 公式サイト（英語・/en/）の記載のみ（2026-11-13 確認。12/29 は年齢確認の画面だけが返り本文を開けず＝確認日は 11/13 のまま）。日本語ページは無く、度数・容量の公式記載も無い。
 
 type Agg = {
   label: string;
@@ -41,12 +42,15 @@ const yTw = Y["triple-wood"];
 const yTw8 = Y["triple-wood-8"];
 const yTw12 = Y["triple-wood-12"];
 const yTwS = Y["triple-wood-smoky"];
-const fetchedAt = yRoyal?.fetched_at ?? "2026-11-13";
+const ex = data.examples;
+const fetchedAt = yRoyal?.fetched_at ?? ex.checked_at;
+const twAll = [yTw, yTw8, yTw12, yTwS].filter((a) => a && a.min && a.max);
+const twRange = `${yenFmt(Math.min(...twAll.map((a) => a.min as number)))}〜${yenFmt(Math.max(...twAll.map((a) => a.max as number)))}`;
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `グランツの買取相場【2026年11月】ロイヤル12年 ${med("royal-12") ?? "集計中"}・21年 ${med("21") ?? "集計中"}｜ヤフオク落札中央値`,
+  title: `グランツの買取相場【2026年12月】ロイヤル12年 ${med("royal-12") ?? "集計中"}・21年 ${med("21") ?? "集計中"}｜ヤフオク落札中央値`,
   description: `グランツ（Grant's）の買取相場を、ヤフオクの落札データで掲載しています。ロイヤル12年の落札中央値は${med("royal-12") ?? "集計中"}、21年（陶器ボトル）は${med("21") ?? "集計中"}、ファイネストは${med("finest") ?? "集計中"}。トリプルウッド・18年の落札例、公式サイトの製品情報、売る前の確認事項をまとめています。`,
   alternates: { canonical: "/articles/grants-kaitori/" },
 };
@@ -64,7 +68,7 @@ const faqs = [
   },
   {
     q: "グランツ トリプルウッドはいくらで売れますか？",
-    a: `トリプルウッドの1本出品は、年数表記なし${yTw?.filtered_n ?? 0}件・8年${yTw8?.filtered_n ?? 0}件・12年${yTw12?.filtered_n ?? 0}件・スモーキー${yTwS?.filtered_n ?? 0}件と少なく、中央値は出していません。落札額は500円〜3,400円の範囲でした。現行品のため、ほかのお酒とまとめて査定に出すと手間が減ります。`,
+    a: `トリプルウッドの1本出品は、年数表記なし${yTw?.filtered_n ?? 0}件・8年${yTw8?.filtered_n ?? 0}件・12年${yTw12?.filtered_n ?? 0}件・スモーキー${yTwS?.filtered_n ?? 0}件と少なく、中央値は出していません。落札額は${twRange}の範囲でした（外れ値を除く）。現行品のため、ほかのお酒とまとめて査定に出すと手間が減ります。`,
   },
   {
     q: "「ファミリーリザーブ」と「トリプルウッド」は同じものですか？",
@@ -72,7 +76,7 @@ const faqs = [
   },
   {
     q: "特級表記の古いグランツも売れますか？",
-    a: "ロイヤル12年・ファイネストの出品の多くは「特級」と表記された古いボトルで、今回の集計に含めています。紙封の付いたスタンドファスト ファイネストは3,000円・5,500円で落札された例がありました。液面の低下を記載した出品は集計から除いています。",
+    a: `ロイヤル12年・ファイネストには「特級」「古酒」と表記された古いボトルの出品が多く、今回の集計に含めています。紙封の付いたスタンドファスト ファイネストは${ex.paper_seal.map(yenFmt).join("・")}で落札された例がありました（${fmtDate(ex.checked_at)}確認）。液面の低下を記載した出品は集計から除いています。`,
   },
 ];
 
@@ -143,7 +147,7 @@ export default function GrantsKaitoriPage() {
               {ok(y21) && <li><strong>21年 陶器ボトル（750ml）</strong>のヤフオク落札中央値は<strong>{med("21")}</strong>です（n={y21.filtered_n}件・中央の半数は{yenFmt(y21.q1 as number)}〜{yenFmt(y21.q3 as number)}）。</li>}
               {ok(yRoyal) && <li><strong>ロイヤル 12年（750/760ml）</strong>は<strong>{med("royal-12")}</strong>です（n={yRoyal.filtered_n}件・中央の半数は{yenFmt(yRoyal.q1 as number)}〜{yenFmt(yRoyal.q3 as number)}）。</li>}
               {ok(yFin) && <li><strong>ファイネスト／スタンドファスト（750/760ml）</strong>は<strong>{med("finest")}</strong>です（n={yFin.filtered_n}件）。</li>}
-              <li><strong>18年</strong>・<strong>トリプルウッド</strong>は件数が少ないため中央値を出していません（18年の落札額は{range(y18)}）。</li>
+              <li>{ok(y18) ? <><strong>18年</strong>は<strong>{med("18")}</strong>です（n={y18.filtered_n}件）。<strong>トリプルウッド</strong>は件数が少ないため中央値を出していません。</> : <><strong>18年</strong>・<strong>トリプルウッド</strong>は件数が少ないため中央値を出していません（18年の落札額は{range(y18)}）。</>}</li>
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -159,7 +163,7 @@ export default function GrantsKaitoriPage() {
 
           <h2 id="current-price">1. 落札価格の中央値（ロイヤル12年・21年・ファイネスト）</h2>
           <p>
-            ヤフオクの落札済み出品を「グランツ ウイスキー」「グランツ ロイヤル」「グランツ 21年」などの6つの検索語で取得し、重複を除いた{yRoyal?.raw_n ?? 0}件のタイトルを1件ずつ確認しました。
+            ヤフオクの落札済み出品を「グランツ ウイスキー」「グランツ ロイヤル」「グランツ 21年」などの6つの検索語で取得し、重複を除いた{yRoyal?.raw_n ?? 0}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             「グランツ」を含んでもウイスキー以外の出品（広告・グラスなど）、ほかの銘柄と組み合わせたセット、ミニボトル、液面の低下を記載した出品は除いています。
             区分ごとにIQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
@@ -186,13 +190,13 @@ export default function GrantsKaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。約6か月分の落札が集計対象です。容量・度数はヤフオクの出品表記によります（公式サイトに記載がないため）。
+            ※取得日 {fetchedAt}。直近約6か月の落札が集計対象です。容量・度数はヤフオクの出品表記によります（公式サイトに記載がないため）。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
           <ul>
-            <li><strong>ロイヤル12年</strong>: 出品の多くが「特級」表記の古いボトルです。「70年代」「80年代」と書かれた出品のうち2件は4,200円・3,500円で落札され、外れ値として中央値の計算から除いています。</li>
+            <li><strong>ロイヤル12年</strong>: 「特級」「古酒」と表記された古いボトルの出品が多く見られます。{fmtDate(ex.checked_at)}の確認では、「特級 70年代」「特級 80年代」と書かれた2件がいずれも{yenFmt(ex.royal_old)}で落札され、外れ値として中央値の計算から除いています。</li>
             <li><strong>21年</strong>: 「キャッスルグラント」「陶器ボトル」と書かれた出品が中心です。総重量（グラム）を記載した出品が多く見られました。</li>
-            <li><strong>ファイネスト</strong>: 500円〜2,000円の出品が大半です。「スタンドファスト」表記の出品は671円〜6,655円と幅があり、紙封付きの2件は3,000円・5,500円でした。</li>
+            <li><strong>ファイネスト</strong>: {ok(yFin) ? `中央の半数は${yenFmt(yFin.q1 as number)}〜${yenFmt(yFin.q3 as number)}です。` : `落札額は${range(yFin)}です。`}「スタンドファスト」表記の出品は{ex.stand_fast.map(yenFmt).join("〜")}と幅があり、紙封付きの2件は{ex.paper_seal.map(yenFmt).join("・")}でした（{fmtDate(ex.checked_at)}確認）。</li>
           </ul>
 
           <h2 id="triple-wood">2. トリプルウッドの落札例</h2>
@@ -220,7 +224,7 @@ export default function GrantsKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">※スモーキーは「終売品」と書かれた1件（3,400円）を外れ値として除いています。スモーキーは公式サイトの製品一覧には掲載されていません（{off.checked_at}確認）。</p>
+          <p className="text-xs text-warm-gray">※スモーキーは「終売品」と書かれた1件（{yenFmt(ex.smoky_discontinued)}・{fmtDate(ex.checked_at)}確認）を外れ値として除いています。スモーキーは公式サイトの製品一覧には掲載されていません（{off.checked_at}確認）。</p>
 
           <h2 id="about">3. グランツとは（公式情報）</h2>
           <ul>
@@ -268,7 +272,7 @@ export default function GrantsKaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>Grant&apos;s 公式「<a href={off.top} className={linkCls} rel="noopener" target="_blank">Blended Scotch Whisky Collection</a>」「<a href={off.triple_wood} className={linkCls} rel="noopener" target="_blank">Triple Wood</a>」「<a href={off.triple_wood_8} className={linkCls} rel="noopener" target="_blank">Triple Wood 8</a>」「<a href={off.triple_wood_12} className={linkCls} rel="noopener" target="_blank">Triple Wood 12</a>」「<a href={off.distillery} className={linkCls} rel="noopener" target="_blank">Our Distillery</a>」（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yRoyal?.query}」（各最大150件・重複除去後{yRoyal?.raw_n ?? 0}件）。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{yRoyal?.query}」（各最大150件・重複除去後{yRoyal?.raw_n ?? 0}件）。絞り込みの条件は、出品タイトルを目視で確認して設定しています。IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

@@ -7,14 +7,16 @@ import data from "./data.json";
 // それまでワインウッドリザーブ（WWR）は /articles/ichirosu-mwr-kaitori/ の【参考】行にしか無く、専用の受け皿が無かった。
 // ⚠️ 数値は data.json（11/7 にヤフオクを1回取得・タイトル目視済み／各店ページを11/7に確認）だけを使う。
 // 2026-12-23 ヤフオク取り直し（終了 10/10〜12/22）・6店の掲示を再照合（変更は LINXAS のみ：WWR 5,000→4,000円・MWR 6,500→5,000円）・JWIC 再確認。
+// 2026-12-29 ヤフオクを週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。6店の掲示を再照合（金額の変更なし）。
 // ⚠️ 終売・生産終了は、メーカーの発表を確認できていないため断定しない（11/7 時点）。
 
 type MedianRec = { median?: number | null; filtered_n?: number | null; fetched_at?: string; insufficient?: boolean; query_used?: string };
 const m = medians as unknown as Record<string, MedianRec | undefined>;
 
-const y = data.yahoo;
+const y = data.yahoo.wwr;
+const hist = data.yahoo_history;
 const yen = (v: number) => `${v.toLocaleString("ja-JP")}円`;
-const wwrMedian = !y.insufficient && y.filtered_n >= 20 ? y.median : null;
+const wwrMedian: number | null = !y.insufficient && y.filtered_n >= 20 ? y.median : null;
 
 const mwrRec = m["ichirosu-mwr"];
 const mwr =
@@ -26,21 +28,22 @@ const stores = data.stores;
 const storeLow = Math.min(...stores.map((s) => s.low));
 const storeHigh = Math.max(...stores.map((s) => s.high));
 const checked = data.stores_checked_at;
-const UPDATED = "2026-12-23";
-// 終売情報は 11/7 の確認のまま。JWIC（発売年・受賞歴）は 12/23 に再確認
+const UPDATED = y.fetched_at > checked ? y.fetched_at : checked;
+const checkedJa = `${checked.slice(0, 4)}年${Number(checked.slice(5, 7))}月${Number(checked.slice(8, 10))}日`;
+// 終売情報は 11/7 の確認のまま。JWIC（発売年・受賞歴）は 12/29 に再確認
 const SHUUBAI_CHECKED = "2026-11-07";
-const JWIC_CHECKED = "2026-12-23";
+const JWIC_CHECKED = "2026-12-29";
 
 export const metadata: Metadata = {
   title: "イチローズモルト ワインウッドリザーブの買取価格・相場【2026年12月】4,000〜6,000円｜6店比較・ヤフオク中央値",
-  description: `イチローズモルト ワインウッドリザーブ（WWR）の買取価格を6店の掲示価格で比較（2026年12月23日確認・${yen(storeLow)}〜${yen(storeHigh)}）。ヤフオク落札中央値${wwrMedian ? yen(wwrMedian) : "（集計中）"}、MWRとの差、箱なしの扱い、終売情報の確認結果を掲載しています。`,
+  description: `イチローズモルト ワインウッドリザーブ（WWR）の買取価格を6店の掲示価格で比較（${checkedJa}確認・${yen(storeLow)}〜${yen(storeHigh)}）。ヤフオク落札中央値${wwrMedian ? yen(wwrMedian) : "（集計中）"}、MWRとの差、箱なしの扱い、終売情報の確認結果を掲載しています。`,
   alternates: { canonical: "/articles/ichirosu-wwr-kaitori/" },
 };
 
 const faqs = [
   {
     q: "イチローズモルト ワインウッドリザーブの買取価格はいくらですか？",
-    a: `2026年12月23日に確認した買取店6店の掲示価格は${yen(storeLow)}〜${yen(storeHigh)}です（大黒屋・LINXAS 4,000円、リカスタ 4,500円、キングラムリカー 5,000円、ストックラボ 5,000〜6,000円、買取大吉 6,000円）。掲示価格は各店の参考価格で、実際の査定額は状態・付属品・在庫状況により変わります。`,
+    a: `${checkedJa}に確認した買取店6店の掲示価格は${yen(storeLow)}〜${yen(storeHigh)}です（大黒屋・LINXAS 4,000円、リカスタ 4,500円、キングラムリカー 5,000円、ストックラボ 5,000〜6,000円、買取大吉 6,000円）。掲示価格は各店の参考価格で、実際の査定額は状態・付属品・在庫状況により変わります。`,
   },
   {
     q: "ヤフオクではいくらで落札されていますか？",
@@ -54,7 +57,7 @@ const faqs = [
   },
   {
     q: "ミズナラウッドリザーブ（MWR）とどちらが高く売れますか？",
-    a: "2026年12月23日に確認した6店では、同じ店の比較でMWRがWWRと同額か高い掲示でした（キングラムリカーは MWR 6,500円／WWR 5,000円、大黒屋・LINXASは MWR 5,000円／WWR 4,000円、リカスタは MWR 5,000円／WWR 4,500円、買取大吉とストックラボは同額）。ヤフオクの落札中央値もMWRのほうが高い水準です。",
+    a: `${checkedJa}に確認した6店では、同じ店の比較でMWRがWWRと同額か高い掲示でした（キングラムリカーは MWR 6,500円／WWR 5,000円、大黒屋・LINXASは MWR 5,000円／WWR 4,000円、リカスタは MWR 5,000円／WWR 4,500円、買取大吉とストックラボは同額）。${wwrMedian && mwr && (mwr.median as number) > wwrMedian ? "ヤフオクの落札中央値もMWRのほうが高い水準です。" : ""}`,
   },
   {
     q: "箱なしでも買い取ってもらえますか？",
@@ -86,7 +89,7 @@ function FaqSchema() {
 }
 
 const tocItems = [
-  { id: "store-prices", label: "1. 買取店6店の掲示価格（2026年12月23日確認）" },
+  { id: "store-prices", label: `1. 買取店6店の掲示価格（${checkedJa}確認）` },
   { id: "yahoo", label: "2. ヤフオク落札中央値とMWRとの比較" },
   { id: "trend", label: "3. 買取価格の推移（ストックラボの月別実績）" },
   { id: "about", label: "4. ワインウッドリザーブについて確認できた事実" },
@@ -125,7 +128,7 @@ export default function IchirosuWwrKaitoriPage() {
               {wwrMedian && (
                 <li>ヤフオクの落札中央値は <strong>{yen(wwrMedian)}</strong>（n={y.filtered_n}件・{y.fetched_at} 集計）です。業者の買取額はここから手数料等を引いた水準になります。</li>
               )}
-              <li>同じリーフシリーズのミズナラウッドリザーブ（MWR）と比べると、掲示価格・落札価格ともにWWRがやや低い水準です。</li>
+              <li>同じリーフシリーズのミズナラウッドリザーブ（MWR）と比べると、掲示価格{wwrMedian && mwr && (mwr.median as number) > wwrMedian ? "・落札価格ともに" : "は"}WWRがやや低い水準です。</li>
               <li>終売・生産終了について、製造元の発表は <strong>確認できていません</strong>（{SHUUBAI_CHECKED} 時点）。</li>
             </ul>
           </div>
@@ -139,7 +142,7 @@ export default function IchirosuWwrKaitoriPage() {
             </ul>
           </div>
 
-          <h2 id="store-prices">1. 買取店6店の掲示価格（2026年12月23日確認）</h2>
+          <h2 id="store-prices">1. 買取店6店の掲示価格（{checkedJa}確認）</h2>
           <p>
             各買取店が自社サイトに掲示しているワインウッドリザーブ（700ml）の参考買取価格を、PeatBid編集部が {checked} に各ページで確認した値です。
             「店舗側の更新日」は各ページに記載されている価格の更新日で、記載がない店は「日付表記なし」としています。
@@ -164,8 +167,8 @@ export default function IchirosuWwrKaitoriPage() {
           </div>
           <p>
             最も低いのは大黒屋とLINXASの4,000円、最も高いのは買取大吉の6,000円です。
-            LINXASの掲示は10月6日更新の価格表では5,500円でしたが、11月2日更新で5,000円、12月17日更新で4,000円と下がっています。
-            リカスタも10月25日の当サイト確認時の4,800円から、11月7日は4,500円になっていました（12月23日も4,500円）。掲示価格は月単位で動くため、売却前に最新の掲示を確認してください。
+            LINXASの掲示は10月6日更新の価格表では5,500円でしたが、11月2日更新で5,000円、12月17日更新で4,000円と下がっています（12月28日更新でも4,000円）。
+            リカスタも10月25日の当サイト確認時の4,800円から、11月7日は4,500円になっていました（12月29日も4,500円）。掲示価格は月単位で動くため、売却前に最新の掲示を確認してください。
           </p>
           <h3 id="vs-mwr">同じ店のミズナラウッドリザーブ（MWR）との比較</h3>
           <div className="table-wrapper">
@@ -193,7 +196,7 @@ export default function IchirosuWwrKaitoriPage() {
           {wwrMedian ? (
             <>
               <p>
-                ヤフオクで「{y.query_used}」と検索した落札結果（直近の{y.raw_n}件）から、出品タイトルに「ワインウッド」「WWR」等を含み、
+                ヤフオクで「{y.query}」と検索した落札結果（直近の{y.raw_n}件）から、出品タイトルに「ワインウッド」「WWR」等を含み、
                 セット・複数本・空瓶・ミニボトル・ミズナラウッドリザーブとの組み合わせ・700ml以外を除いた{y.title_filtered_n}件を対象に、
                 IQRで外れ値を除いた中央値を算出しました。
               </p>
@@ -222,7 +225,7 @@ export default function IchirosuWwrKaitoriPage() {
               </div>
               <p className="text-xs text-warm-gray">
                 ※{y.end_date_from}〜{y.end_date_to}に終了した落札価格・IQR外れ値除去後の中央値です。これは個人間で落札された市場価格であり、業者の買取額はここから手数料等を引いた水準になります。
-                WWRの外れ値除去後の範囲は {yen(y.min)}〜{yen(y.max)} です。
+                {y.min && y.max ? `WWRの外れ値除去後の範囲は ${yen(y.min)}〜${yen(y.max)} です。` : ""}
                 MWRの値は当サイトの週次集計（検索語「{mwrRec?.query_used ?? "イチローズモルト MWR 700ml"}」・タイトルでの絞り込みなし）によるもので、集計日と方法がWWRと異なるため参考比較です。
               </p>
             </>
@@ -236,13 +239,13 @@ export default function IchirosuWwrKaitoriPage() {
 
           <h2 id="trend">3. 買取価格の推移（ストックラボの月別実績）</h2>
           <p>
-            ストックラボは、ワインウッドリザーブの自社買取実績の月別中央値（{data.stocklab_monthly.range}）を公開しています。同社ページの記載によると、
-            期間内の最高は <strong>{data.stocklab_monthly.high}</strong>、最低は <strong>{data.stocklab_monthly.low}</strong>、直近は <strong>{data.stocklab_monthly.latest}</strong> です
-            （同社グラフの更新 {data.stocklab_monthly.page_updated}・当サイト確認 {checked}）。
+            ストックラボは、ワインウッドリザーブの自社買取実績の月別中央値（{data.stocklab_monthly.range}）を同社ページに掲載していました。{data.stocklab_monthly.last_seen} に当サイトが確認した記載では、
+            期間内の最高は <strong>{data.stocklab_monthly.high}</strong>、最低は <strong>{data.stocklab_monthly.low}</strong>、直近は <strong>{data.stocklab_monthly.latest}</strong> でした
+            （同社グラフの更新 {data.stocklab_monthly.page_updated}）。{checked} に同じページを確認したところ、月別実績の掲載は見当たりませんでした。
           </p>
           <p>
-            直近の実績（4,500円）と同社の現在の掲示（5,000〜6,000円）には差があり、掲示価格はあくまで上限寄りの参考値と考えられます。
-            当サイトのヤフオク集計では、WWRの落札中央値は{y.previous.fetched_at}の{yen(y.previous.median)}（n={y.previous.filtered_n}件）から、{y.fetched_at}は{yen(y.median)}（n={y.filtered_n}件）になっています。
+            {data.stocklab_monthly.last_seen} に確認した直近の実績（4,500円）と同社の現在の掲示（5,000〜6,000円）には差があり、掲示価格はあくまで上限寄りの参考値と考えられます。
+            当サイトのヤフオク集計によるWWRの落札中央値は、{hist.map((h) => `${h.fetched_at} ${yen(h.median)}（n=${h.filtered_n}件）`).join("、")}{wwrMedian ? `、${y.fetched_at} ${yen(wwrMedian)}（n=${y.filtered_n}件）` : ""}と推移しています。
           </p>
 
           <h2 id="about">4. ワインウッドリザーブについて確認できた事実</h2>
@@ -280,7 +283,7 @@ export default function IchirosuWwrKaitoriPage() {
           <h2 id="takaku-uru">7. 売却前に確認したいこと</h2>
           <ol>
             <li><strong>品名を正確に伝える</strong>: ミズナラウッドリザーブ（MWR）と同じリーフシリーズのため、取り違えに注意してください。ラベルの「Wine Wood Reserve」の表記で判別できます。</li>
-            <li><strong>複数店の掲示を比べる</strong>: 2026年12月23日時点で、同じ700mlでも4,000円と6,000円の店があります。</li>
+            <li><strong>複数店の掲示を比べる</strong>: {checkedJa}時点で、同じ700mlでも4,000円と6,000円の店があります。</li>
             <li><strong>箱を残しておく</strong>: 箱の有無で価格を分けて掲示している店があります。</li>
             <li><strong>ほかのイチローズモルトとまとめて査定に出す</strong>: MWR・ホワイトラベル・ダブルディスティラリーズを同じ店が掲示しているため、まとめて見積もりを取ると比較しやすくなります。</li>
           </ol>
@@ -310,7 +313,7 @@ export default function IchirosuWwrKaitoriPage() {
             <li>
               <a href="https://jwic.jp/distillery/chichibu/" target="_blank" rel="noopener noreferrer nofollow" className={linkCls}>JWIC（ジャパニーズウイスキーインフォメーションセンター）秩父蒸溜所</a>（発売年・受賞歴。{JWIC_CHECKED} 確認）
             </li>
-            <li>ヤフオク落札データ: PeatBid集計（検索語「{y.query_used}」・{y.fetched_at} 取得・<Link href="/methodology/" className={linkCls}>算出方法</Link>）</li>
+            <li>ヤフオク落札データ: PeatBid集計（検索語「{y.query}」・{y.fetched_at} 取得・<Link href="/methodology/" className={linkCls}>算出方法</Link>）</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

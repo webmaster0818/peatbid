@@ -8,6 +8,7 @@ import data from "./data.json";
 //   比較：シェリーピーテッド 6,000（43%・年数表記なし）／10年 ピーテッド 9,600（40%）／16年 16,000（43%）＝いずれも税別・同社商品ページ。
 //   受賞：三陽物産 PR TIMES 000000019.000060718（2025/12/22）＝WWA 2026 スコットランド地区で 10年 ピーテッドが「シングルモルト（12年以下）部門」カテゴリー・ウィナー。
 //   発売日・価格改定日の記載なし＝書かない。税込は当サイト計算（×1.1）。
+// 2026-12-29 公式4ページ再確認（変更なし）。20件以上・未満の両方の表示に対応（週次・computed）。
 // ⚠️ 落札額はこのディレクトリの data.json（ヤフオク落札の実測値・タイトル目視）のみ。
 
 type Agg = {
@@ -36,7 +37,7 @@ const range = (a: Agg | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const y = Y["700"];
 const med = ok(y) ? yenFmt(y.median as number) : null;
-const fetchedAt = y?.fetched_at ?? "2026-12-10";
+const fetchedAt = y?.fetched_at ?? data.official.checked_at;
 
 const P_EX = 5800; // 希望小売価格（税別）
 const P_IN = 6380; // 当サイト計算（消費税10%）
@@ -44,8 +45,8 @@ const P_IN = 6380; // 当サイト計算（消費税10%）
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `アンノック 12年の定価｜希望小売価格5,800円（税別）とヤフオク落札中央値${med ?? ""}`,
-  description: `アンノック 12年（700ml・40%）の定価は、日本の販売元・三陽物産の商品ページで希望小売価格5,800円（税別）です。ヤフオクの落札中央値（${med ?? "集計中"}）と、16年・ピーテッド2種との価格比較を掲載しています。`,
+  title: `アンノック 12年の定価｜希望小売価格5,800円（税別）と${med ? `ヤフオク落札中央値${med}` : "ヤフオクの落札額"}`,
+  description: `アンノック 12年（700ml・40%）の定価は、日本の販売元・三陽物産の商品ページで希望小売価格5,800円（税別）です。ヤフオクの${med ? `落札中央値（${med}）` : `落札額（${range(y)}）`}と、16年・ピーテッド2種との価格比較を掲載しています。`,
   alternates: { canonical: "/articles/ancnoc-12-teika/" },
 };
 
@@ -62,7 +63,7 @@ const faqs = [
     q: "ヤフオクではいくらで落札されていますか？",
     a: y && ok(y)
       ? `当サイトが ${fetchedAt} に集計した700ml単品の落札中央値は${med}（n=${y.filtered_n}件・範囲${range(y)}）でした。`
-      : "当サイトの集計では20件に届かず、中央値は出していません。",
+      : `当サイトが ${fetchedAt} に集計した700ml単品の落札は${y?.filtered_n ?? 0}件で、範囲は${range(y)}でした。20件に届かないため、中央値は出していません。`,
   },
   {
     q: "ピーテッドのアンノックとは価格が違いますか？",
@@ -91,7 +92,7 @@ function FaqSchema() {
 
 const tocItems = [
   { id: "teika", label: "1. アンノック 12年の定価と商品情報" },
-  { id: "souba", label: "2. ヤフオクの落札中央値と定価の差" },
+  { id: "souba", label: "2. ヤフオクの落札額と定価の差" },
   { id: "hikaku", label: "3. 16年・ピーテッド2種との価格比較" },
   { id: "faq", label: "4. よくある質問" },
   { id: "sources", label: "5. 出典・集計方法" },
@@ -120,7 +121,8 @@ export default function Ancnoc12TeikaPage() {
             <p className="font-bold text-ink mb-2">定価と落札の概要</p>
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li>アンノック 12年の希望小売価格は<strong>700ml {yenFmt(P_EX)}（税別）</strong>です（販売元・三陽物産の商品ページ、{off.checked_at}確認）。</li>
-              {med && y && <li>ヤフオクの落札中央値は<strong>{med}</strong>（n={y.filtered_n}件）で、税込換算の希望小売価格（{yenFmt(P_IN)}）の半分前後でした。</li>}
+              {med && y && <li>ヤフオクの落札中央値は<strong>{med}</strong>（n={y.filtered_n}件）で、税込換算の希望小売価格（{yenFmt(P_IN)}）の約{Math.round(((y.median as number) / P_IN) * 100)}%でした。</li>}
+              {!med && y && y.min && y.max && <li>ヤフオクで確認できた700ml単品の落札は<strong>{y.filtered_n}件・{range(y)}</strong>で、税込換算の希望小売価格（{yenFmt(P_IN)}）の約{Math.round((y.min / P_IN) * 100)}〜{Math.round((y.max / P_IN) * 100)}%でした（20件未満のため中央値は出していません）。</li>}
               <li>同じ蒸溜所の国内品では最も低い価格で、16年（16,000円・税別）の約3分の1です。</li>
             </ul>
           </div>
@@ -159,7 +161,7 @@ export default function Ancnoc12TeikaPage() {
             ストレートや少量の加水のほか、ハイボールにも向く一本として紹介されています。
           </p>
 
-          <h2 id="souba">2. ヤフオクの落札中央値と定価の差</h2>
+          <h2 id="souba">2. ヤフオクの落札額と定価の差</h2>
           <p>
             ヤフオクの落札済みオークションを「アンノック 12年」「アンノック12年」「ancnoc 12」で検索し、重複を除いた{y?.raw_n}件のタイトルを、銘柄名・容量・除外する語の条件で絞り込みました。
             2本以上のセットやまとめ売り、ピートハートなど別のボトルを除き、700mlの単品だけを数えています。外れ値はIQR（四分位範囲の1.5倍）で除いています。
@@ -188,8 +190,15 @@ export default function Ancnoc12TeikaPage() {
           {y && ok(y) && y.q1 && y.q3 && (
             <p>
               落札中央値（{med}）は、税込換算の希望小売価格（{yenFmt(P_IN)}）の約{Math.round(((y.median as number) / P_IN) * 100)}%でした。
-              中央の半分は{yenFmt(y.q1)}〜{yenFmt(y.q3)}と幅が狭く、3,000円前後で落札される出品が多く見られました。
+              中央の半分は{yenFmt(y.q1)}〜{yenFmt(y.q3)}です。
               2本・3本のセット出品も多く見られたため、単品の水準を知りたい場合はこの表の値を目安にしてください。
+            </p>
+          )}
+          {y && !ok(y) && y.min && y.max && (
+            <p>
+              外れ値を除いた落札額は{range(y)}で、税込換算の希望小売価格（{yenFmt(P_IN)}）の約{Math.round((y.min / P_IN) * 100)}〜{Math.round((y.max / P_IN) * 100)}%でした。
+              件数が20件に届かないため、中央値は掲載していません。
+              2本・3本のセット出品も見られたため、単品の水準を知りたい場合はこの表の範囲を目安にしてください。
             </p>
           )}
 

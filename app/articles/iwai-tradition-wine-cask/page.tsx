@@ -7,6 +7,7 @@ import data from "./data.json";
 //   岩井 トラディション ワインカスク フィニッシュ＝750ml・瓶・40%・希望小売価格（税込）3,080円・JAN 4976881520486・
 //   販売店限定・本数限定・「年2回（7月・12月予定）製造の限定品」・公開日 2013.05.13・マルス山梨/穂坂ワイナリーの赤ワイン樽で1年以上追加熟成。
 //   比較：岩井 トラディション 750ml・40%・2,420円（税込）／シェリーカスク フィニッシュ 700ml・40%・3,630円（税込）・毎年1回の発売。
+// 2026-12-29 公式3ページ再確認（変更なし）。本文の落札額の説明は data.json からの計算にした（週次・computed）。
 //   税抜額は当サイト計算（3,080÷1.1＝2,800円）。発売開始年・製造本数は公式に記載なし＝書かない。
 // ⚠️ 落札額はこのディレクトリの data.json（ヤフオク落札の実測値・タイトル目視）のみ。n<20 のため中央値は出さない。
 
@@ -34,7 +35,9 @@ const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
 const range = (a: Agg | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
 const y = Y["750"];
-const fetchedAt = y?.fetched_at ?? "2026-12-08";
+const ok = (a: Agg | undefined): a is Agg => !!a && !a.insufficient && typeof a.median === "number" && a.filtered_n >= 20;
+const med = ok(y) ? yenFmt(y.median as number) : null;
+const fetchedAt = y?.fetched_at ?? data.official.checked_at;
 
 const P_IN = 3080; // 希望小売価格（税込）
 const P_EX = 2800; // 税抜（当サイト計算）
@@ -63,7 +66,7 @@ const faqs = [
   {
     q: "ヤフオクではいくらで落札されていますか？",
     a: y && y.filtered_n > 0
-      ? `当サイトが ${fetchedAt} に集計した750ml単品の落札は${y.filtered_n}件で、範囲は${range(y)}でした。20件に届かないため中央値は出していません。`
+      ? `当サイトが ${fetchedAt} に集計した750ml単品の落札は${y.filtered_n}件で、${med ? `中央値は${med}、範囲は${range(y)}でした。` : `範囲は${range(y)}でした。20件に届かないため中央値は出していません。`}`
       : "当サイトの検索では、単品の落札が確認できませんでした。",
   },
 ];
@@ -119,7 +122,7 @@ export default function IwaiTraditionWineCaskPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li>希望小売価格は<strong>750ml {yenFmt(P_IN)}（税込）</strong>です（本坊酒造 公式、{off.checked_at}確認）。</li>
               <li>販売店限定・本数限定で、<strong>年2回（7月・12月予定）</strong>製造される限定品と案内されています。</li>
-              {y && y.filtered_n > 0 && <li>ヤフオクで確認できた750ml単品の落札は<strong>{y.filtered_n}件・{range(y)}</strong>でした（20件未満のため中央値は出していません）。</li>}
+              {y && y.filtered_n > 0 && <li>ヤフオクで確認できた750ml単品の落札は<strong>{y.filtered_n}件・{range(y)}</strong>でした{med ? `（中央値 ${med}）` : "（20件未満のため中央値は出していません）"}。</li>}
               <li>掲載している価格は希望小売価格です。実際の店頭価格は販売店によって異なります。</li>
             </ul>
           </div>
@@ -189,12 +192,13 @@ export default function IwaiTraditionWineCaskPage() {
           <div className="table-wrapper">
             <table>
               <thead>
-                <tr><th>ボトル</th><th>件数</th><th>落札額の範囲</th><th>終了日の範囲</th></tr>
+                <tr><th>ボトル</th><th>落札中央値</th><th>件数</th><th>落札額の範囲</th><th>終了日の範囲</th></tr>
               </thead>
               <tbody>
                 {y && (
                   <tr>
                     <td><strong>岩井 トラディション ワインカスク フィニッシュ</strong>（750ml）</td>
+                    <td>{med ?? "データ不足（n<20）"}</td>
                     <td>n={y.filtered_n}件</td>
                     <td>{range(y)}</td>
                     <td>{fmtDate(y.end_date_from)}〜{fmtDate(y.end_date_to)}</td>
@@ -204,12 +208,12 @@ export default function IwaiTraditionWineCaskPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。20件未満のため中央値は掲載していません。
+            ※取得日 {fetchedAt}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。
           </p>
           {y && y.min && y.max && (
             <p>
-              落札額の範囲（{range(y)}）は、希望小売価格（税込{yenFmt(P_IN)}）をはさんだ水準でした。
-              公式では年2回の製造と案内されており、集計した範囲では希望小売価格を大きく上回る落札は確認できませんでした。
+              落札額の範囲（{range(y)}）は、{y.min < P_IN && y.max > P_IN ? `希望小売価格（税込${yenFmt(P_IN)}）をはさんだ水準でした` : y.max <= P_IN ? `希望小売価格（税込${yenFmt(P_IN)}）以下でした` : `希望小売価格（税込${yenFmt(P_IN)}）以上でした`}。
+              外れ値を除いた最高額は、希望小売価格の約{Math.round((y.max / P_IN) * 100)}%です。公式では年2回の製造と案内されています。
               単品の取引は手数料・送料の比重が大きくなるため、売却する場合は手取り額で比べることをおすすめします。
               ほかのマルスウイスキーの相場は<Link href="/articles/mars-komagatake-kaitori/" className={linkCls}>駒ヶ岳の買取価格</Link>にまとめています。
             </p>
