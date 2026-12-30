@@ -2,14 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-12-25 新規（kw-expansion queue・深夜04時の回）。手書き＝週次再生成の対象外。
+// 2026-12-25 新規（kw-expansion queue・深夜04時の回）。手書き。
+// 2026-12-30 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値はすべて data.json からの計算（20件以上／未満の両方に対応）。落札例（examples）だけは手で更新する。輸入元の3ページも 12/30 に再確認（PR TIMES は prtimes.com へ転送されるようになったため URL を更新）。
 // 5年ファーストリリースは輸入元サイトで「参考小売価格オープン」・完売。カスクストレングス バッチ1（16,280円）と、インフィニットロッホ／ボルサ（14,740円）は輸入元 PR TIMES の「目安小売価格」。バッチ2の国内価格は公式で未確認＝書かない。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const f1 = Y.first;
 
 export const metadata: Metadata = {
   title: "アードナッホー 5年の値段｜カスクストレングスは16,280円・初回品は完売",
@@ -137,17 +142,42 @@ export default function Ardnahoe5TeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札額</h2>
           <p>
-            2026年7月から12月に終わった1本ずつの出品から、5年ファーストリリースを抜き出しました。
+            終了から180日以内に落札された1本ずつの出品を、商品ごとに集計しました。
           </p>
           <div className="table-wrapper">
             <table>
               <thead>
-                <tr><th>出品の内容</th><th>落札額</th><th>終了日</th></tr>
+                <tr><th>商品</th><th>件数</th><th>中央値</th><th>落札額の範囲</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {Y.sold.map((s, i) => (
+                {Object.values(Y).map((a) => (
+                  <tr key={a.label}>
+                    <td>{a.label}</td>
+                    <td>{a.filtered_n}件</td>
+                    <td>{medOf(a) ? yenFmt(medOf(a) as number) : "—"}</td>
+                    <td>{rangeOf(a) ?? "落札なし"}</td>
+                    <td>{a.end_date_from && a.end_date_to ? `${fmtDate(a.end_date_from)}〜${fmtDate(a.end_date_to)}` : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">
+            ※取得日 {f1.fetched_at}。極端に離れた金額を除いた集計で、件数が20件に届かない商品は中央値を出していません。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。
+          </p>
+          <p>
+            同じ「5年」でも、版によって落札額は異なります。売るときは、バッチ番号と度数を伝えてください。
+          </p>
+          <p>5年 ファーストリリースの直近の落札例は次のとおりです（{data.examples_fetched_at}取得・上の集計で除いた金額を含みます）。</p>
+          <div className="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>落札例</th><th>落札額</th><th>終了日</th></tr>
+              </thead>
+              <tbody>
+                {data.examples.map((s, i) => (
                   <tr key={i}>
-                    <td>{s.label}</td>
+                    <td>5年 ファーストリリース 50%</td>
                     <td>{yenFmt(s.price)}</td>
                     <td>{fmtDate(s.end)}</td>
                   </tr>
@@ -155,15 +185,6 @@ export default function Ardnahoe5TeikaPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">
-            ※取得日 {Y.fetched_at}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。件数が少ないため、中央値は出していません。
-          </p>
-          <p>
-            15件の落札額は7,040〜12,100円です。完売した商品ですが、多くは8,000円前後にとどまります。同じ期間のインフィニットロッホは8件で7,148〜9,050円、ボルサは2件で7,700円と9,900円でした。初回品だからといって、高く売れるとは限りません。
-          </p>
-          <p>
-            カスクストレングス バッチ1の落札は2件で、15,500円と10,008円でした。度数61%と書かれた出品（バッチ2を含む）は7件あり、7,550〜14,200円です。どの版かで金額が変わるため、売るときはバッチ番号と度数を伝えてください。
-          </p>
 
           <h2 id="faq">4. よくある質問</h2>
           <div className="space-y-3 not-prose">
@@ -181,7 +202,7 @@ export default function Ardnahoe5TeikaPage() {
           <ul className="text-sm">
             <li>ジャパンインポートシステム プレスリリース <a href={off.cs} className={linkCls} rel="noopener" target="_blank">カスクストレングス バッチ1の入荷</a>（2026年4月13日）・<a href={off.isc} className={linkCls} rel="noopener" target="_blank">ISC2026の受賞と商品概要</a>（2026年6月8日）（いずれもPR TIMES・{off.checked_at}確認）</li>
             <li><a href={off.item} className={linkCls} rel="noopener" target="_blank">ジャパンインポートシステム「アードナッホー」商品ページ</a>（{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {f1.fetched_at}）。題名の条件で絞り込んでいます（条件は目視で設定）。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

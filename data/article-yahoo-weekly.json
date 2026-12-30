@@ -18,6 +18,8 @@
  "_computed_note": "本文の件数・金額・定価との比較がすべて data.json からの計算で、20件以上／未満の両方の表示がある記事。20件の境・0件からの増加・大小関係の逆転では止めない。",
  "computed": [
   "ancnoc-12-teika",
+  "ardbeg-10-cask-strength-teika",
+  "ardnahoe-5-teika",
   "furui-whisky-kachi",
   "grants-kaitori",
   "ichirosu-wwr-kaitori",
@@ -28,6 +30,7 @@
  ],
  "slugs": [
   "ancnoc-12-teika",
+  "ardbeg-10-cask-strength-teika",
   "ardbeg-15-teika",
   "ardbeg-bizarrebq",
   "ardbeg-dolce",
@@ -40,6 +43,7 @@
   "ardbeg-smokiverse",
   "ardbeg-spectacular",
   "ardbeg-unicorns-tale",
+  "ardnahoe-5-teika",
   "balblair-12-teika",
   "blantons-kaitori",
   "buffalo-trace-teika",

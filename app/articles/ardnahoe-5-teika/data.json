@@ -1,96 +1,174 @@
 {
   "slug": "ardnahoe-5-teika",
   "official": {
-    "cs": "https://prtimes.jp/main/html/rd/p/000000050.000111187.html",
-    "isc": "https://prtimes.jp/main/html/rd/p/000000058.000111187.html",
+    "cs": "https://prtimes.com/main/html/rd/p/000000050.000111187.html",
+    "isc": "https://prtimes.com/main/html/rd/p/000000058.000111187.html",
     "item": "https://www.jisys.co.jp/item/singlemaltwhisky/90.html",
-    "checked_at": "2026-12-25"
+    "checked_at": "2026-12-30"
   },
   "yahoo": {
-    "queries": [
-      "アードナッホー 5年",
-      "アードナッホー インフィニットロッホ",
-      "アードナッホー ボルサ",
-      "アードナッホー ウイスキー"
-    ],
-    "fetched_at": "2026-12-25",
-    "raw_n": 34,
-    "sold": [
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8195,
-        "end": "2026-12-20"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8470,
-        "end": "2026-12-13"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 10000,
-        "end": "2026-12-03"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8360,
-        "end": "2026-10-25"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 7700,
-        "end": "2026-10-19"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 7698,
-        "end": "2026-10-05"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8000,
-        "end": "2026-09-13"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 7900,
-        "end": "2026-09-12"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8910,
-        "end": "2026-09-10"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 12100,
-        "end": "2026-08-19"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 7040,
-        "end": "2026-08-16"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8250,
-        "end": "2026-08-14"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 7607,
-        "end": "2026-07-13"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 7535,
-        "end": "2026-07-13"
-      },
-      {
-        "label": "5年 ファーストリリース 50%",
-        "price": 8248,
-        "end": "2026-07-09"
+    "first": {
+      "label": "5年 ファーストリリース（イノーギュラルリリース・50%）",
+      "query": "アードナッホー",
+      "fetched_at": "2026-12-30",
+      "end_date_from": "2026-07-09",
+      "end_date_to": "2026-12-27",
+      "raw_n": 41,
+      "title_filtered_n": 16,
+      "filtered_n": 14,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 7040,
+      "max": 8910,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*アードナッホー)(?=.*5\\s*年)(?=.*(?:イノーギュラル|ファースト\\s*リリース))",
+        "exclude": "カスク\\s*ストレングス|cask\\s*strength|空|グラス",
+        "flags": "i",
+        "ml": [
+          700
+        ]
       }
-    ]
-  }
+    },
+    "cs1": {
+      "label": "5年 カスクストレングス バッチ1（60.9%）",
+      "query": "アードナッホー",
+      "fetched_at": "2026-12-30",
+      "end_date_from": "2026-08-06",
+      "end_date_to": "2026-09-03",
+      "raw_n": 41,
+      "title_filtered_n": 2,
+      "filtered_n": 2,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 10008,
+      "max": 15500,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*アードナッホー)(?=.*5\\s*年)(?=.*カスク\\s*ストレングス)(?=.*(?:バッチ\\s*(?:No\\.?)?\\s*1(?!\\d)|60\\.9))",
+        "exclude": "バッチ\\s*(?:No\\.?)?\\s*2|空|グラス",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    },
+    "cs61": {
+      "label": "5年 カスクストレングス（度数61%の表記・バッチ2を含む）",
+      "query": "アードナッホー",
+      "fetched_at": "2026-12-30",
+      "end_date_from": "2026-08-19",
+      "end_date_to": "2026-11-13",
+      "raw_n": 41,
+      "title_filtered_n": 7,
+      "filtered_n": 7,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 7550,
+      "max": 14200,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*アードナッホー)(?=.*5\\s*年)(?=.*カスク\\s*ストレングス)(?=.*(?:バッチ\\s*(?:No\\.?)?\\s*2|61(?:\\.0)?\\s*[%％度]))",
+        "exclude": "バッチ\\s*(?:No\\.?)?\\s*1(?!\\d)|60\\.9|空|グラス",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    },
+    "loch": {
+      "label": "インフィニットロッホ（50%）",
+      "query": "アードナッホー",
+      "fetched_at": "2026-12-30",
+      "end_date_from": "2026-07-27",
+      "end_date_to": "2026-12-20",
+      "raw_n": 41,
+      "title_filtered_n": 8,
+      "filtered_n": 8,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 7148,
+      "max": 9050,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*アードナッホー)(?=.*インフィニット\\s*ロッホ)",
+        "exclude": "空|グラス",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    },
+    "bholsa": {
+      "label": "ボルサ（50%）",
+      "query": "アードナッホー",
+      "fetched_at": "2026-12-30",
+      "end_date_from": "2026-09-13",
+      "end_date_to": "2026-10-26",
+      "raw_n": 41,
+      "title_filtered_n": 2,
+      "filtered_n": 2,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 7700,
+      "max": 9900,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*アードナッホー)(?=.*ボルサ)",
+        "exclude": "空|グラス",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    }
+  },
+  "examples": [
+    {
+      "price": 7700,
+      "end": "2026-12-27"
+    },
+    {
+      "price": 8195,
+      "end": "2026-12-20"
+    },
+    {
+      "price": 8470,
+      "end": "2026-12-13"
+    },
+    {
+      "price": 10000,
+      "end": "2026-12-03"
+    },
+    {
+      "price": 8360,
+      "end": "2026-10-25"
+    },
+    {
+      "price": 7700,
+      "end": "2026-10-19"
+    },
+    {
+      "price": 7698,
+      "end": "2026-10-05"
+    },
+    {
+      "price": 8000,
+      "end": "2026-09-13"
+    },
+    {
+      "price": 7900,
+      "end": "2026-09-12"
+    },
+    {
+      "price": 8910,
+      "end": "2026-09-10"
+    }
+  ],
+  "examples_fetched_at": "2026-12-30"
 }

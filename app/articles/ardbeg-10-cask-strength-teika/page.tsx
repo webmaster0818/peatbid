@@ -2,18 +2,31 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-12-26 新規（kw-expansion queue・深夜02時の回）。手書き＝週次再生成の対象外。
-// 発売時の価格14,300円は発売時の報道2媒体（Pen・Qetic）。公式 ardbegjp.com は 403（接続確認画面）＝回避せず出典にしない。「完売」は公式で確認できないため書かない。落札は 700ml・10年 CS のみ21件＝中央値あり。度数43%と書かれた1件（10/24・27,500円）とラフロイグ混在1件は除外。
+// 2026-12-26 新規（kw-expansion queue・深夜02時の回）。手書き。
+// 2026-12-30 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値はすべて data.json からの計算（20件以上／未満の両方に対応）。落札例（examples）だけは手で更新する。
+// 発売時の価格14,300円は発売時の報道2媒体（Pen・Qetic）。公式 ardbegjp.com は 403（接続確認画面）＝回避せず出典にしない。「完売」は公式で確認できないため書かない。度数43%と書かれた出品とラフロイグ混在の出品は除外。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const c = Y.cs10;
+const med = medOf(c);
+const range = rangeOf(c);
+const P_IN = 14300; // 発売時の価格（税込）
+const souba = med
+  ? `ヤフオクの落札額の中央値は${yenFmt(med)}（${c.filtered_n}件・${c.fetched_at}取得）`
+  : range
+    ? `ヤフオクの落札額は${range}（${c.filtered_n}件・${c.fetched_at}取得）`
+    : `ヤフオクの落札は確認できず（${c.fetched_at}取得）`;
 
 export const metadata: Metadata = {
   title: "アードベッグ 10年 カスクストレングスの定価と相場｜14,300円と落札額",
-  description: "「アードベッグ 10年 カスクストレングス」の発売時の価格は14,300円（税込）です。2026年2月24日に会員向けの限定品として発売されました。ヤフオクの落札21件の中央値3万円と、通常の10年との違いをまとめています。",
+  description: `「アードベッグ 10年 カスクストレングス」の発売時の価格は14,300円（税込）です。2026年2月24日に会員向けの限定品として発売されました。${med ? `ヤフオクの落札額の中央値${yenFmt(med)}` : "ヤフオクの落札額"}と、通常の10年との違いをまとめています。`,
   alternates: { canonical: "/articles/ardbeg-10-cask-strength-teika/" },
 };
 
@@ -28,7 +41,7 @@ const faqs = [
   },
   {
     q: "買取価格はいくらですか？",
-    a: "店ごとに異なり、公表されている金額は確認していません。目安として、ヤフオクの落札額の中央値は3万円（21件・2026年12月26日取得）です。",
+    a: `店ごとに異なり、公表されている金額は確認していません。参考として、${souba}です。`,
   },
   {
     q: "今後も発売されますか？",
@@ -86,7 +99,7 @@ export default function Ardbeg10CaskStrengthTeikaPage() {
             <p className="font-bold text-ink mb-2">価格の概要</p>
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li><strong>発売時の価格は14,300円（税込）</strong>です。2026年2月24日に数量限定で発売されました。</li>
-              <li>ヤフオクの落札額の中央値は{yenFmt(Y.median)}です（{Y.n}件・{off.checked_at}取得）。発売時のおよそ2倍にあたります。</li>
+              <li>{souba}です。{med ? `発売時の価格の約${(med / P_IN).toFixed(1)}倍にあたります。` : ""}</li>
               <li>度数は61.7%です。通常の「アードベッグ 10年」（46%）とは別の商品です。</li>
             </ul>
           </div>
@@ -127,17 +140,44 @@ export default function Ardbeg10CaskStrengthTeikaPage() {
 
           <h2 id="souba">2. ヤフオクでの落札額</h2>
           <p>
-            2026年6月末から12月に終わった出品のうち、題名に「10年 カスクストレングス」とある1本ずつの出品を集計しました。
+            終了から180日以内の出品のうち、題名に「10年 カスクストレングス」とある1本ずつの出品を集計しました。名前の似た限定品も、同じ条件で並べています。
           </p>
           <div className="table-wrapper">
             <table>
               <thead>
-                <tr><th>出品の内容</th><th>落札額</th><th>終了日</th></tr>
+                <tr><th>商品</th><th>件数</th><th>中央値</th><th>落札額の範囲</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {Y.sold.map((s, i) => (
+                {Object.values(Y).map((a) => (
+                  <tr key={a.label}>
+                    <td>{a.label}</td>
+                    <td>{a.filtered_n}件</td>
+                    <td>{medOf(a) ? yenFmt(medOf(a) as number) : "—"}</td>
+                    <td>{rangeOf(a) ?? "落札なし"}</td>
+                    <td>{a.end_date_from && a.end_date_to ? `${fmtDate(a.end_date_from)}〜${fmtDate(a.end_date_to)}` : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">
+            ※取得日 {c.fetched_at}。極端に離れた金額を除いた集計で、件数が20件に届かない商品は中央値を出していません。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。度数を43%と記載した10年の出品は、商品を特定できないため除いています。
+          </p>
+          {med && c.q1 && c.q3 ? (
+            <p>
+              10年 カスクストレングスは、落札の中央の半数が{yenFmt(c.q1)}〜{yenFmt(c.q3)}に収まっています。
+            </p>
+          ) : null}
+          <p>直近の落札例は次のとおりです（{data.examples_fetched_at}取得）。</p>
+          <div className="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>落札例</th><th>落札額</th><th>終了日</th></tr>
+              </thead>
+              <tbody>
+                {data.examples.map((s, i) => (
                   <tr key={i}>
-                    <td>{s.label}</td>
+                    <td>10年 カスクストレングス 700ml</td>
                     <td>{yenFmt(s.price)}</td>
                     <td>{fmtDate(s.end)}</td>
                   </tr>
@@ -145,19 +185,13 @@ export default function Ardbeg10CaskStrengthTeikaPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">
-            ※取得日 {Y.fetched_at}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。中央値は {yenFmt(Y.median)}（{Y.n}件）です。
-          </p>
-          <p>
-            落札額は25,300〜33,000円です。7月は3万円台が続きましたが、9月中旬は25,300〜28,611円に下がり、12月は25,848〜30,400円でした。同じ商品でも、時期によって数千円の差があります。
-          </p>
           <p>
             件数には、買取業者とみられる出品も含まれます。個人が業者に売る場合の買取額は、販売の費用と利益を差し引くため、落札額より低くなります。
           </p>
 
           <h2 id="uru">3. 売るときに確認したいこと</h2>
           <p>
-            「カスクストレングス」と名の付くアードベッグは、この商品だけではありません。1樽ずつ瓶詰めした「シングルカスク」や「ハウスリザーブ 21年」も、カスクストレングスと書かれて出品されています。2026年7月以降の落札額は、2010年代に蒸留されたシングルカスクが8万円台から10万円台、ハウスリザーブ 21年が13万円台から16万円台でした。金額が大きく違うため、査定を頼むときは、年数と度数を正確に伝えてください。
+            「カスクストレングス」と名の付くアードベッグは、この商品だけではありません。1樽ずつ瓶詰めした「シングルカスク」や「ハウスリザーブ 21年」も、カスクストレングスと書かれて出品されています。{rangeOf(Y.sc) && rangeOf(Y.house) ? `落札額は、2010年代に蒸留されたシングルカスクが${rangeOf(Y.sc)}、ハウスリザーブ 21年が${rangeOf(Y.house)}です（${Y.sc.fetched_at}取得）。` : ""}商品によって金額が異なるため、査定を頼むときは、年数と度数を正確に伝えてください。
           </p>
           <div className="table-wrapper">
             <table>
@@ -192,7 +226,7 @@ export default function Ardbeg10CaskStrengthTeikaPage() {
             <li><a href={off.pen} className={linkCls} rel="noopener" target="_blank">Pen Online「アードベッグ史上最高度数の61.7%」</a>（2026年2月10日・{off.checked_at}確認）</li>
             <li><a href={off.qetic} className={linkCls} rel="noopener" target="_blank">Qetic「アードベッグ 10年 カスクストレングスを数量限定で発売」</a>（2026年2月27日・{off.checked_at}確認）</li>
             <li><a href={off.mynavi} className={linkCls} rel="noopener" target="_blank">マイナビニュース「アードベッグ 10年 カスクストレングス 限定発売」</a>（2026年2月6日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {c.fetched_at}）。題名の条件で絞り込んでいます（条件は目視で設定）。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

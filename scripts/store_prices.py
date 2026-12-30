@@ -72,9 +72,17 @@ def _trend_svg(t, name):
         for m, p in zip(months, prices)
     )
     first, last = prices[0], prices[-1]
+    # ended＝出典ページからグラフの掲載が無くなったもの（2026-12-30 ストックラボ MWR）。最後に確認した日付で書く
+    e = t.get("ended")
+    if e:
+        shown = f'{t["store"]}が{e["last_seen"]} 時点で掲載'
+        src = _a(t["url"], t["store"] + "「" + e["page_label"] + "」の買取ページ") + f'（{e["last_seen"]} の確認時に掲載されていた価格推移グラフの値を転記）'
+    else:
+        shown = f'{t["store"]}掲示'
+        src = _a(t["url"], t["store"] + "「" + t["label"] + "」の価格推移グラフ") + "（同ページ掲載のグラフの値を転記）"
     return f'''
           <div className="bg-white border border-warm-border rounded-xl p-5 my-6 not-prose">
-            <p className="text-sm font-bold text-ink mb-3">{t["label"]}の月次推移（{t["store"]}掲示・{_ym(months[0])}〜{_ym(months[-1])}）</p>{(chr(10) + "            " + '<p className="text-[12px] text-warm-gray mb-2">' + t["lead"] + '</p>') if t.get("lead") else ""}
+            <p className="text-sm font-bold text-ink mb-3">{t["label"]}の月次推移（{shown}・{_ym(months[0])}〜{_ym(months[-1])}）</p>{(chr(10) + "            " + '<p className="text-[12px] text-warm-gray mb-2">' + t["lead"] + '</p>') if t.get("lead") else ""}
             <svg viewBox="0 0 640 205" role="img" aria-label="{name}の買取店掲示価格の月次推移グラフ" className="w-full h-auto">
               {grid}<polyline points="{poly}" fill="none" stroke="#C9923D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
               {dots}
@@ -85,7 +93,7 @@ def _trend_svg(t, name):
               <summary className="cursor-pointer">月別の数値を表で見る（{n}か月）</summary>
               <table className="mt-2"><tbody>{rows}</tbody></table>
             </details>
-            <p className="text-[11px] text-warm-gray leading-relaxed mt-2">出典: {_a(t["url"], t["store"] + "「" + t["label"] + "」の価格推移グラフ")}（同ページ掲載のグラフの値を転記）。{t.get("source_note") or "店舗の参考価格であり、実際の買取額を保証するものではありません。"}</p>
+            <p className="text-[11px] text-warm-gray leading-relaxed mt-2">出典: {src}。{t.get("source_note") or "店舗の参考価格であり、実際の買取額を保証するものではありません。"}</p>
           </div>
 '''
 
