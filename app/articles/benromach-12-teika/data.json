@@ -4,46 +4,161 @@
     "pr": "https://prtimes.jp/main/html/rd/p/000000069.000111187.html",
     "award": "https://prtimes.jp/main/html/rd/p/000000062.000111187.html",
     "y25": "https://prtimes.jp/main/html/rd/p/000000075.000111187.html",
-    "checked_at": "2026-12-25"
+    "checked_at": "2026-12-31"
   },
   "yahoo": {
-    "queries": [
-      "ベンロマック 12年",
-      "ベンロマック 10年"
-    ],
-    "fetched_at": "2026-12-25",
-    "raw_n": 56,
-    "sold": [
-      {
-        "label": "10年 43%",
-        "price": 3190,
-        "end": "2026-12-23"
-      },
-      {
-        "label": "10年 43%",
-        "price": 3958,
-        "end": "2026-12-13"
-      },
-      {
-        "label": "10年",
-        "price": 4200,
-        "end": "2026-12-13"
-      },
-      {
-        "label": "10年（箱付き）",
-        "price": 5500,
-        "end": "2026-12-09"
-      },
-      {
-        "label": "10年",
-        "price": 5300,
-        "end": "2026-12-07"
-      },
-      {
-        "label": "10年（箱付き）",
-        "price": 9000,
-        "end": "2026-12-01"
+    "y10": {
+      "label": "10年（43%）",
+      "query": "ベンロマック 10年",
+      "fetched_at": "2026-12-31",
+      "end_date_from": "2026-07-04",
+      "end_date_to": "2026-12-23",
+      "raw_n": 54,
+      "title_filtered_n": 37,
+      "filtered_n": 35,
+      "median": 3848,
+      "q1": 3410,
+      "q3": 4980,
+      "min": 2970,
+      "max": 6600,
+      "insufficient": false,
+      "regex": {
+        "require": "(?=.*(?:ベンロマック|BENROMACH))(?=.*(?<!\\d)10\\s*年)",
+        "exclude": "旧|ハンド|プルーフ|フープ|グラス|モルトヤマ|ASAYA|アンピーテッド|カスク|(?:19|20)\\d\\d\\s*[-－~〜～]\\s*(?:19|20)\\d\\d",
+        "flags": "i",
+        "ml": [
+          700
+        ]
       }
-    ]
-  }
+    },
+    "y12": {
+      "label": "12年（46%）",
+      "query": "ベンロマック 12年",
+      "fetched_at": "2026-12-31",
+      "end_date_from": null,
+      "end_date_to": null,
+      "raw_n": 4,
+      "title_filtered_n": 0,
+      "filtered_n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": null,
+      "max": null,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:ベンロマック|BENROMACH))(?=.*(?<!\\d)12\\s*年)",
+        "exclude": "旧|ハンド|プルーフ|フープ|グラス|モルトヤマ|ASAYA|アンピーテッド|カスク|(?:19|20)\\d\\d\\s*[-－~〜～]\\s*(?:19|20)\\d\\d",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    },
+    "y12cs": {
+      "label": "12年 カスクストレングス（別商品）",
+      "query": "ベンロマック 12年",
+      "fetched_at": "2026-12-31",
+      "end_date_from": "2026-12-06",
+      "end_date_to": "2026-12-06",
+      "raw_n": 4,
+      "title_filtered_n": 1,
+      "filtered_n": 1,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 8140,
+      "max": 8140,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:ベンロマック|BENROMACH))(?=.*(?<!\\d)12\\s*年)(?=.*カスク\\s*ストレングス)",
+        "exclude": "アンピーテッド|グラス",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    },
+    "y15": {
+      "label": "15年（43%）",
+      "query": "ベンロマック",
+      "fetched_at": "2026-12-31",
+      "end_date_from": "2026-07-15",
+      "end_date_to": "2026-12-27",
+      "raw_n": 140,
+      "title_filtered_n": 11,
+      "filtered_n": 11,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 6050,
+      "max": 10560,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:ベンロマック|BENROMACH))(?=.*(?<!\\d)15\\s*年)",
+        "exclude": "旧|ハンド|プルーフ|フープ|グラス|モルトヤマ|ASAYA|アンピーテッド|カスク|(?:19|20)\\d\\d\\s*[-－~〜～]\\s*(?:19|20)\\d\\d",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    },
+    "y21": {
+      "label": "21年（43%）",
+      "query": "ベンロマック",
+      "fetched_at": "2026-12-31",
+      "end_date_from": "2026-08-09",
+      "end_date_to": "2026-12-30",
+      "raw_n": 140,
+      "title_filtered_n": 9,
+      "filtered_n": 7,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 18478,
+      "max": 22400,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:ベンロマック|BENROMACH))(?=.*(?<!\\d)21\\s*年)",
+        "exclude": "旧|ハンド|プルーフ|フープ|グラス|モルトヤマ|ASAYA|アンピーテッド|カスク|(?:19|20)\\d\\d\\s*[-－~〜～]\\s*(?:19|20)\\d\\d",
+        "flags": "i",
+        "ml": [
+          700
+        ]
+      }
+    }
+  },
+  "examples_fetched_at": "2026-12-31",
+  "examples": [
+    {
+      "label": "10年 43%",
+      "price": 3190,
+      "end": "2026-12-23"
+    },
+    {
+      "label": "10年 43%",
+      "price": 3958,
+      "end": "2026-12-13"
+    },
+    {
+      "label": "10年",
+      "price": 4200,
+      "end": "2026-12-13"
+    },
+    {
+      "label": "10年（箱付き）",
+      "price": 5500,
+      "end": "2026-12-09"
+    },
+    {
+      "label": "10年",
+      "price": 5300,
+      "end": "2026-12-07"
+    },
+    {
+      "label": "10年（箱付き）",
+      "price": 9000,
+      "end": "2026-12-01"
+    }
+  ]
 }

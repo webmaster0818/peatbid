@@ -2,18 +2,31 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-12-25 新規（kw-expansion queue・深夜04時の回）。手書き＝週次再生成の対象外。
-// 価格はペルノ・リカール・ジャパン PR TIMES（2026/10/5）「オープン価格/参考小売価格9,680円（税込）」。落札10件＝一覧のみ・中央値なし。
+// 2026-12-25 新規（kw-expansion queue・深夜04時の回）。
+// 2026-12-31 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値はすべて data.json からの計算（20件以上／未満の両方に対応）。落札例（examples）だけは手で更新する。
+// 価格はペルノ・リカール・ジャパン PR TIMES（2026/10/5）「オープン価格/参考小売価格9,680円（税込）」。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const c = Y.pv;
+const med = medOf(c);
+const range = rangeOf(c);
+const P_REF = 9680; // 参考小売価格（税込）
+const souba = med
+  ? `ヤフオクの落札額の中央値は${yenFmt(med)}（${c.filtered_n}件・${c.fetched_at}取得）`
+  : range
+    ? `ヤフオクの落札額は${range}（${c.filtered_n}件・${c.fetched_at}取得）`
+    : `ヤフオクの落札は確認できず（${c.fetched_at}取得）`;
 
 export const metadata: Metadata = {
   title: "グレンリベット 12年 プロヴァンスの値段｜参考小売価格9,680円と落札額",
-  description: "「ザ・グレンリベット 12年 プロヴァンス・エディション」の参考小売価格は9,680円（税込）です。2026年10月19日に発売された限定品の中身と、ヤフオクで実際に落札された4,400〜6,980円の内訳をまとめました。",
+  description: `「ザ・グレンリベット 12年 プロヴァンス・エディション」の参考小売価格は9,680円（税込）です。2026年10月19日に発売された限定品の中身と、${range ? `ヤフオクで実際に落札された${range}の内訳` : "ヤフオクの落札状況"}をまとめました。`,
   alternates: { canonical: "/articles/glenlivet-provence-teika/" },
 };
 
@@ -32,7 +45,7 @@ const faqs = [
   },
   {
     q: "売るといくらになりますか？",
-    a: "ヤフオクの落札額は4,400〜6,980円でした。買取店の提示額ではないため、売る場合は複数の店に査定を依頼してください。",
+    a: `${souba}です。買取店の提示額ではないため、売る場合は複数の店に査定を依頼してください。`,
   },
 ];
 
@@ -87,7 +100,7 @@ export default function GlenlivetProvenceTeikaPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li><strong>参考小売価格は9,680円（税込）</strong>です。正式にはオープン価格で、店ごとに値段が違います。</li>
               <li>2026年10月19日に数量限定で発売されました。容量は700ml、度数は40%です。</li>
-              <li>ヤフオクでは4,400〜6,980円で落札されています（{off.checked_at}取得・10件）。</li>
+              <li>{souba}です。</li>
             </ul>
           </div>
 
@@ -145,15 +158,43 @@ export default function GlenlivetProvenceTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札額</h2>
           <p>
-            発売から約2か月の間に、1本ずつの出品が{Y.raw_n}件落札されました。
+            終了から180日以内の出品のうち、題名に「プロヴァンス」とある1本ずつの出品を集計しました。
           </p>
+          <div className="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>件数</th><th>中央値</th><th>落札額の範囲</th><th>終了日</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>{c.filtered_n}件</td>
+                  <td>{med ? yenFmt(med) : "—"}</td>
+                  <td>{range ?? "落札なし"}</td>
+                  <td>{c.end_date_from && c.end_date_to ? `${fmtDate(c.end_date_from)}〜${fmtDate(c.end_date_to)}` : "—"}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">
+            ※取得日 {c.fetched_at}。極端に離れた金額を除いた集計で、件数が20件に届かない場合は中央値を出していません。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。
+          </p>
+          {c.min && c.max ? (
+            <p>
+              {c.max < P_REF
+                ? "集計した落札は、すべて参考小売価格の9,680円を下回っています。参考小売価格に近い金額で買った場合、売値が買値を下回る可能性があります。"
+                : c.min > P_REF
+                  ? "集計した落札は、すべて参考小売価格の9,680円を上回っています。"
+                  : "落札額は出品によって異なり、参考小売価格の9,680円に届かない例と、9,680円以上の例があります。"}
+            </p>
+          ) : null}
+          <p>落札例は次のとおりです（{data.examples_fetched_at}取得）。</p>
           <div className="table-wrapper">
             <table>
               <thead>
                 <tr><th>出品の内容</th><th>落札額</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {Y.sold.map((s, i) => (
+                {data.examples.map((s, i) => (
                   <tr key={i}>
                     <td>{s.label}</td>
                     <td>{yenFmt(s.price)}</td>
@@ -163,11 +204,8 @@ export default function GlenlivetProvenceTeikaPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">
-            ※取得日 {Y.fetched_at}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。件数が少ないため、中央値は出していません。
-          </p>
           <p>
-            10件とも参考小売価格の9,680円を下回っています。12月16日以降の3件は4,400〜4,512円で、10月から11月の5,500〜6,980円より下がりました。限定品でも、発売直後は流通量が多く、買値を超えて売るのは難しい状況です。
+            落札例のうち、12月16日以降に終わった分は、10月から11月に終わった分より低い金額です。
           </p>
           <p>
             通常の12年や18年の落札額は<Link href="/articles/glenlivet-kaitori/" className={linkCls}>グレンリベットの買取相場</Link>で確認できます。
@@ -188,7 +226,7 @@ export default function GlenlivetProvenceTeikaPage() {
           <h2 id="sources">5. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>ペルノ・リカール・ジャパン プレスリリース <a href={off.pr} className={linkCls} rel="noopener" target="_blank">「ザ・グレンリベット 12年 プロヴァンス・エディション」限定発売</a>（PR TIMES・2026年10月5日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {c.fetched_at}）。題名の条件で絞り込んでいます（条件は目視で設定）。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

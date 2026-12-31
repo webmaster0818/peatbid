@@ -36,6 +36,8 @@ const fetchedAt = fetchedDates.length
   : "毎週月曜";
 
 const STORE_CHECKED = "2026-10-26";
+// 2026-12-31 ストックラボの竹鶴の各ページ（NV白・NV黒・17年・21年・25年・一覧）から月別グラフの掲載が無くなっているのを確認。値は最後に確認した 10/26 時点の掲載値として残す。
+const TREND_GONE_CHECKED = "2026-12-31";
 const DK = "https://kaitori.e-daikoku.com/liquor/whisky/taketsuru/";
 const SL = "https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/";
 const LX = "https://linxas.shop/whiskey/nikka-taketsuru/";
@@ -77,7 +79,7 @@ const faqs = [
   },
   {
     q: "竹鶴の買取価格は下がっていますか？",
-    a: "ストックラボの月別中央値では、年数表記のないピュアモルト白ラベルは2024年4〜5月の10,000円から2026年9月の4,000円まで下がっています。黒ラベルは2026年9月 7,500円、17年は2026年8月 26,000円、25年は2026年8月 150,000円です（グラフの更新日 2026年10月7日）。",
+    a: `ストックラボが ${STORE_CHECKED} の確認時に掲載していた月別中央値では、年数表記のないピュアモルト白ラベルは2024年4〜5月の10,000円から2026年9月の4,000円まで下がっています。黒ラベルは2026年9月 7,500円、17年は2026年8月 26,000円、25年は2026年8月 150,000円です（グラフの更新日 2026年10月7日）。${TREND_GONE_CHECKED} の確認では、このグラフの掲載は見当たりませんでした。`,
   },
   {
     q: "竹鶴は今も販売されていますか？",
@@ -185,7 +187,7 @@ export default function TaketsuruKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">竹鶴買取｜ピュアモルト・12年・17年・21年・25年・35年の買取価格一覧と店舗別相場</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-10-26 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-31（店舗の掲示価格は {STORE_CHECKED} 確認） / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
 
           <div className="bg-gold-bg border-2 border-amber/30 rounded-xl p-5 my-6 not-prose">
             <p className="font-bold text-ink mb-2">結論（30秒）</p>
@@ -266,11 +268,11 @@ export default function TaketsuruKaitoriPage() {
 
           <h3 id="trend">1-3. 竹鶴の買取価格の推移（ストックラボの月別中央値）</h3>
 
-          <p>ストックラボは、竹鶴の年数ごとに自社の買取実績の月別中央値をグラフで公開しています（グラフの更新日 2026年10月7日・{STORE_CHECKED}確認）。主な月の値は次のとおりです。</p>
+          <p>ストックラボは、竹鶴の年数ごとのページに、自社の買取実績の月別中央値をグラフで掲載していました。下の表は、{STORE_CHECKED} の確認時に掲載されていた値です（グラフの更新日 2026年10月7日）。{TREND_GONE_CHECKED} に同じページを確認したところ、グラフの掲載は見当たりませんでした。</p>
 
           <div className="overflow-x-auto my-5 not-prose">
             <table className="w-full text-sm">
-              <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル</th><th className="py-2 pr-3 text-right">最初の月</th><th className="py-2 pr-3 text-right">期間中の最高</th><th className="py-2 text-right">直近の月</th></tr></thead>
+              <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル</th><th className="py-2 pr-3 text-right">最初の月</th><th className="py-2 pr-3 text-right">期間中の最高</th><th className="py-2 text-right">掲載されていた最後の月</th></tr></thead>
               <tbody>
                 {trendRows.map((r) => (
                   <tr key={r.name} className="border-b border-warm-border/60">
@@ -286,7 +288,7 @@ export default function TaketsuruKaitoriPage() {
 
           <p>年数表記のないピュアモルトは、白ラベル・黒ラベルとも2024年春が最も高く、白ラベルは2026年9月に4,000円まで下がっています。17年は2023年10月から2026年8月まで 19,500〜29,700円 の範囲で推移しています。25年は実績のある月が少なく、115,000〜173,000円の範囲です（月ごとの値は <Link href="/articles/taketsuru-25-kaitori/" className="text-amber-dark underline">竹鶴25年のページ</Link> に掲載）。</p>
 
-          <p className="text-[11px] text-warm-gray">出典: <a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-nv-white/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">ストックラボ「竹鶴 NV 白ラベル」</a>・<a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-nv-black/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">「竹鶴 NV 黒ラベル」</a>・<a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-age17/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">「竹鶴17年」</a>・<a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-age25/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">「竹鶴25年」</a>の月別買取相場グラフ（自社買取実績の月別中央値・税込換算）。実際の買取額を保証するものではありません。</p>
+          <p className="text-[11px] text-warm-gray">出典: <a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-nv-white/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">ストックラボ「竹鶴 NV 白ラベル」</a>・<a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-nv-black/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">「竹鶴 NV 黒ラベル」</a>・<a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-age17/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">「竹鶴17年」</a>・<a href="https://www.stock-lab.com/osake-kaitori/whiskey/taketsuru/taketsuru-age25/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline">「竹鶴25年」</a>の買取ページ（{STORE_CHECKED} の確認時に掲載されていた、自社買取実績の月別中央値・税込換算）。実際の買取額を保証するものではありません。</p>
 
           <p>ストックラボが公開している買取実績（日付付き）には、竹鶴25年 2025年8月30日 170,000円（神戸三宮店・新宿店・上野店）・140,000円（麻布店）、竹鶴17年 2025年7月21日 各31,000円（4店）、竹鶴 NV 黒ラベル 2025年7月18日 各8,100円（4店）があります。</p>
 

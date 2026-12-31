@@ -2,14 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-12-25 新規（kw-expansion queue・深夜04時の回）。手書き＝週次再生成の対象外。
+// 2026-12-25 新規（kw-expansion queue・深夜04時の回）。
+// 2026-12-31 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値はすべて data.json からの計算（20件以上／未満の両方に対応）。落札例（examples）だけは手で更新する。
 // 価格はジャパンインポートシステム PR TIMES の「目安小売価格」：12年 8,030円（2026/9/3）、10/15/21年（2026/7/10）、25年 81,730円（.75）。12年 46%の落札は0件・カスクストレングス 59.1%は別商品。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const y10 = Y.y10;
+const y12 = Y.y12;
+const med10 = medOf(y10);
+const P10 = 6380; // 10年の目安小売価格（税込）
 
 export const metadata: Metadata = {
   title: "ベンロマック 12年の定価は8,030円｜10年・15年・21年・25年との価格比較",
@@ -119,7 +127,7 @@ export default function Benromach12TeikaPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※輸入元・ジャパンインポートシステムのプレスリリース（{off.checked_at}確認）によります。熟成1年あたりの金額は当サイトの計算です。10年・15年・21年は2026年7月10日、12年は9月3日の発表にある価格です。
+            ※輸入元・ジャパンインポートシステムのプレスリリース（{off.checked_at}確認）によります。熟成1年あたりの金額は当サイトの計算です。10年・15年・21年は2026年7月10日、12年は9月3日、25年は10月22日の発表にある価格です。
           </p>
           <p>
             12年の1年あたりの金額は10年とほとんど変わりません。15年になると約2倍の価格になるため、熟成の長さと価格のつり合いでは12年が選びやすい位置にあります。
@@ -145,18 +153,52 @@ export default function Benromach12TeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札額</h2>
           <p>
-            12年（46%）の1本だけの落札は、{Y.fetched_at}の時点で見つかりませんでした。12月6日に8,140円で落札された「12年 カスクストレングス」（59.1%）は、名前が似ていますが別の商品です。
+            {y12.filtered_n > 0
+              ? `12年（46%）の1本ずつの落札は${y12.filtered_n}件で、${medOf(y12) ? `中央値は${yenFmt(medOf(y12) as number)}` : `落札額は${rangeOf(y12)}`}です（${y12.fetched_at}取得）。`
+              : `12年（46%）の1本ずつの落札は、確認できませんでした（${y12.fetched_at}取得）。`}
+            「12年 カスクストレングス」は名前が似ていますが、度数の異なる別の商品です。
           </p>
           <p>
-            10年は出品が多く、相場の目安になります。12月に終わった1本ずつの出品は次のとおりです。
+            終了から180日以内の出品を、題名の年数ごとに集計しました。
           </p>
+          <div className="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>商品</th><th>件数</th><th>中央値</th><th>落札額の範囲</th><th>終了日</th></tr>
+              </thead>
+              <tbody>
+                {Object.values(Y).map((a) => (
+                  <tr key={a.label}>
+                    <td>{a.label}</td>
+                    <td>{a.filtered_n}件</td>
+                    <td>{medOf(a) ? yenFmt(medOf(a) as number) : "—"}</td>
+                    <td>{rangeOf(a) ?? "落札なし"}</td>
+                    <td>{a.end_date_from && a.end_date_to ? `${fmtDate(a.end_date_from)}〜${fmtDate(a.end_date_to)}` : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">
+            ※取得日 {y10.fetched_at}。極端に離れた金額を除いた集計で、件数が20件に届かない商品は中央値を出していません。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。複数本のセット、旧ボトル、蒸留年を表示した限定品は除いています。
+          </p>
+          {med10 ? (
+            <p>
+              10年の中央値は{yenFmt(med10)}で、目安小売価格の6,380円{med10 < P10 ? "を下回ります" : med10 > P10 ? "を上回ります" : "と同じです"}。12年を売る場合も、目安小売価格の8,030円を超える査定を前提にせず、複数の店で比べてください。
+            </p>
+          ) : (
+            <p>
+              12年を売る場合は、目安小売価格の8,030円を超える査定を前提にせず、複数の店で比べてください。
+            </p>
+          )}
+          <p>10年の落札例は次のとおりです（{data.examples_fetched_at}取得）。</p>
           <div className="table-wrapper">
             <table>
               <thead>
                 <tr><th>出品の内容</th><th>落札額</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {Y.sold.map((s, i) => (
+                {data.examples.map((s, i) => (
                   <tr key={i}>
                     <td>{s.label}</td>
                     <td>{yenFmt(s.price)}</td>
@@ -166,12 +208,6 @@ export default function Benromach12TeikaPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">
-            ※取得日 {Y.fetched_at}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。件数が少ないため、中央値は出していません。
-          </p>
-          <p>
-            6件のうち5件は、目安小売価格の6,380円を下回りました。残る1件の9,000円は箱付きの出品です。12年を売る場合も、8,030円を超える査定を前提にせず、複数の店で比べてください。
-          </p>
 
           <h2 id="faq">4. よくある質問</h2>
           <div className="space-y-3 not-prose">
@@ -188,7 +224,7 @@ export default function Benromach12TeikaPage() {
           <h2 id="sources">5. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>ジャパンインポートシステム プレスリリース <a href={off.pr} className={linkCls} rel="noopener" target="_blank">「ベンロマック12年」登場</a>（2026年9月3日）・<a href={off.award} className={linkCls} rel="noopener" target="_blank">定番レンジの受賞と価格</a>（2026年7月10日）・<a href={off.y25} className={linkCls} rel="noopener" target="_blank">「ベンロマック25年」が登場</a>（いずれもPR TIMES・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。複数本のセットは除いています。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {y10.fetched_at}）。題名の条件で絞り込んでいます（条件は目視で設定）。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
