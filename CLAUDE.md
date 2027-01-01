@@ -1543,3 +1543,12 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 週次登録（data/article-yahoo-weekly.json）72→74本・computed 12→14本：clonakilty-highball-teika（缶 落札なし・瓶のギャレーヘッド 9件 2,720〜4,800円。7/7 終了の1件が漏れていたので落札例に追加）・dewars-12-highball-teika（落札なし。瓶の12年の中央値は dewars-kaitori の data.json から読む。title の「他のハイボール缶5種」は表では4種だったので訂正）。未登録の残りは18本（egans-highball-teika から）。
 - `refresh-article-yahoo.py` の検索間隔を 2秒→3秒に。
 - build（heap8192・共有ロック 09:31〜09:35）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（deploy リポの全 HTML の文字列）px.a8 10,793・www14.a8 16,740・rentracks 29,906 不変。source 38eb87b84／deploy b6dd262f260 → 10:07 本番確認（push から約30分・空コミットなし）。Indexing なし。
+
+### 2027-01-01 12:00（成長ルーチン P・tomomi-2）響ハブに年数別の掲示買取額・掲示価格の取り直し8頁
+- hibiki-kaitori（手書き）：冒頭に6店の掲示買取額の表（NV・12・17・21・30年、箱あり／箱なし）を新設。値は page.tsx の `storeRows`＝取り直すときは6店まとめて。本文・FAQ に直書きしていた中央値（30年 550,000円・n=74 など、表の 535,125円・n=176 と食い違い）は brands.json からの計算に変えた。
+- store-prices.json：hakushu-25・taketsuru-21・macallan-25・hibiki-30・yamazaki-nv を 1/1 に全店取り直し。買取実績の確認日は `records_checked_at`（掲示価格の `checked_at` と別）、`trend2.ended`（月別の値の掲載が無くなった系列）を store_prices.py に追加。
+- 角度ページの yamazaki-nv-hako-nashi・yamazaki-18-kihaku は `generate-angle-pages-v3.py` の ANGLE_LEAD も同じ値に直した。laphroaig-nv は手書き。
+- ストックラボの 白州25年・響30年・マッカラン25年・山崎18年・ラフロイグの各ページに月別グラフは見当たらない（1/1 確認）＝「確認時の掲載値」と明記。
+- 生成ページの部分更新の手順：OUT_DIR を一時フォルダに変えて旧・新のデータで2回生成し、差分だけを `git merge-file`（タグ・句点で改行を入れてから）で page.tsx に当てる。計測リンクと title の年月はそのまま残る。
+- 🔁 未実施：taketsuru-kaitori（10/26 確認のまま）・yoichi-nv・miyagikyo-nv・taketsuru-pure の掲示価格の取り直し。
+- 定価の頁（kilkerran・longrow・springbank-15・nikka-frontier・yuza）は公式と一致＝変更なし。アサヒビール（asahibeer.co.jp）は robots.txt が 403 で、taketsuru-17-teika・miyagikyo-10-teika は照合できていない。

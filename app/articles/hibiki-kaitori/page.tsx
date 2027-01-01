@@ -6,7 +6,7 @@ import brandsData from "@/data/brands.json";
 export const metadata: Metadata = {
   title: "響の買取相場2026 — NV/17年/21年/30年の全銘柄を解説 [業者比較・高く売る7つのポイント]",
   description:
-    "響シリーズ全銘柄（NV/17年/21年/30年）の市場相場（Yahoo Auctions 過去180日落札中央値）、銘柄ごとのテイスティング・価格背景、状態別の業界目安、高く売る7つのテクニック、偽物の見分け方、おすすめ業者3社比較、売却プロセス5ステップ、FAQ 10問まで網羅。",
+    "響の買取価格を買取店6店の掲示で年数別に比較（2027年1月1日確認）。箱ありで響21年65,000〜69,500円、響30年515,000〜540,000円、響17年36,000〜50,000円、ノンエイジ8,000〜9,800円。箱なし・ホログラムシールなしの価格、ヤフオク落札中央値、高く売るコツも掲載。",
 };
 
 type Brand = {
@@ -30,12 +30,70 @@ function formatJPY(n: number | null, sufficient: boolean): string {
   return `¥${n.toLocaleString("ja-JP")}`;
 }
 
+// 本文の中央値・件数は brands.json（週次更新）から出す。20件未満は「集計中」（2027-01-01 直書きをやめた）
+const medianText = (slug: string): string => {
+  const b = brands.find((x) => x.slug === slug);
+  if (!b || b.yahoo_median_jpy_180d == null || b.yahoo_sample_n < 20) return "集計中";
+  return `${b.yahoo_median_jpy_180d.toLocaleString("ja-JP")}円`;
+};
+const sampleN = (slug: string): number => brands.find((x) => x.slug === slug)?.yahoo_sample_n ?? 0;
+
+// 買取店の掲示価格（2027-01-01 に6店の掲載ページで確認）。更新日・条件は各店の表記。取り直すときは6店まとめて。
+const STORE_CHECKED = "2027年1月1日";
+const storeRows: { slug: string; name: string; boxed: string; noBox: string; detail: string }[] = [
+  {
+    slug: "hibiki-nv",
+    name: "響 ジャパニーズハーモニー（NV）",
+    boxed: "8,000〜9,800円",
+    noBox: "8,500〜9,000円",
+    detail: "ストックラボ 8,800〜9,800円・ファイブニーズ 9,400円・LINXAS／キングラムリカー 9,000円（箱の有無を問わず）・リカスタ 8,800円（箱なし 8,500円）・大黒屋 8,000円（箱の区分なし）",
+  },
+  {
+    slug: "hibiki-12",
+    name: "響12年",
+    boxed: "30,000〜35,000円",
+    noBox: "27,000〜31,000円",
+    detail: "ファイブニーズ 35,000円・ストックラボ 34,000〜35,000円・リカスタ 34,000円・LINXAS 33,000円・大黒屋 30,000円",
+  },
+  {
+    slug: "hibiki-17",
+    name: "響17年",
+    boxed: "36,000〜50,000円",
+    noBox: "36,000〜45,000円",
+    detail: "キングラムリカー 50,000円（休売直前タイプ・上開き箱）・大黒屋 48,000円・LINXAS／リカスタ 45,000円・ファイブニーズ 40,000円・ストックラボ 36,000〜37,000円",
+  },
+  {
+    slug: "hibiki-21",
+    name: "響21年（ホログラムシール付き）",
+    boxed: "65,000〜69,500円",
+    noBox: "55,000〜62,000円",
+    detail: "ファイブニーズ 69,500円（シールの区別なし）・LINXAS 67,000円・ストックラボ 66,000〜67,000円・リカスタ 66,000円・大黒屋／キングラムリカー 65,000円",
+  },
+  {
+    slug: "hibiki-30",
+    name: "響30年（ホログラムシール付き・完品）",
+    boxed: "515,000〜540,000円",
+    noBox: "450,000〜451,000円",
+    detail: "LINXAS 540,000円・ファイブニーズ 537,000円（シールの区別なし）・リカスタ 530,000円・ストックラボ 515,000〜516,000円・大黒屋 515,000円。箱なしの欄はストックラボの「付属品欠如 or ダメージあり」",
+  },
+];
+const storeSources: [string, string, string][] = [
+  ["LINXAS", "https://linxas.shop/whiskey/hibiki/", "2026-12-23 更新"],
+  ["ストックラボ", "https://www.stock-lab.com/osake-kaitori/whiskey/hibiki/", "2026-12-31 更新"],
+  ["大黒屋", "https://kaitori.e-daikoku.com/liquor/whisky/hibiki/", "2026-12-29 更新"],
+  ["キングラムリカー", "https://kingram-liquor.jp/price-list/", "2026-12-29 更新"],
+  ["ファイブニーズ", "https://www.sakekaitori.com/whisky/japanese_whiskey/hibiki_brand/", "価格の更新日の記載なし"],
+  ["リカスタ", "https://www.licasta.com/item/whisky/hibiki/", "日付表記なし"],
+];
+
+const faqPrice = `買取店の掲示価格は、箱ありで 響ジャパニーズハーモニー 8,000〜9,800円、響12年 30,000〜35,000円、響17年 36,000〜50,000円、響21年 65,000〜69,500円、響30年 515,000〜540,000円です（${STORE_CHECKED}に6店の掲載ページで確認）。参考として、ヤフオクの過去180日落札中央値は、NV ${medianText("hibiki-nv")}、17年 ${medianText("hibiki-17")}、21年 ${medianText("hibiki-21")}、30年 ${medianText("hibiki-30")}です（個人間の落札額で、店舗の買取額ではありません）。`;
+
 function FaqSchema() {
   const faqData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "響の市場相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "本サイト掲載の Yahoo Auctions 過去180日落札中央値（IQR外れ値除去後）は、響NV 約¥11,000、響17年 約¥47,999、響21年 約¥71,000、響30年 約¥550,000です。業者の買取査定額はこの市場相場をベースに、状態・付属品・販路で調整されます。" } },
+      { "@type": "Question", name: "響の市場相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: faqPrice } },
       { "@type": "Question", name: "開封済みの響は買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "業者によりますが、開封済みは買取不可とする業者が多くなっています。買取対応している場合でも査定額は市場相場の20〜40%程度に下がります。未開封維持を強く推奨します。" } },
       { "@type": "Question", name: "箱や付属品がなくても売れますか？", acceptedAnswer: { "@type": "Answer", text: "本体のみでも買取可能ですが、業界目安として化粧箱付きより10〜25%減額になります。特に響21年・30年は付属品の影響が大きく、可能な限り元の状態で保管しておくことが重要です。" } },
       { "@type": "Question", name: "響17年は終売だと聞きましたが、今後相場はどうなりますか？", acceptedAnswer: { "@type": "Answer", text: "サントリー公式の表記は「休売中」です。2018年の休売以降、流通在庫が減少し、相場は中長期的な上昇基調にあります。ただし短期的にはオークション需給で変動するため、本サイトの週次中央値で直近相場を確認した上で売却タイミングを判断してください。" } },
@@ -73,6 +131,34 @@ export default function HibikiKaitoriPage() {
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">響の市場相場と業者比較ガイド</h1>
           <p className="text-warm-gray text-sm mb-8">最終更新: {latestFetch}（週次自動取得）</p>
+
+          <section aria-labelledby="quick-price" className="bg-white border-2 border-amber/40 rounded-xl p-5 mb-8 not-prose">
+            <h2 id="quick-price" className="text-lg font-bold text-ink mb-2">響の買取価格一覧（年数別・{STORE_CHECKED}確認）</h2>
+            <p className="text-sm text-ink mb-3"><strong>響の買取価格は、買取店6店の掲示（箱あり・未開封・700ml）で、21年が 65,000〜69,500円、30年が 515,000〜540,000円、17年が 36,000〜50,000円、ノンエイジが 8,000〜9,800円</strong>です。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">銘柄</th><th className="py-2 pr-3 text-right">箱あり</th><th className="py-2 text-right">箱なし</th></tr></thead>
+                <tbody>
+                  {storeRows.map((r) => (
+                    <tr key={r.slug} className="border-b border-warm-border/60">
+                      <th scope="row" className="py-2 pr-3 text-left font-normal"><Link href={`/articles/${r.slug}-kaitori/`} className="text-amber-dark underline hover:text-burgundy">{r.name}</Link></th>
+                      <td className="py-2 pr-3 text-right font-bold whitespace-nowrap">{r.boxed}</td>
+                      <td className="py-2 text-right whitespace-nowrap">{r.noBox}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="text-xs text-warm-gray leading-relaxed mt-3 space-y-1">
+              {storeRows.map((r) => (
+                <li key={r.slug}><strong>{r.name}</strong>: {r.detail}</li>
+              ))}
+            </ul>
+            <p className="text-xs text-warm-gray leading-relaxed mt-3">ホログラムシールの無い響は価格が下がります。21年は LINXAS 59,000円・大黒屋 53,000円（箱あり）、30年は大黒屋 455,000円・リカスタ 450,000円（完品）の掲示です。観音開きの箱や花鳥風月などの意匠ボトルは別の価格です（<Link href="/articles/hibiki-30-kaitori/" className="text-amber-dark underline hover:text-burgundy">響30年の仕様別の買取価格</Link>・<Link href="/articles/hibiki-21-kaitori/" className="text-amber-dark underline hover:text-burgundy">響21年の買取相場</Link>）。</p>
+            <p className="text-xs text-warm-gray leading-relaxed mt-2">出典: {storeSources.map(([n, u, d], i) => (
+              <span key={n}>{i > 0 ? "・" : ""}<a href={u} target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">{n}</a>（{d}）</span>
+            ))}。掲示価格は各店の参考額で、実際の買取額はボトルの状態・付属品と査定で決まります。</p>
+          </section>
 
           <p>サントリー響は、1989年に発売された日本を代表するブレンデッドウイスキーです。山崎・白州・知多の3つの蒸溜所原酒をブレンドしたフラッグシップで、国際品評会での連続受賞、終売・休売による供給制限、アジア富裕層からの強い需要などを背景に、二次流通市場でも安定した高値で取引されています。</p>
 
@@ -124,7 +210,7 @@ export default function HibikiKaitoriPage() {
           <p>響は単一の商品ではなくシリーズで構成されており、銘柄ごとに価格帯・流通量・買い手層が大きく異なります。ここでは現行・代表的な4銘柄について、特徴・市場相場・価格背景を整理します。</p>
 
           <h3>響ジャパニーズハーモニー（NV）</h3>
-          <p>響シリーズの入門グレードで、年数表記のないノンエイジです。2015年の発売以来、世界中で響ブランドの裾野を広げてきました。Yahoo中央値は <strong>¥11,000前後</strong>と、響シリーズの中では比較的入手しやすい価格帯です。サンプル数 n=264 と流通量も多く、市場が安定しているのが特徴です。</p>
+          <p>響シリーズの入門グレードで、年数表記のないノンエイジです。2015年の発売以来、世界中で響ブランドの裾野を広げてきました。Yahoo中央値は <strong>{medianText("hibiki-nv")}</strong>と、響シリーズの中では比較的入手しやすい価格帯です。サンプル数 n={sampleN("hibiki-nv")} と流通量も多く、市場が安定しているのが特徴です。</p>
           <ul>
             <li><strong>テイスティング傾向</strong>: 蜂蜜・オレンジピール・白檀のような甘やかさとフローラルな広がり。フィニッシュは短〜中程度で軽やか</li>
             <li><strong>買い手層</strong>: ウイスキー入門者から日常飲用層まで幅広い</li>
@@ -135,16 +221,16 @@ export default function HibikiKaitoriPage() {
           </ul>
 
           <h3>響17年</h3>
-          <p>長年にわたり響シリーズの中核を担ってきた17年熟成のボトルです。<strong>2018年に休売</strong>が報じられて以降（サントリー公式の表記は「休売中」）、市場流通量が急減し、現在のYahoo中央値は <strong>¥47,999前後</strong>と発売当時の数倍水準で取引されています。サンプル数 n=268 と取引は活発で、買取業者の在庫需要も継続的に高い水準です。</p>
+          <p>長年にわたり響シリーズの中核を担ってきた17年熟成のボトルです。<strong>2018年に休売</strong>が報じられて以降（サントリー公式の表記は「休売中」）、市場流通量が急減し、現在のYahoo中央値は <strong>{medianText("hibiki-17")}</strong>と発売当時の数倍水準で取引されています。サンプル数 n={sampleN("hibiki-17")} と取引は活発で、買取業者の在庫需要も継続的に高い水準です。</p>
           <ul>
             <li><strong>テイスティング傾向</strong>: 山崎・白州モルトを軸に、ミズナラ樽由来の伽羅・香木様の余韻が長く続く。バランスの良い厚みと複雑性</li>
             <li><strong>買い手層</strong>: ジャパニーズウイスキー愛飲家、コレクター、海外バイヤー</li>
-            <li><strong>査定のポイント</strong>: 終売後ロットは付属品込みで査定が大きく変動。化粧箱・ホログラム・カートンの有無で <strong>20〜40%</strong> の差が出ます</li>
+            <li><strong>査定のポイント</strong>: 箱の有無で掲示価格が分かれます。大黒屋は 48,000円／38,000円、LINXAS は 45,000円／38,000円、キングラムリカーは 50,000円／45,000円（箱あり／箱なし・2027年1月1日確認）</li>
             <li><Link href="/articles/hibiki-17-kaitori/">響17年 詳細ガイド →</Link></li>
           </ul>
 
           <h3>響21年</h3>
-          <p>21年以上熟成原酒のみをブレンドした、響シリーズの最高峰の一つです。<strong>ISC（International Spirits Challenge）で2010年・2013年など複数回トロフィー受賞</strong>歴を持つフラッグシップです。Yahoo中央値は <strong>¥71,000前後</strong>、サンプル数 n=240です。</p>
+          <p>21年以上熟成原酒のみをブレンドした、響シリーズの最高峰の一つです。<strong>ISC（International Spirits Challenge）で2010年・2013年など複数回トロフィー受賞</strong>歴を持つフラッグシップです。Yahoo中央値は <strong>{medianText("hibiki-21")}</strong>、サンプル数 n={sampleN("hibiki-21")} です。</p>
           <ul>
             <li><strong>テイスティング傾向</strong>: 熟したフルーツ、蜂蜜、シェリー樽由来の重層的な甘み、ミズナラの伽羅香。フィニッシュは非常に長い</li>
             <li><strong>買い手層</strong>: 中級〜上級コレクター、贈答用需要、海外オークション参加層</li>
@@ -153,7 +239,7 @@ export default function HibikiKaitoriPage() {
           </ul>
 
           <h3>響30年</h3>
-          <p>響シリーズの頂点に位置する長期熟成ボトルです。年間生産本数が極端に限られ、Yahoo中央値は <strong>¥550,000前後</strong>、サンプル数 n=74 と、希少性が直接価格に反映される銘柄です。国内オークション・海外オークションの双方で高額落札が常態化しています。</p>
+          <p>響シリーズの頂点に位置する長期熟成ボトルです。年間生産本数が極端に限られ、Yahoo中央値は <strong>{medianText("hibiki-30")}</strong>、サンプル数 n={sampleN("hibiki-30")} と、希少性が直接価格に反映される銘柄です。国内オークション・海外オークションの双方で高額落札が常態化しています。</p>
           <ul>
             <li><strong>テイスティング傾向</strong>: 深い琥珀色、濃厚なドライフルーツ、ナッツ、シガーボックス、ミズナラ由来の伽羅香が複合的に重なる</li>
             <li><strong>買い手層</strong>: 国内外コレクター、投資家、海外ハイエンドオークション参加層</li>
@@ -348,7 +434,7 @@ export default function HibikiKaitoriPage() {
           <div className="not-prose space-y-3 my-6">
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q1. 響の市場相場はいくらですか？</summary>
-              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">本サイト掲載のYahoo Auctions 過去180日落札中央値（IQR外れ値除去後）は、NV 約¥11,000、17年 約¥47,999、21年 約¥71,000、30年 約¥550,000です。業者の買取査定額はこの市場相場をベースに、状態・付属品・販路で調整されます。</div>
+              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">{faqPrice}</div>
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q2. 開封済みの響は買い取ってもらえますか？</summary>

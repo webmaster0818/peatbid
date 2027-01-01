@@ -157,11 +157,13 @@ def block(slug, name, yahoo_median, fetched_at):
         rows2 = "".join(
             f"<tr><td className=\"py-1 pr-4\">{_ym(m)}</td><td className=\"py-1 text-right\">{p}</td></tr>" for m, p in t2["items"]
         )
+        # ended＝出典ページから月別の値の掲載が無くなったもの（最後に確認した日付で書く）
+        end2 = f'（{t2["ended"]} の確認時に掲載されていた値。2027-01-01 の確認では月別の値の掲載は見当たりませんでした）' if t2.get("ended") else ""
         out += f'''
           <details className="my-4 text-sm">
             <summary className="cursor-pointer text-amber-dark">もう1店の推移: {t2["store"]}の{t2["label"]}（{len(t2["items"])}か月分）</summary>
             <table className="mt-2 text-[13px]"><tbody>{rows2}</tbody></table>
-            <p className="text-[11px] text-warm-gray mt-2">出典: {_a(t2["url"], t2["store"] + "の掲載ページ")}</p>
+            <p className="text-[11px] text-warm-gray mt-2">出典: {_a(t2["url"], t2["store"] + "の掲載ページ")}{end2}</p>
           </details>
 '''
 
@@ -179,7 +181,7 @@ def block(slug, name, yahoo_median, fetched_at):
     if groups:
         out += f'''
           <h3 id="store-records">{name}の買取実績（各店の公開分・日付付き）</h3>
-          <p>各店が自社サイトに掲載している{name}の買取実績です。実績は、その日にその店舗で買い取った金額であり、ボトルの状態や付属品の有無の記載方法は店舗により異なります（{_ymd(d["checked_at"])}確認）。</p>
+          <p>各店が自社サイトに掲載している{name}の買取実績です。実績は、その日にその店舗で買い取った金額であり、ボトルの状態や付属品の有無の記載方法は店舗により異なります（{_ymd(d.get("records_checked_at") or d["checked_at"])}確認）。</p>
 '''
         for r in groups:
             li = "".join(f"<li>{_ymd(dt)}　{item}　<strong>{price}</strong></li>" for dt, item, price in r["items"])
@@ -323,7 +325,7 @@ def sell_extra(slug, name):
           <h3 id="akibin">{name}の空き瓶・空箱の買取</h3>
           <p>空き瓶の買取に対応している店舗があります。{e["store"]}は{name}の空き瓶の買取実績を公開しており、次の{len(e["items"])}件が掲載されています。</p>
           <ul className="text-sm">{li}</ul>
-          <p className="text-[11px] text-warm-gray">出典: {_a(e["url"], e["store"] + "の掲載ページ")}（空き瓶の実績をすべて転記・{_ymd(d["checked_at"])}確認）</p>
+          <p className="text-[11px] text-warm-gray">出典: {_a(e["url"], e["store"] + "の掲載ページ")}（空き瓶の実績をすべて転記・{_ymd(d.get("records_checked_at") or d["checked_at"])}確認）</p>
           <p>{e["daikichi"]}（出典: {_a("https://daikichi-kaitori.jp/column/hibiki30nenkaitori/", "買取大吉")}）</p>
           <p>{e["caution"]}</p>
 '''
