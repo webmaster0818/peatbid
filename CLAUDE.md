@@ -1550,5 +1550,6 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 角度ページの yamazaki-nv-hako-nashi・yamazaki-18-kihaku は `generate-angle-pages-v3.py` の ANGLE_LEAD も同じ値に直した。laphroaig-nv は手書き。
 - ストックラボの 白州25年・響30年・マッカラン25年・山崎18年・ラフロイグの各ページに月別グラフは見当たらない（1/1 確認）＝「確認時の掲載値」と明記。
 - 生成ページの部分更新の手順：OUT_DIR を一時フォルダに変えて旧・新のデータで2回生成し、差分だけを `git merge-file`（タグ・句点で改行を入れてから）で page.tsx に当てる。計測リンクと title の年月はそのまま残る。
-- 🔁 未実施：taketsuru-kaitori（10/26 確認のまま）・yoichi-nv・miyagikyo-nv・taketsuru-pure の掲示価格の取り直し。
+- 追加（1/1 午後）：taketsuru-kaitori・yoichi-nv・miyagikyo-nv・taketsuru-pure も全店取り直し済み。taketsuru-kaitori は `STORE_CHECKED`（掲示価格）と `TREND_CHECKED`（月別グラフ・ニッカ公式の最終確認日）を分けた。バイセルの竹鶴ページは /liquor/whisky/taketsuru/ に移転。hibiki-kaitori の出典のない「業界目安」の割合の表は外し、掲示価格の差に差し替え。
+- 🔁 未実施：miyagikyo-12・miyagikyo-15 の掲示価格（大黒屋 12年 31,000→28,000円・15年 49,000→53,000円・10年 新 18,000→15,000円 を 1/1 に確認済み）、taketsuru-17・taketsuru-25・yoichi-10/20 の取り直し。
 - 定価の頁（kilkerran・longrow・springbank-15・nikka-frontier・yuza）は公式と一致＝変更なし。アサヒビール（asahibeer.co.jp）は robots.txt が 403 で、taketsuru-17-teika・miyagikyo-10-teika は照合できていない。
