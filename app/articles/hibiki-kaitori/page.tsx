@@ -94,12 +94,12 @@ function FaqSchema() {
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: "響の市場相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: faqPrice } },
-      { "@type": "Question", name: "開封済みの響は買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "業者によりますが、開封済みは買取不可とする業者が多くなっています。買取対応している場合でも査定額は市場相場の20〜40%程度に下がります。未開封維持を強く推奨します。" } },
-      { "@type": "Question", name: "箱や付属品がなくても売れますか？", acceptedAnswer: { "@type": "Answer", text: "本体のみでも買取可能ですが、業界目安として化粧箱付きより10〜25%減額になります。特に響21年・30年は付属品の影響が大きく、可能な限り元の状態で保管しておくことが重要です。" } },
+      { "@type": "Question", name: "開封済みの響は買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "業者によりますが、開封済みは買取不可とする業者が多くなっています。買取対応している場合でも査定額は未開封品より下がります。未開封維持を強く推奨します。" } },
+      { "@type": "Question", name: "箱や付属品がなくても売れますか？", acceptedAnswer: { "@type": "Answer", text: "本体のみでも買取可能ですが、化粧箱付きより掲示価格は下がります。大黒屋の響17年は箱あり48,000円・箱なし38,000円です（2027年1月1日確認）。可能な限り元の状態で保管しておくことが重要です。" } },
       { "@type": "Question", name: "響17年は終売だと聞きましたが、今後相場はどうなりますか？", acceptedAnswer: { "@type": "Answer", text: "サントリー公式の表記は「休売中」です。2018年の休売以降、流通在庫が減少し、相場は中長期的な上昇基調にあります。ただし短期的にはオークション需給で変動するため、本サイトの週次中央値で直近相場を確認した上で売却タイミングを判断してください。" } },
       { "@type": "Question", name: "響と山崎、どちらが高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "同熟成年数で比較した場合、シングルモルトである山崎の方が二次流通価値は高い傾向です（特に12年以上）。ブレンデッドの響は安定した需要があり、流動性が高い傾向があります。" } },
       { "@type": "Question", name: "個人売買とプロ買取、どちらが有利ですか？", acceptedAnswer: { "@type": "Answer", text: "フリマアプリ・オークションは市場相場に近い金額で売却できる可能性がある一方、贋作トラブル・送料・梱包リスク・手数料が発生します。手間と保証を考えると、複数業者の相見積もりで売却するのが現実的な選択肢です。" } },
-      { "@type": "Question", name: "査定で減額される主な理由は何ですか？", acceptedAnswer: { "@type": "Answer", text: "主な減額要因は (1)液面減少、(2)ラベル汚れ・破れ、(3)キャップ錆び、(4)外箱欠品・破損、(5)シリアル不鮮明、(6)保管環境の悪さによる劣化です。各要素ごとに業界目安の減額率があり、複合する場合は累積で影響します。" } },
+      { "@type": "Question", name: "査定で減額される主な理由は何ですか？", acceptedAnswer: { "@type": "Answer", text: "主な減額要因は (1)液面減少、(2)ラベル汚れ・破れ、(3)キャップ錆び、(4)外箱欠品・破損、(5)シリアル不鮮明、(6)保管環境の悪さによる劣化です。減額の幅は業者やボトルによって異なります。" } },
       { "@type": "Question", name: "古い響でも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "古いロットはヴィンテージ価値が加算されるケースがあります。特に終売前の17年や旧ボトルデザインは、コレクター需要から高値が付く可能性があります。ヴィンテージ評価ができる専門業者での査定を推奨します。" } },
       { "@type": "Question", name: "査定後にキャンセルできますか？", acceptedAnswer: { "@type": "Answer", text: "多くの業者で査定後・契約前のキャンセルは可能です。出張買取の場合も多くはクーリングオフの対象となりますが、業者ごとに約款が異なるため、契約前に必ずキャンセル条件・期限を確認してください。" } },
       { "@type": "Question", name: "海外オークションに自分で出品する選択肢はありますか？", acceptedAnswer: { "@type": "Answer", text: "理論上可能ですが、出品手数料・落札手数料（合計15〜20%程度）、輸出書類・関税対応、梱包・配送のリスク管理、入金タイミングを考えると、個人で実施するのは容易ではありません。海外バイヤー網を持つ業者を経由する方が、手取り・スピード両面で有利になる傾向があります。" } },
@@ -169,7 +169,7 @@ export default function HibikiKaitoriPage() {
             <ul className="list-disc pl-5 space-y-1 text-warm-gray">
               <li>響シリーズ全4銘柄（NV / 17年 / 21年 / 30年）の最新市場相場</li>
               <li>各銘柄の特徴・テイスティングノート・価格背景</li>
-              <li>状態別の業界目安と査定額に影響する要素</li>
+              <li>状態・付属品と査定額に影響する要素</li>
               <li>響を高く売るための実践テクニック7つ</li>
               <li>偽物・贋作を見分けるチェックポイント</li>
               <li>おすすめ買取業者3社の比較と選び方</li>
@@ -291,37 +291,24 @@ export default function HibikiKaitoriPage() {
           </ul>
           <p>響はこの3層すべてに該当する稀有なブランドで、需要層が広いため、相場が下落しにくい特性を持ちます。</p>
 
-          <h2 id="state-price">状態別の業界目安（パーセンテージ）</h2>
+          <h2 id="state-price">箱・ホログラムシール・状態による価格の違い</h2>
 
-          <p>市場相場（Yahoo中央値）を基準（100%）とした、業界一般の目安です。実際の査定額は業者により異なるため、最終的な金額は各業者ページでご確認ください。</p>
+          <p>買取店の掲示価格で差が分かるのは、箱とホログラムシールの有無です（2027年1月1日確認）。</p>
 
-          <div className="table-wrapper">
-            <table>
-              <thead>
-                <tr>
-                  <th>状態</th>
-                  <th>付属品</th>
-                  <th>業界目安（市場相場対比）</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>未開封・付属品完備</td><td>箱・冊子・カートン揃い</td><td><strong>市場相場の95〜100%程度</strong></td></tr>
-                <tr><td>未開封・箱なし</td><td>ラベル良好</td><td><strong>市場相場の80〜90%程度</strong></td></tr>
-                <tr><td>未開封・ラベル軽度汚れ</td><td>付属あり</td><td><strong>市場相場の75〜88%程度</strong></td></tr>
-                <tr><td>未開封・液面減少</td><td>やや進行</td><td><strong>市場相場の55〜70%程度</strong></td></tr>
-                <tr><td>開封済み</td><td>残量による</td><td><strong>市場相場の20〜40%程度</strong></td></tr>
-              </tbody>
-            </table>
-          </div>
+          <ul>
+            <li><strong>箱の有無</strong>: {storeRows.filter((r) => r.slug !== "hibiki-nv").map((r) => `${r.name.replace(/（.*?）/, "")} ${r.boxed}→${r.noBox}`).join("、")}（箱あり→箱なし。響30年の箱なしは「付属品欠如 or ダメージあり」の価格）</li>
+            <li><strong>ホログラムシールの有無</strong>: 大黒屋の響21年は箱ありで 65,000円→53,000円、リカスタの響30年（完品）は 530,000円→450,000円（シールあり→なし）</li>
+            <li><strong>ラベルの汚れ・液面の低下・開封済み</strong>: 掲示価格に区分がなく、実物の査定で決まります。写真を送って事前に確認してください</li>
+          </ul>
 
           <h2 id="takaku-uru">響を高く売る7つの実践テクニック</h2>
 
           <ol>
             <li>
-              <strong>付属品をすべて揃える</strong> — 外箱・冊子・カートン・ホログラムシールの有無で査定額は業界目安として10〜25%変動します。年式が上がる（21年・30年）ほど影響度が大きく、特に木箱・保証書は必ず保管してください。
+              <strong>付属品をすべて揃える</strong> — 外箱・冊子・カートン・ホログラムシールの有無で査定額が変わります。年式が上がる（21年・30年）ほど影響度が大きく、特に木箱・保証書は必ず保管してください。
             </li>
             <li>
-              <strong>未開封のまま売却する</strong> — 開封後の査定額は業界目安で市場相場の20〜40%まで下がります。コレクション・投資目的で取得したボトルは、未開封のまま保管することをおすすめします。
+              <strong>未開封のまま売却する</strong> — 開封済みは買取不可とする業者が多く、買い取る場合も査定額は下がります。コレクション・投資目的で取得したボトルは、未開封のまま保管することをおすすめします。
             </li>
             <li>
               <strong>複数業者で必ず相見積もりを取る</strong> — 同じ響でも業者ごとの販路（国内卸 / 海外バイヤー網 / オークション出品）の違いで <strong>数万〜数十万円</strong>の差が出ます。最低3社、可能なら5社の見積もり比較を推奨します。
@@ -438,11 +425,11 @@ export default function HibikiKaitoriPage() {
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q2. 開封済みの響は買い取ってもらえますか？</summary>
-              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">業者によりますが、開封済みは買取不可とする業者が多くなっています。買取対応している場合でも査定額は市場相場の20〜40%程度に下がります。未開封維持を強く推奨します。</div>
+              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">業者によりますが、開封済みは買取不可とする業者が多くなっています。買取対応している場合でも査定額は未開封品より下がります。未開封維持を強く推奨します。</div>
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q3. 箱や付属品がなくても売れますか？</summary>
-              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">本体のみでも買取可能ですが、業界目安として化粧箱付きより<strong>10〜25%減額</strong>になります。特に響21年・30年は付属品の影響が大きく、可能な限り元の状態で保管しておくことが重要です。</div>
+              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">本体のみでも買取可能ですが、化粧箱付きより掲示価格は下がります。大黒屋の響17年は箱あり48,000円・箱なし38,000円です（2027年1月1日確認）。可能な限り元の状態で保管しておくことが重要です。</div>
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q4. 響17年は終売だと聞きましたが、今後相場はどうなりますか？</summary>
@@ -458,7 +445,7 @@ export default function HibikiKaitoriPage() {
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q7. 査定で減額される主な理由は何ですか？</summary>
-              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">主な減額要因は (1)液面減少、(2)ラベル汚れ・破れ、(3)キャップ錆び、(4)外箱欠品・破損、(5)シリアル不鮮明、(6)保管環境の悪さによる劣化です。各要素ごとに業界目安の減額率があり、複合する場合は累積で影響します。</div>
+              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">主な減額要因は (1)液面減少、(2)ラベル汚れ・破れ、(3)キャップ錆び、(4)外箱欠品・破損、(5)シリアル不鮮明、(6)保管環境の悪さによる劣化です。減額の幅は業者やボトルによって異なります。</div>
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q8. 古い響（10年以上前のロット）でも買い取ってもらえますか？</summary>
