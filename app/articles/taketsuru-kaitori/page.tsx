@@ -221,7 +221,7 @@ export default function TaketsuruKaitoriPage() {
 
           <div className="overflow-x-auto my-5 not-prose">
             <table className="w-full text-sm">
-              <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル</th><th className="py-2 pr-3 text-right">大黒屋（10/25更新）</th><th className="py-2 pr-3 text-right">ストックラボ（10/24更新）</th><th className="py-2 text-right">LINXAS（9/30更新）</th></tr></thead>
+              <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル</th><th className="py-2 pr-3 text-right">大黒屋（12/29更新）</th><th className="py-2 pr-3 text-right">ストックラボ（12/31更新）</th><th className="py-2 text-right">LINXAS（12/29更新）</th></tr></thead>
               <tbody>
                 {storeRows.map((r) => (
                   <tr key={r.item} className="border-b border-warm-border/60">
