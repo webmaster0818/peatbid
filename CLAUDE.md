@@ -1542,3 +1542,4 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 🚨 `generate-brand-pages-v3.py` を単独で実行すると、バイセル・福ちゃんの計測リンクが生URLに戻り、title の年月も【2027年1月】に変わる（後段のパッチ適用が前提）。数頁だけ直すときは、`store_prices._trend_svg` の新旧の出力と文言を、JSON と page.tsx の両方で置き換える。
 - 週次登録（data/article-yahoo-weekly.json）72→74本・computed 12→14本：clonakilty-highball-teika（缶 落札なし・瓶のギャレーヘッド 9件 2,720〜4,800円。7/7 終了の1件が漏れていたので落札例に追加）・dewars-12-highball-teika（落札なし。瓶の12年の中央値は dewars-kaitori の data.json から読む。title の「他のハイボール缶5種」は表では4種だったので訂正）。未登録の残りは18本（egans-highball-teika から）。
 - `refresh-article-yahoo.py` の検索間隔を 2秒→3秒に。
+- build（heap8192・共有ロック 09:31〜09:35）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（deploy リポの全 HTML の文字列）px.a8 10,793・www14.a8 16,740・rentracks 29,906 不変。source 38eb87b84／deploy b6dd262f260 → 10:07 本番確認（push から約30分・空コミットなし）。Indexing なし。
