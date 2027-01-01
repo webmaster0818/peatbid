@@ -38,7 +38,7 @@ ART = ROOT / "app" / "articles"
 LIST = ROOT / "data" / "article-yahoo-weekly.json"
 MONTH_RE = re.compile(r"【20\d\d年\d{1,2}月】")
 TODAY = date.today().isoformat()
-MIN_SAMPLE, MAX_PAGES, WAIT = 20, 3, 2.0
+MIN_SAMPLE, MAX_PAGES, WAIT = 20, 3, 3.0
 KNOWN = {"label", "query", "fetched_at", "end_date_from", "end_date_to", "raw_n", "title_filtered_n", "filtered_n",
          "median", "q1", "q3", "min", "max", "insufficient", "regex"}
 JUNK_RE = re.compile(

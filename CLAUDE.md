@@ -1534,3 +1534,11 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 🔁 グラフが無いことを確認済みで `ended` が未設定：竹鶴21年・25年・ピュアモルト（12/31 確認）、余市NV・宮城峡NV・ダブルディスティラリーズ（12/30 確認）。未確認：余市10年・山崎25年。
 - 週次登録（data/article-yahoo-weekly.json）70→72本・computed 10→12本：benromach-12-teika（10年 中央値 3,848円・n=35／15年 n=11／21年 n=7／12年46%は落札なし）・glenlivet-provence-teika（n=10・4,400〜6,980円）。落札額・件数の直書きを data.json からの計算に変えた。落札例（examples）だけ手で更新。未登録の残りは20本（clonakilty-highball-teika から）。
 - 新しく登録する記事の data.json は、区分の fetched_at を古い日付にして `refresh-article-yahoo.py --only` を回すと初期値が入る（前日の日付だと「前回の件数を再現できない」で HOLD になる）。
+
+### 2027-01-01 朝（G・tomomi-2）ストックラボの月別グラフの表記 残り8頁・週次登録2本
+- ストックラボの9ページ（竹鶴21年・25年・NV白・NV黒、余市NV・10年、宮城峡NV、イチローズモルト DD、山崎25年）を 1/1 に開き、月別グラフの掲載が無いことを確認（robots OK・HTTP 200）。kaitori 8頁の `trend` に `ended` を付け、早見表・FAQ の月別中央値にも「確認時の掲載値」と明記。値は変えていない。
+- 🔁 同じくストックラボの月別中央値を使っていて未確認・未修正：hakushu-25・hibiki-30（`trend2`）、yamazaki-18-kihaku・macallan-25・laphroaig-nv（本文）、yamazaki-nv-hako-nashi。
+- 🔁 ストックラボの掲示価格は 12/31 更新で変わっている（宮城峡NV 3,500〜4,500円、余市NV 4,000〜5,000円、竹鶴NV白 3,700〜4,700円）。各頁の店舗価格は 10〜11月の確認日のまま＝6〜7店をまとめて取り直すときに直す。
+- 🚨 `generate-brand-pages-v3.py` を単独で実行すると、バイセル・福ちゃんの計測リンクが生URLに戻り、title の年月も【2027年1月】に変わる（後段のパッチ適用が前提）。数頁だけ直すときは、`store_prices._trend_svg` の新旧の出力と文言を、JSON と page.tsx の両方で置き換える。
+- 週次登録（data/article-yahoo-weekly.json）72→74本・computed 12→14本：clonakilty-highball-teika（缶 落札なし・瓶のギャレーヘッド 9件 2,720〜4,800円。7/7 終了の1件が漏れていたので落札例に追加）・dewars-12-highball-teika（落札なし。瓶の12年の中央値は dewars-kaitori の data.json から読む。title の「他のハイボール缶5種」は表では4種だったので訂正）。未登録の残りは18本（egans-highball-teika から）。
+- `refresh-article-yahoo.py` の検索間隔を 2秒→3秒に。

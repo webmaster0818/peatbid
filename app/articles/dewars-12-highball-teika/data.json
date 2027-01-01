@@ -2,15 +2,32 @@
   "slug": "dewars-12-highball-teika",
   "official": {
     "pr": "https://prtimes.jp/main/html/rd/p/000003275.000012361.html",
-    "checked_at": "2026-12-25"
+    "checked_at": "2027-01-01"
   },
   "yahoo": {
-    "queries": [
-      "デュワーズ 12年 ハイボール",
-      "デュワーズ12年ハイボール 缶"
-    ],
-    "fetched_at": "2026-12-25",
-    "raw_n": 0,
-    "sold": []
+    "can": {
+      "label": "デュワーズ12年ハイボール（350ml缶）",
+      "query": "デュワーズ 12年 ハイボール／デュワーズ12年ハイボール 缶",
+      "fetched_at": "2027-01-01",
+      "end_date_from": null,
+      "end_date_to": null,
+      "raw_n": 2,
+      "title_filtered_n": 0,
+      "filtered_n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": null,
+      "max": null,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:デュワーズ|DEWAR))(?=.*12)(?=.*(?:ハイボール|highball))(?=.*(?:缶|350))",
+        "exclude": "グラス|ジョッキ|タンブラー|酒欠品|空",
+        "flags": "i",
+        "ml": [
+          350
+        ]
+      }
+    }
   }
 }

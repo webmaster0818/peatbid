@@ -1,18 +1,30 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
+import bottle from "../dewars-kaitori/data.json";
 
-// 2026-12-25 新規（kw-expansion queue・深夜02時の回）。手書き＝週次再生成の対象外。
-// 価格はサッポロビールの PR TIMES「参考小売価格 340円 ※税抜価格」。税込374円は当サイトの計算。落札0件。比較表の各価格は各記事の公式出典と同じ。
+// 2026-12-25 新規（kw-expansion queue・深夜02時の回）。
+// 2027-01-01 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値はすべて data.json からの計算（20件以上／未満の両方に対応）。瓶の値は dewars-kaitori の data.json から読む。
+// 価格はサッポロビールの PR TIMES「参考小売価格 340円 ※税抜価格」。税込374円は当サイトの計算。比較表の各価格は各記事の公式出典と同じ。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const periodOf = (a: Agg) => (a.end_date_from && a.end_date_to ? `${fmtDate(a.end_date_from)}〜${fmtDate(a.end_date_to)}` : "—");
+const can = Y.can;
+const canMed = medOf(can);
+const canRange = rangeOf(can);
+const b12 = (bottle.yahoo as unknown as Record<string, Agg>)["12"];
+const b12Med = medOf(b12);
+const b12Range = rangeOf(b12);
 
 export const metadata: Metadata = {
-  title: "デュワーズ12年ハイボールの値段は340円（税抜）｜他のハイボール缶5種と比較",
+  title: "デュワーズ12年ハイボールの値段は340円（税抜）｜他のハイボール缶4種と比較",
   description: "サッポロビールが2026年11月17日に発売した「デュワーズ12年ハイボール」の参考小売価格は、350mlで340円（税抜）です。純アルコール量1gあたりの価格で、他のハイボール缶と比べました。",
   alternates: { canonical: "/articles/dewars-12-highball-teika/" },
 };
@@ -152,10 +164,13 @@ export default function Dewars12HighballTeikaPage() {
 
           <h2 id="souba">3. 瓶の相場とヤフオクの状況</h2>
           <p>
-            ヤフオクの落札済みオークションを「デュワーズ 12年 ハイボール」などで検索しましたが、この缶の落札は見つかりませんでした（取得日 {Y.fetched_at}）。そのため、落札額の目安は出していません。
+            ヤフオクの落札済みオークションを「デュワーズ 12年 ハイボール」などで検索し、終了から180日以内に1本ずつ出品されたものを集計しています（取得日 {can.fetched_at}）。
+            {canRange
+              ? `この缶の落札は${can.filtered_n}件で、落札額は${canRange}${canMed ? `、中央値は${yenFmt(canMed)}` : ""}です。${canMed ? "" : "件数が20件に届かないため、中央値は出していません。"}`
+              : "この缶の落札は見つかりませんでした。そのため、落札額の目安は出していません。"}
           </p>
           <p>
-            瓶のデュワーズ12年（700ml）は、落札額の中央値が1,813円です（49件・2026年12月24日集計）。最新の値は<Link href="/articles/dewars-kaitori/" className={linkCls}>デュワーズの買取相場</Link>で確認できます。
+            瓶のデュワーズ12年（700ml）は、{b12Med ? `落札額の中央値が${yenFmt(b12Med)}` : b12Range ? `落札額が${b12Range}` : "落札なし"}です（{b12.filtered_n}件・{b12.fetched_at}取得）。ほかの年数は<Link href="/articles/dewars-kaitori/" className={linkCls}>デュワーズの買取相場</Link>で確認できます。
           </p>
 
           <h2 id="faq">4. よくある質問</h2>
@@ -174,7 +189,7 @@ export default function Dewars12HighballTeikaPage() {
           <ul className="text-sm">
             <li>サッポロビール プレスリリース <a href={off.pr} className={linkCls} rel="noopener" target="_blank">「デュワーズ12年ハイボール」11月17日(火)数量限定発売</a>（PR TIMES・2026年11月16日・{off.checked_at}確認）</li>
             <li>比較した缶の価格の出典は、各商品の記事に載せています。</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（缶は {can.fetched_at}、瓶は {b12.fetched_at} 取得）。題名の条件で絞り込んでいます（条件は目視で設定）。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

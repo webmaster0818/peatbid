@@ -2,14 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-12-25 新規（kw-expansion queue・深夜02時の回）。手書き＝週次再生成の対象外。
-// 価格はコートーコーポレーションの @Press（2025/4/23）「店頭販売価格」。現在の販売状況は公式で確認できず＝そう書く。缶の落札0件・瓶は一覧（1本出品のみ・ギャレーヘッド）。
+// 2026-12-25 新規（kw-expansion queue・深夜02時の回）。
+// 2027-01-01 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値はすべて data.json からの計算（20件以上／未満の両方に対応）。落札例（examples）だけは手で更新する。
+// 価格はコートーコーポレーションの @Press（2025/4/23）「店頭販売価格」。現在の販売状況は公式で確認できず＝そう書く。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const periodOf = (a: Agg) => (a.end_date_from && a.end_date_to ? `${fmtDate(a.end_date_from)}〜${fmtDate(a.end_date_to)}` : "—");
+const canRange = rangeOf(Y.can);
+const ghMed = medOf(Y.gh);
+const ghRange = rangeOf(Y.gh);
 
 export const metadata: Metadata = {
   title: "クロナキルティ ハイボールの値段は438円｜ローソン限定缶の価格比較",
@@ -87,7 +95,7 @@ export default function ClonakiltyHighballTeikaPage() {
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               <li><strong>350ml缶の店頭販売価格は438円（税込）</strong>、度数は7%です。</li>
               <li>2025年4月22日に、酒類を扱う全国のローソンで発売されました。</li>
-              <li>2026年12月25日時点で販売が続いているかは、輸入元の発表では確認できませんでした。</li>
+              <li>現在も販売が続いているかは、輸入元の発表では確認できませんでした（{off.checked_at}確認）。</li>
             </ul>
           </div>
 
@@ -148,15 +156,40 @@ export default function ClonakiltyHighballTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札例</h2>
           <p>
-            缶の落札は見つかりませんでした（取得日 {Y.fetched_at}）。参考として、クロナキルティの瓶のうち、出品が多かった「ギャレーヘッド シングルモルト」（700ml・40%）の1本出品を載せます。
+            {canRange
+              ? `ハイボール缶の落札は${Y.can.filtered_n}件で、落札額は${canRange}です（${Y.can.fetched_at}取得）。`
+              : `ハイボール缶を1本ずつ出品した落札は見つかりませんでした（${Y.can.fetched_at}取得）。`}
+            参考として、クロナキルティの瓶のうち「ギャレーヘッド シングルモルト」（700ml・40%）の落札額も集計しています。対象は、終了から180日以内の出品です。
           </p>
+          <div className="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>対象</th><th>件数</th><th>中央値</th><th>落札額の範囲</th><th>終了日</th></tr>
+              </thead>
+              <tbody>
+                {[Y.can, Y.gh].map((a) => (
+                  <tr key={a.label}>
+                    <td>{a.label}</td>
+                    <td>{a.filtered_n}件</td>
+                    <td>{medOf(a) ? yenFmt(medOf(a) as number) : "—"}</td>
+                    <td>{rangeOf(a) ?? "落札なし"}</td>
+                    <td>{periodOf(a)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">
+            ※取得日 {Y.gh.fetched_at}。1本ずつの出品だけを対象に、極端に離れた金額を除いて集計しています。件数が20件に届かない場合は中央値を出していません。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。
+          </p>
+          <p>瓶の落札例は次のとおりです（{data.examples_fetched_at}取得）。上の集計で除いた金額も含みます。</p>
           <div className="table-wrapper">
             <table>
               <thead>
                 <tr><th>出品の内容</th><th>落札額</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {Y.sold.map((s, i) => (
+                {data.examples.map((s, i) => (
                   <tr key={i}>
                     <td>{s.label}</td>
                     <td>{yenFmt(s.price)}</td>
@@ -166,12 +199,11 @@ export default function ClonakiltyHighballTeikaPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">
-            ※取得日 {Y.fetched_at}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。件数が少ないため、中央値は出していません。
-          </p>
-          <p>
-            落札額は2,720〜5,940円と幅があります。並行輸入品と正規品が混ざっているため、金額だけで単純に比べられません。
-          </p>
+          {ghRange ? (
+            <p>
+              集計した瓶の落札額は{ghRange}{ghMed ? `、中央値は${yenFmt(ghMed)}` : ""}です。並行輸入品と記載された出品と、記載のない出品が混ざっているため、金額だけで単純には比べられません。
+            </p>
+          ) : null}
 
           <h2 id="faq">4. よくある質問</h2>
           <div className="space-y-3 not-prose">
@@ -189,7 +221,7 @@ export default function ClonakiltyHighballTeikaPage() {
           <ul className="text-sm">
             <li>コートーコーポレーション プレスリリース <a href={off.pr} className={linkCls} rel="noopener" target="_blank">クロナキルティ蒸留所のジン・ウイスキーのRTD缶を日本初販売</a>（@Press・2025年4月23日・{off.checked_at}確認）</li>
             <li>比較した缶の価格の出典は、各商品の記事に載せています。</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {Y.gh.fetched_at}）。題名の条件で絞り込んでいます（条件は目視で設定）。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
