@@ -62,7 +62,7 @@ const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
   title: `ジャパニーズウイスキーの買取相場【2026年11月】${okRows.length}本の落札中央値一覧｜山崎・白州・響・竹鶴・余市・宮城峡ほか`,
-  description: `ジャパニーズウイスキーの買取価格一覧。買取店の掲示で山崎12年20,000円、白州12年20,000円、響21年67,000円、竹鶴17年31,000円（LINXAS・2027年1月2日確認）。ヤフオク過去180日の落札中央値（${okRows.length}本・毎週更新）、「ジャパニーズウイスキー」の表示基準、売る前に確認するラベルの項目も掲載。`,
+  description: `ジャパニーズウイスキーの買取価格一覧。買取店の掲示で山崎12年20,000円、白州12年20,000円、響21年67,000円、竹鶴17年31,000円（LINXAS・2027年1月2日確認）。ヤフオク過去180日の落札中央値（${okRows.length}本・毎週更新）、「ジャパニーズウイスキー」の表示基準も掲載。`,
   alternates: { canonical: "/articles/japanese-whisky-kaitori/" },
 };
 
