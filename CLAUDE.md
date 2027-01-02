@@ -1559,3 +1559,10 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 集計条件を変更（前回と条件差あり）：検索語 7→4 語・各6ページ（最大300件）、容量の記載がない出品を除く（`ml_required`）、700ml は「40%」の表記を必須、グラス付き・オリ有を除外。700ml 2,055→2,000円（n=126）・1000ml 2,200→2,198円（n=64）・ゴールドシール 750ml 1,950→1,923円（n=37）・ベリーオールド 2,100→2,200円（n=55）・赤青旗 5,555〜11,000円（n=17）。外れ値とした落札の例（examples）だけ手で更新。Pernod Ricard の公式ページと PR TIMES（1624.42435）は 1/2 に再確認。
 - 週次登録（data/article-yahoo-weekly.json）74→77本・computed 14→17本：ほかに egans-highball-teika（9/12 の 1,900円が漏れていたので 9→10件。価格・販売店は商品サイトと国分の PDF で確認）・johnnie-walker-speyside-origin-teika（700ml 14件 2,999〜6,158円〔6,600円は外れ値〕・1L 3件。「差は2,000円前後」を各範囲の表示に変更）。未登録の残りは16本（junenmyo-teika から）。
 - build（heap8192・共有ロック 09:27〜09:31）EXIT0・*.txt 削除（robots 保全）・precheck ✅（3,195）・heading-lint 0・rsync の deleting は旧 buildId のみ。計測（out/ と deploy リポの全 HTML の文字列）px.a8 10,809・www14.a8 16,740・rentracks 29,919 不変。Indexing なし。
+
+### 2027-01-02 12:00（成長ルーチン P・tomomi-2）ニッカ6頁の掲示価格の取り直し・竹鶴17年／カードシリーズ／山崎ハブ等の冒頭に掲示額
+- store-prices.json：miyagikyo-12（参考の10年を含む）・miyagikyo-15・taketsuru-25・yoichi-10・yoichi-20 を 1/2 に全店取り直し。**taketsuru-17・ichirosu-card を新設**。`ichirosu-card` は `profile`（度数46〜61.2%・1985〜2000年蒸溜・720mlの例外）で brands.csv の「NV・46%」を上書き＝角度9頁にも反映。「1本数百万円〜数千万円」は出典が無いので外した。
+- ストックラボの月別グラフは 1/1 には無かったが **1/2 には復活**（グラフ更新 2027/01/02）。余市10年・竹鶴25年は `ended` を外して 11〜12月の値を追加。🔁 `ended` のまま残る頁（竹鶴21年・ピュアモルト、竹鶴まとめ、余市NV・宮城峡NV・DD・山崎25年・白州25年など）は 1/1 時点の確認文としては正しい。次に取り直すときに戻す。
+- 手書き：yamazaki-kaitori（7店の表。storeRows）・royal-salute-kaitori（LINXAS の掲示と大黒屋の実績）・japanese-whisky-kaitori（LINXAS 1店にそろえた22本の表）の冒頭に掲示買取額を新設。取り直すときは各 page.tsx の `storeRows` と description・FAQ を一緒に直す。
+- hibiki-kaitori：海外オークションの手数料「合計15〜20%程度」は出典が無く、Whisky.Auction の公式料金表の数字に差し替え（whiskyauctioneer.com は 403、scotchwhiskyauctions.com は転送ループで読めない）。
+- 生成ページの部分更新は前日と同じ手順（旧・新を一時フォルダに生成し、差分だけ git merge-file）。`npx tsc --noEmit` は既定のヒープ（約4GB）では OOM。

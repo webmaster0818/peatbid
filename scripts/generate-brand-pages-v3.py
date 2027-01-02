@@ -626,7 +626,7 @@ def render_page(b, all_brands):
     # 2026-10-27 16時: 「余市 nv 買取」「余市 ノンエイジ 買取」が余市10年に着地（GSC 9/27〜10/24・yoichi-nv は URL 検査で未認識）。
     # 10年ページの h1 直下で、年数表記なし（NV）は別商品であることと主ページを示す。
     INTENT_BANNER = {
-        "yoichi-10": 'このページは<strong>ラベルに「10」の年数表記がある余市10年</strong>の買取価格です。年数表記の無い<strong>余市（ノンエイジ・NV）</strong>は別の商品で、買取店の掲示価格は 3,000〜5,300円（2026-10-24確認）と大きく異なります。余市NVを売る場合は <Link href="/articles/yoichi-nv-kaitori/" className="text-amber-dark underline font-bold">余市NV（ノンエイジ）の買取価格・相場 →</Link>',
+        "yoichi-10": 'このページは<strong>ラベルに「10」の年数表記がある余市10年</strong>の買取価格です。年数表記の無い<strong>余市（ノンエイジ・NV）</strong>は別の商品で、買取店の掲示価格は 2,500〜5,000円（2027-01-02確認）と大きく異なります。余市NVを売る場合は <Link href="/articles/yoichi-nv-kaitori/" className="text-amber-dark underline font-bold">余市NV（ノンエイジ）の買取価格・相場 →</Link>',
     }
     hub_banner_html = ""
     if slug_base in INTENT_BANNER:

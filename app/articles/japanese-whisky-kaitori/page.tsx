@@ -62,9 +62,40 @@ const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
   title: `ジャパニーズウイスキーの買取相場【2026年11月】${okRows.length}本の落札中央値一覧｜山崎・白州・響・竹鶴・余市・宮城峡ほか`,
-  description: `ジャパニーズウイスキーの買取相場を、ヤフオク過去180日の落札中央値で銘柄別に一覧にしています（${okRows.length}本・毎週更新）。日本洋酒酒造組合の表示基準による「ジャパニーズウイスキー」の要件と、売る前に確認するラベルの項目もまとめています。`,
+  description: `ジャパニーズウイスキーの買取価格一覧。買取店の掲示で山崎12年20,000円、白州12年20,000円、響21年67,000円、竹鶴17年31,000円（LINXAS・2027年1月2日確認）。ヤフオク過去180日の落札中央値（${okRows.length}本・毎週更新）、「ジャパニーズウイスキー」の表示基準、売る前に確認するラベルの項目も掲載。`,
   alternates: { canonical: "/articles/japanese-whisky-kaitori/" },
 };
+
+// 冒頭の掲示買取額（手書き・2027-01-02 に LINXAS のページで確認）。取り直すときは1店のまま全行をまとめて
+const STORE_CHECKED = "2027年1月2日";
+const storeRows: { href?: string; name: string; boxed: string; noBox: string }[] = [
+  { href: "/articles/yamazaki-nv-kaitori/", name: "山崎 ノンエイジ", boxed: "8,800円", noBox: "8,800円" },
+  { href: "/articles/yamazaki-12-kaitori/", name: "山崎12年", boxed: "20,000円", noBox: "19,700円" },
+  { href: "/articles/yamazaki-18-kaitori/", name: "山崎18年", boxed: "87,000円", noBox: "79,000円" },
+  { href: "/articles/yamazaki-25-kaitori/", name: "山崎25年（新型）", boxed: "800,000円", noBox: "—" },
+  { href: "/articles/hakushu-nv-kaitori/", name: "白州 ノンエイジ", boxed: "8,900円", noBox: "8,900円" },
+  { href: "/articles/hakushu-12-kaitori/", name: "白州12年", boxed: "20,000円", noBox: "19,500円" },
+  { href: "/articles/hakushu-18-kaitori/", name: "白州18年", boxed: "67,500円", noBox: "60,500円" },
+  { href: "/articles/hakushu-25-kaitori/", name: "白州25年", boxed: "430,000円", noBox: "—" },
+  { href: "/articles/hibiki-nv-kaitori/", name: "響 ジャパニーズハーモニー", boxed: "9,000円", noBox: "9,000円" },
+  { href: "/articles/hibiki-17-kaitori/", name: "響17年", boxed: "45,000円", noBox: "38,000円" },
+  { href: "/articles/hibiki-21-kaitori/", name: "響21年", boxed: "67,000円", noBox: "61,000円" },
+  { href: "/articles/hibiki-30-kaitori/", name: "響30年（新型）", boxed: "540,000円", noBox: "—" },
+  { href: "/articles/taketsuru-pure-kaitori/", name: "竹鶴ピュアモルト（白）", boxed: "4,200円", noBox: "4,200円" },
+  { href: "/articles/taketsuru-17-kaitori/", name: "竹鶴17年", boxed: "31,000円", noBox: "27,000円" },
+  { href: "/articles/taketsuru-21-kaitori/", name: "竹鶴21年", boxed: "61,000円", noBox: "56,000円" },
+  { href: "/articles/taketsuru-25-kaitori/", name: "竹鶴25年", boxed: "160,000円", noBox: "—" },
+  { href: "/articles/yoichi-nv-kaitori/", name: "余市 ノンエイジ", boxed: "3,900円", noBox: "3,900円" },
+  { href: "/articles/yoichi-10-kaitori/", name: "余市10年（現行品）", boxed: "18,500円", noBox: "17,500円" },
+  { href: "/articles/yoichi-15-kaitori/", name: "余市15年", boxed: "60,000円", noBox: "53,500円" },
+  { href: "/articles/yoichi-20-kaitori/", name: "余市20年", boxed: "150,000円", noBox: "—" },
+  { href: "/articles/miyagikyo-12-kaitori/", name: "宮城峡12年", boxed: "28,000円", noBox: "—" },
+  { href: "/articles/miyagikyo-15-kaitori/", name: "宮城峡15年", boxed: "45,000円", noBox: "—" },
+];
+const storeSources: [string, string, string][] = [
+  ["LINXAS（価格表）", "https://linxas.shop/whiskey/", "2026-12-29 更新"],
+  ["LINXAS（宮城峡）", "https://linxas.shop/whiskey/nikka-miyagikyo/", "2026-12-28 更新"],
+];
 
 const faqs = [
   {
@@ -72,6 +103,10 @@ const faqs = [
     a: nvLow !== null && nvHigh !== null && top
       ? `銘柄と年数によって大きく異なります。当サイトの集計（ヤフオク過去180日の落札中央値・取得日 ${fetchedAt}）では、山崎・白州・響のノンエイジ（年数表記なし）が${yen(nvLow)}〜${yen(nvHigh)}、一覧の中で最も高いのは${top.name}の${yen(M[top.slug].median as number)}です。これは落札された市場価格であり、業者の買取額はここから手数料等を引いた水準になります。`
       : "落札データは現在集計中です。",
+  },
+  {
+    q: "買取店はジャパニーズウイスキーをいくらで買い取っていますか？",
+    a: "LINXAS の掲示価格（箱あり・2026-12-29 更新・2027-01-02 確認）では、山崎12年 20,000円、山崎18年 87,000円、白州12年 20,000円、白州18年 67,500円、響21年 67,000円、竹鶴17年 31,000円、余市10年（現行品）18,500円です。掲示価格は店によって違うため、銘柄ごとのページで複数店の金額を比べてください。",
   },
   {
     q: "「ジャパニーズウイスキー」と表示できるのはどんなウイスキーですか？",
@@ -136,7 +171,30 @@ export default function JapaneseWhiskyKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">ジャパニーズウイスキーの買取相場｜銘柄別の落札中央値と「ジャパニーズウイスキー」の表示基準</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: {fetchedAt > CHECKED ? fetchedAt : CHECKED} / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: {fetchedAt > "2027-01-02" ? fetchedAt : "2027-01-02"} / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
+
+          <section aria-labelledby="quick-price" className="bg-white border-2 border-amber/40 rounded-xl p-5 mb-8 not-prose">
+            <h2 id="quick-price" className="text-lg font-bold text-ink mb-2">ジャパニーズウイスキーの買取価格一覧（LINXAS の掲示・{STORE_CHECKED}確認）</h2>
+            <p className="text-sm text-ink mb-3"><strong>買取店 LINXAS の掲示価格で、山崎・白州・響のノンエイジは 8,800〜9,000円、12年は 20,000円（山崎・白州）、18年は 67,500〜87,000円（白州・山崎）</strong>です（未開封・700ml。山崎・白州の18年、響21年、山崎25年・響30年はホログラムシールありの価格）。同じ条件で比べられるよう1店の金額にそろえています。ほかの店の掲示価格は各銘柄のページにあります。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">銘柄</th><th className="py-2 pr-3 text-right">箱あり</th><th className="py-2 text-right">箱なし</th></tr></thead>
+                <tbody>
+                  {storeRows.map((r) => (
+                    <tr key={r.name} className="border-b border-warm-border/60">
+                      <th scope="row" className="py-2 pr-3 text-left font-normal">{r.href ? <Link href={r.href} className="text-amber-dark underline hover:text-burgundy">{r.name}</Link> : r.name}</th>
+                      <td className="py-2 pr-3 text-right font-bold whitespace-nowrap">{r.boxed}</td>
+                      <td className="py-2 text-right whitespace-nowrap">{r.noBox}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-warm-gray leading-relaxed mt-2">出典: {storeSources.map(([n, u, d], i) => (
+              <span key={n}>{i > 0 ? "・" : ""}<a href={u} target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">{n}</a>（{d}）</span>
+            ))}。掲示価格は各店の参考額で、実際の買取額はボトルの状態・付属品と査定で決まります。</p>
+            <p className="text-xs text-warm-gray mt-2">「—」は箱なしの金額が分けて掲示されていないものです。</p>
+          </section>
 
           <div className="bg-gold-bg border-2 border-amber/30 rounded-xl p-5 my-6 not-prose">
             <p className="font-bold text-ink mb-2">結論</p>
@@ -256,6 +314,9 @@ export default function JapaneseWhiskyKaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>日本洋酒酒造組合「<a href={OFFICIAL_PAGE} target="_blank" rel="noopener noreferrer" className={linkCls}>ウイスキーにおけるジャパニーズウイスキーの表示に関する基準</a>」（<a href={OFFICIAL_PDF} target="_blank" rel="noopener noreferrer" className={linkCls}>基準本文 PDF</a>・2021年2月12日制定。{CHECKED}確認）</li>
+            <li>買取店の掲示価格：{storeSources.map(([n, u, d], i) => (
+              <span key={n}>{i > 0 ? "・" : ""}<a href={u} target="_blank" rel="noopener noreferrer nofollow" className={linkCls}>{n}</a>（{d}）</span>
+            ))}（{STORE_CHECKED}確認）</li>
             <li>落札中央値：ヤフオクの落札相場検索（過去180日・700ml）。毎週月曜に取得し、IQR 1.5倍で外れ値を除いた中央値。n&lt;20 または品質確認で外れた銘柄は掲載しません。取得日 {fetchedAt}。集計方法の詳細は<Link href="/methodology/" className={linkCls}>データの集計方法</Link>をご覧ください。</li>
           </ul>
 

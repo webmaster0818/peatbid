@@ -45,7 +45,7 @@ export default function IchirosuCardKaifuZumiPage() {
           <div className="bg-cream/30 border border-warm-border rounded-xl p-4 mb-6 not-prose">
             <p className="text-xs text-amber-dark font-bold tracking-wider mb-2">対象銘柄</p>
             <p className="font-display text-xl font-semibold text-ink">イチローズモルト カードシリーズ</p>
-            <p className="text-xs text-warm-gray mt-1">ジャパニーズウイスキー / ベンチャーウイスキー / ノンエイジ / 希少度 ウルトラレア / 市場相場 市場相場データ集計中</p>
+            <p className="text-xs text-warm-gray mt-1">ジャパニーズウイスキー / ベンチャーウイスキー / 1985〜2000年蒸溜 / 希少度 ウルトラレア / 市場相場 市場相場データ集計中</p>
             <p className="text-xs text-warm-gray mt-2">→ <Link href="/articles/ichirosu-card-kaitori/" className="text-amber-dark underline">イチローズモルト カードシリーズの買取相場ガイド</Link></p>
           </div>
 
@@ -106,7 +106,7 @@ export default function IchirosuCardKaifuZumiPage() {
           </div>
 
           <h2 id="section-0">1. イチローズモルト カードシリーズの市場ポジションとデータ分析</h2>
-          <div dangerouslySetInnerHTML={{ __html: `<p><strong>イチローズモルト カードシリーズ</strong>はジャパニーズウイスキー（ベンチャーウイスキー）のノンエイジ（NV）、度数46%、希少度は超希少に分類される銘柄です。</p><p>本銘柄は二次流通の落札サンプルが少ないため、実勢中央値は掲載していません。相場が定まりにくいため、複数の業者の査定で実際の金額をご確認ください。</p><p>ジャパニーズウイスキーは世界的な評価の高まりにより需要が強く、特に終売・長期熟成の銘柄は中長期で価格が上昇しやすい傾向があります。一方で、短期的には為替やオークションの結果により変動するため、売却の時期の判断が重要です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
+          <div dangerouslySetInnerHTML={{ __html: `<p><strong>イチローズモルト カードシリーズ</strong>はジャパニーズウイスキー（ベンチャーウイスキー）の1985〜2000年蒸溜、度数46〜61.2%（カードにより異なる・ジョーカーを除く）、希少度は超希少に分類される銘柄です。</p><p>本銘柄は二次流通の落札サンプルが少ないため、実勢中央値は掲載していません。相場が定まりにくいため、複数の業者の査定で実際の金額をご確認ください。</p><p>ジャパニーズウイスキーは世界的な評価の高まりにより需要が強く、特に終売・長期熟成の銘柄は中長期で価格が上昇しやすい傾向があります。一方で、短期的には為替やオークションの結果により変動するため、売却の時期の判断が重要です。</p><p>※ 数値は当サイトがYahoo!オークションの過去180日落札データ（IQRで外れ値除去）から集計した参考値で、買取額を保証するものではありません。</p>` }} />
 
           <h2 id="section-1">2. 開封済みイチローズモルト カードシリーズの査定額の目安</h2>
           <div dangerouslySetInnerHTML={{ __html: `<p>未開封・箱付きの市場相場を基準として、開封済みは状態により以下の範囲で査定されます。</p><ol><li><strong>9割以上残</strong>: 市場相場の30〜40%程度</li><li><strong>7割以上残</strong>: 市場相場の25〜35%程度</li><li><strong>5割以上残</strong>: 市場相場の20〜30%程度</li><li><strong>3割以上残</strong>: 基準の10〜20%</li><li><strong>1割以下残</strong>: 買取不可の場合があります。空き瓶として数千円で買い取られる場合もあります</li></ol>` }} />

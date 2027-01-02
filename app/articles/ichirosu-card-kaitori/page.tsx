@@ -6,11 +6,11 @@ import priceData from "@/data/price-history/ichirosu-card.json";
 
 export const metadata: Metadata = {
   title: 'イチローズモルト カードシリーズの買取相場ガイド【2026年12月最新】状態別の目安',
-  description: 'イチローズモルト カードシリーズ（Ichiros Malt Card Series）の買取相場ガイドです。箱なし・開封済み等の状態別の目安、買取業者3社の比較、高く売るためのポイント、贋作のリスクについて解説しています。',
+  description: 'イチローズモルト カードシリーズの買取価格をカード別に掲載。ストックラボの掲示（2027年1月2日確認）で1本300,000〜851,000円、ジョーカー モノクローム850,000円〜、テン・オブ・スペード800,000円〜。全54種の蒸溜年・度数と金額、見分け方も。',
 };
 
 function FaqSchema() {
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{ "@type": "Question", "name": 'イチローズモルト カードシリーズの市場相場はいくらですか？', "acceptedAnswer": { "@type": "Answer", "text": 'イチローズモルト カードシリーズの市場相場は過去180日の落札データが20件に満たないため、市場相場の中央値は掲載していません。業者の買取査定額は各社の在庫状況・キャンペーン・状態評価により変動するため、最新の査定額は LINXAS / バイセル / 福ちゃん など各業者のページで直接ご確認ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズを高く売るコツは？', "acceptedAnswer": { "@type": "Answer", "text": '(1)外箱・冊子・カートン等の付属品を揃える、(2)未開封のまま売る、(3)複数の業者で相見積もりを取る、(4)直射日光を避けて縦置きで保管する、(5)売却の時期を年末年始・お中元の時期に合わせる、の5点が基本です。' } }, { "@type": "Question", "name": '開封済みのイチローズモルト カードシリーズでも買取できますか？', "acceptedAnswer": { "@type": "Answer", "text": 'はい、買取の対象となる場合があります。業界一般の目安として、残量9割以上の場合は市場相場の30〜40%程度、半分以下では大幅な減額となる傾向があります（評価基準は業者により異なります）。蓋が確実に閉まっており、ラベル・付属品の状態が良好であれば、査定額が高くなる傾向があります。実際の査定額は各業者のページでご確認ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズは箱なしでも買取してもらえますか？', "acceptedAnswer": { "@type": "Answer", "text": 'はい、買取可能です。未開封・箱なし（ラベル良好）の業界一般の目安は市場相場の80〜90%程度で、完品と比べて1〜2割の減額が目安です。冊子やカートンが一部でも残っている場合は、あわせて査定に出すと評価の対象になります。減額幅は業者により異なるため、箱なしの場合は特に複数社での相見積もりをおすすめします。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズに偽物・贋作はありますか？', "acceptedAnswer": { "@type": "Answer", "text": '高額銘柄ほど贋作のリスクが高くなります。**ラベルの印刷品質・キャップとホログラム・液色・瓶の刻印・購入経路の信頼性**の5点で確認します。疑わしい場合は、お酒の買取に関する専門知識を持つ業者に鑑定査定をご依頼ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズの保管方法は？', "acceptedAnswer": { "@type": "Answer", "text": '(1)直射日光・蛍光灯を避ける、(2)室温15〜20℃・湿度50〜70%を保つ、(3)縦置きで保管する（横置きはコルクの劣化につながります）、(4)外箱に入れて保管する、(5)振動の少ない場所に置く、の5点が基本です。長期保有の場合は、保険への加入もご検討ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズは税金がかかりますか？', "acceptedAnswer": { "@type": "Answer", "text": '年間の売却益が50万円を超え、給与所得者の場合に他の所得と合わせて20万円を超えると、譲渡所得として確定申告が必要です。保有期間5年超の場合、長期譲渡所得として課税対象額が1/2に軽減されます。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズを売る時期はいつがよいですか？', "acceptedAnswer": { "@type": "Answer", "text": '需要が高まる**年末年始・お中元・お歳暮の時期**は高値の傾向があります。また、終売・休売の報道直後にプレミア価格が上昇する場合もあります。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズと他の銘柄は、どちらを先に売るべきですか？', "acceptedAnswer": { "@type": "Answer", "text": '市場の流動性・価格の安定性・ご自身の保有目的を踏まえてご判断ください。希少度が高い銘柄ほど長期保有でプレミア価格が付く傾向があるため、**急ぎでなければ希少銘柄は保有を続け、流通量の多い銘柄から先に売却する**方法があります。' } }] }) }} />;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{ "@type": "Question", "name": 'イチローズモルト カードシリーズの市場相場はいくらですか？', "acceptedAnswer": { "@type": "Answer", "text": 'イチローズモルト カードシリーズの市場相場は過去180日の落札データが20件に満たないため、市場相場の中央値は掲載していません。業者の買取査定額は各社の在庫状況・キャンペーン・状態評価により変動するため、最新の査定額は LINXAS / バイセル / 福ちゃん など各業者のページで直接ご確認ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズを高く売るコツは？', "acceptedAnswer": { "@type": "Answer", "text": '(1)外箱・冊子・カートン等の付属品を揃える、(2)未開封のまま売る、(3)複数の業者で相見積もりを取る、(4)直射日光を避けて縦置きで保管する、(5)売却の時期を年末年始・お中元の時期に合わせる、の5点が基本です。' } }, { "@type": "Question", "name": '開封済みのイチローズモルト カードシリーズでも買取できますか？', "acceptedAnswer": { "@type": "Answer", "text": 'はい、買取の対象となる場合があります。業界一般の目安として、残量9割以上の場合は市場相場の30〜40%程度、半分以下では大幅な減額となる傾向があります（評価基準は業者により異なります）。蓋が確実に閉まっており、ラベル・付属品の状態が良好であれば、査定額が高くなる傾向があります。実際の査定額は各業者のページでご確認ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズは箱なしでも買取してもらえますか？', "acceptedAnswer": { "@type": "Answer", "text": 'はい、買取可能です。未開封・箱なし（ラベル良好）の業界一般の目安は市場相場の80〜90%程度で、完品と比べて1〜2割の減額が目安です。冊子やカートンが一部でも残っている場合は、あわせて査定に出すと評価の対象になります。減額幅は業者により異なるため、箱なしの場合は特に複数社での相見積もりをおすすめします。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズに偽物・贋作はありますか？', "acceptedAnswer": { "@type": "Answer", "text": '高額銘柄ほど贋作のリスクが高くなります。**ラベルの印刷品質・キャップとホログラム・液色・瓶の刻印・購入経路の信頼性**の5点で確認します。疑わしい場合は、お酒の買取に関する専門知識を持つ業者に鑑定査定をご依頼ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズの保管方法は？', "acceptedAnswer": { "@type": "Answer", "text": '(1)直射日光・蛍光灯を避ける、(2)室温15〜20℃・湿度50〜70%を保つ、(3)縦置きで保管する（横置きはコルクの劣化につながります）、(4)外箱に入れて保管する、(5)振動の少ない場所に置く、の5点が基本です。長期保有の場合は、保険への加入もご検討ください。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズは税金がかかりますか？', "acceptedAnswer": { "@type": "Answer", "text": '年間の売却益が50万円を超え、給与所得者の場合に他の所得と合わせて20万円を超えると、譲渡所得として確定申告が必要です。保有期間5年超の場合、長期譲渡所得として課税対象額が1/2に軽減されます。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズは1本いくらで売れますか？', "acceptedAnswer": { "@type": "Answer", "text": 'ストックラボの掲示（2026-12-31更新・2027-01-02確認）では、カードにより 300,000〜851,000円 です。最も高いのはジョーカー モノクローム 850,000〜851,000円、次がテン・オブ・スペード 800,000〜801,000円です。リカスタは問い合わせ、大黒屋は価格欄が「買取不可」です。' } }, { "@type": "Question", "name": 'カードシリーズのジョーカーは、モノクロームとカラーで買取価格が違いますか？', "acceptedAnswer": { "@type": "Answer", "text": '違います。ストックラボの掲示では、モノクロームが 850,000〜851,000円、カラーが 320,000〜321,000円 です（2027-01-02確認）。本数は同店の記載でモノクロームが241本、カラーが3,690本です。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズを売る時期はいつがよいですか？', "acceptedAnswer": { "@type": "Answer", "text": '需要が高まる**年末年始・お中元・お歳暮の時期**は高値の傾向があります。また、終売・休売の報道直後にプレミア価格が上昇する場合もあります。' } }, { "@type": "Question", "name": 'イチローズモルト カードシリーズと他の銘柄は、どちらを先に売るべきですか？', "acceptedAnswer": { "@type": "Answer", "text": '市場の流動性・価格の安定性・ご自身の保有目的を踏まえてご判断ください。希少度が高い銘柄ほど長期保有でプレミア価格が付く傾向があるため、**急ぎでなければ希少銘柄は保有を続け、流通量の多い銘柄から先に売却する**方法があります。' } }] }) }} />;
 }
 
 const tocItems = [
@@ -18,11 +18,13 @@ const tocItems = [
   { id: "distillery", label: "2. 蒸溜所の歴史と特徴" },
   { id: "tasting", label: "3. テイスティングノート" },
   { id: "current-price", label: "4. 現在の市場相場（Yahoo中央値）" },
+  { id: "store-prices", label: "4-2. 買取店の掲示価格（カード別・全54種）" },
   { id: "state-price", label: "5. 状態別の業界目安" },
   { id: "price-reasons", label: "6. 価格を左右する要因" },
   { id: "auction", label: "7. オークション落札データ" },
   { id: "takaku-uru", label: "8. 高く売るための7つのポイント" },
   { id: "fake", label: "9. 偽物・贋作の見分け方" },
+  { id: "edition-check", label: "9-2. エディションの確認方法" },
   { id: "partners", label: "10. おすすめ買取業者3社" },
   { id: "process", label: "11. 売却プロセス5ステップ" },
   { id: "faq", label: "12. よくある質問" },
@@ -50,7 +52,19 @@ export default function IchirosuCardKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">イチローズモルト カードシリーズの買取相場と業者比較ガイド【2026年12月】</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: 2026-12-28 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2027-01-02 / 編集: <Link href="/editorial/" className="text-amber-dark underline hover:text-burgundy">PeatBid編集部</Link>（<Link href="/methodology/" className="text-amber-dark underline hover:text-burgundy">編集ポリシー</Link>）</p>
+
+          <section aria-labelledby="quick-price" className="bg-white border-2 border-amber/40 rounded-xl p-5 mb-8 not-prose">
+            <h2 id="quick-price" className="text-lg font-bold text-ink mb-2">イチローズモルト カードシリーズの買取価格（カード別・2027年1月2日確認）</h2>
+            <p className="text-sm text-ink mb-3"><strong>イチローズモルト カードシリーズ（全54種）の買取価格は、ストックラボの掲示で1本 300,000〜851,000円</strong> です（2026年12月31日更新・2027年1月2日確認）。最も高いのはジョーカー モノクローム、次がテン・オブ・スペード（800,000円〜）です。蒸溜年・度数つきの全カードの金額は <a href="#store-prices" className="text-amber-dark underline hover:text-burgundy">4-2. 買取店の掲示価格</a> にあります。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">カード</th><th className="py-2 pr-3 text-right">買取価格（1本・掲示）</th><th className="py-2">カード別の金額（下限）</th></tr></thead>
+                <tbody><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">ジョーカー</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">320,000〜851,000円</td><td className="py-2 text-xs text-warm-gray">モノクローム 85万円・カラー 32万円</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">スペード（13種）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">350,000〜801,000円</td><td className="py-2 text-xs text-warm-gray">80万円: テン／60万円: ジャック／50万円: エース・クイーン・キング／45万円: ツー／40万円: スリー・フォー・ナイン／38万円: セブン・エイト／35万円: ファイブ・シックス</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">ハート（13種）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">350,000〜601,000円</td><td className="py-2 text-xs text-warm-gray">60万円: ジャック・クイーン／55万円: ツー／50万円: エース・キング／40万円: スリー・フォー・エイト・ナイン・テン／35万円: ファイブ・シックス・セブン</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">ダイヤ（13種）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">300,000〜651,000円</td><td className="py-2 text-xs text-warm-gray">65万円: スリー・ナイン・クイーン／40万円: エイト／35万円: ツー・セブン・ジャック・キング／30万円: エース・フォー・ファイブ・シックス・テン</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">クラブ（13種）</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">320,000〜701,000円</td><td className="py-2 text-xs text-warm-gray">70万円: ツー／55万円: ジャック／50万円: ナイン／45万円: ファイブ・シックス・セブン・クイーン・キング／40万円: エース・テン／35万円: フォー・エイト／32万円: スリー</td></tr><tr className="border-b border-warm-border/60"><th scope="row" className="py-2 pr-3 text-left font-normal">ほかの店</th><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">—</td><td className="py-2 text-xs text-warm-gray">リカスタは問い合わせ（ASK）、大黒屋は価格欄が「買取不可」</td></tr></tbody>
+              </table>
+            </div>
+            <p className="text-[12px] text-warm-gray leading-relaxed mt-3">出典: <a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">ストックラボ（カードシリーズの買取価格表）</a>・<a href="https://www.licasta.com/item/whisky/ichiros-malt/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">リカスタ</a>・<a href="https://kaitori.e-daikoku.com/liquor/whisky/ichiros-malt/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">大黒屋</a>。金額を公開しているのは確認した3店のうちストックラボだけです。掲示価格は参考額で、実際の買取額は状態・付属品・在庫で変わります。</p>
+          </section>
 
           <MarketPriceCard data={priceData as Parameters<typeof MarketPriceCard>[0]["data"]} />
 
@@ -66,21 +80,21 @@ export default function IchirosuCardKaitoriPage() {
 
           <h2 id="summary">1. イチローズモルト カードシリーズの概要</h2>
 
-          <p>イチローズモルト カードシリーズはジャパニーズウイスキーの代表的な銘柄の一つで、ベンチャーウイスキーが手がけるノンエイジ（NV）のボトルです。イチローズモルト カードシリーズ54本フルセット。コレクターの需要が高い銘柄。</p>
+          <p>イチローズモルト カードシリーズは、<strong>閉鎖した羽生蒸溜所の原酒</strong>をベンチャーウイスキーの肥土伊知郎氏が2005年から順に発売した、トランプの絵柄のラベルの<strong>全54種</strong>のシリーズです。4つのスート（スペード・ハート・ダイヤ・クラブ）のAからKまでの52種と、2014年に最後に出たジョーカー2種（モノクローム・カラー）があります。52種は単一の樽（シングルカスク）から瓶詰めされ、カードごとに蒸溜年・樽・度数が違います（出典: <a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">ストックラボ</a>・<a href="https://kaitori.e-daikoku.com/liquor/whisky/ichiros-malt/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">大黒屋</a>・2027-01-02確認）。</p>
 
           
 
 
-          <p>本記事の市場相場は <strong>Yahoo Auctions 過去180日の落札データを集計した中央値</strong>（IQR外れ値除去後）に基づきます。イチローズモルト カードシリーズは希少度<strong>ウルトラレア</strong>クラスに分類しています。市場の流通量が極めて少ない銘柄、または閉鎖蒸溜所のボトルです。1本数百万円〜数千万円で取引される例があり、各国のオークションで注目されています。</p>
+          <p>本記事の市場相場は <strong>Yahoo Auctions 過去180日の落札データを集計した中央値</strong>（IQR外れ値除去後）に基づきます。イチローズモルト カードシリーズは希少度<strong>ウルトラレア</strong>クラスに分類しています。ジョーカーの本数は、ストックラボの記載ではモノクロームが241本、カラーが3,690本です。2019年には、シリーズの全セットが香港のオークションで約1億円で落札されたと同店は記載しています。</p>
 
           <div className="table-wrapper">
             <table>
               <tbody>
                 <tr><td><strong>カテゴリ</strong></td><td>ジャパニーズウイスキー</td></tr>
                 <tr><td><strong>蒸溜所/メーカー</strong></td><td>ベンチャーウイスキー</td></tr>
-                <tr><td><strong>熟成年数</strong></td><td>ノンエイジ（NV）</td></tr>
-                <tr><td><strong>アルコール度数</strong></td><td>46%</td></tr>
-                <tr><td><strong>容量</strong></td><td>700ml</td></tr>
+                <tr><td><strong>熟成年数</strong></td><td>カードにより異なる（1985〜2000年蒸溜・2005〜2014年に順次発売）</td></tr>
+                <tr><td><strong>アルコール度数</strong></td><td>46〜61.2%（カードにより異なる・ジョーカーを除く）</td></tr>
+                <tr><td><strong>容量</strong></td><td>700ml（テン・オブ・スペードは720ml）</td></tr>
                 <tr><td><strong>希少度</strong></td><td>ウルトラレア</td></tr>
                 <tr><td><strong>市場相場（Yahoo中央値）</strong></td><td><strong>市場相場データ集計中</strong></td></tr>
               </tbody>
@@ -101,9 +115,9 @@ export default function IchirosuCardKaitoriPage() {
 
           <h2 id="tasting">3. テイスティングノート</h2>
 
-          <p>イチローズモルト カードシリーズの味わいは、熟成期間中に樽から溶け出した成分と、ベンチャーウイスキーの蒸溜技術によって形成されています。</p>
+          
 
-          <p>リンゴ・洋ナシなどのフレッシュな果実の香りが軽やかに広がり、バニラ・蜂蜜の柔らかな甘みがあります。フィニッシュは短めから中程度で、飲みやすい味わいです。</p>
+          <p>樽と蒸溜年がカードごとに違うため、シリーズに共通する味の説明はできません。参考として、買取店のストックラボは「エース・オブ・クラブス」を「甘くバニラ香が特徴的」と紹介しています（出典: <a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">ストックラボ</a>）。</p>
 
           <p>飲用ではなくコレクション・投資目的で保有する場合は、開栓せずに保管することが価値を保つための基本です。開栓すると、香味の揮発と空気との接触による酸化が進み、二次流通市場での評価が大きく下がります。</p>
 
@@ -120,6 +134,19 @@ export default function IchirosuCardKaitoriPage() {
             <li><a href="https://www.rentracks.jp/adx/r.html?idx=0.72174.393500.1195.3067&dna=48268" target="_blank" rel="nofollow noopener sponsored" className="text-amber-dark underline hover:text-burgundy">バイセル</a><img src="https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393500.1195.3067&dna=48268" width={1} height={1} alt="" style={{ border: "none" }} /> — 東証グロース上場企業が運営し、出張・店頭・宅配の3つの方式に対応しています</li>
             <li><a href="https://px.a8.net/svt/ejp?a8mat=4BGV64+87B8JM+35HU+1NO9YQ" target="_blank" rel="nofollow noopener sponsored" className="text-amber-dark underline hover:text-burgundy">福ちゃん</a><img src="https://www14.a8.net/0.gif?a8mat=4BGV64+87B8JM+35HU+1NO9YQ" width={1} height={1} alt="" style={{ border: "none" }} /> — 株式会社REGATEが運営する買取専門店で、お酒の査定にも対応しています</li>
           </ul>
+
+          <h3 id="store-prices">イチローズモルト カードシリーズの買取店の掲示価格（店舗別比較・2027年1月2日確認）</h3>
+
+          <p>イチローズモルト カードシリーズの買取価格をカードごとに公開している店は限られます。PeatBid編集部が 2027-01-02 に各ページで確認した値です。「店舗側の更新日」は、各ページに記載されている価格の更新日です。ストックラボは全54種を、各1,000円の幅（例: 500,000円〜501,000円）で掲示しています。下の表の各カードの金額はその下限で、カッコ内は蒸溜年-瓶詰年とアルコール度数です。</p>
+
+          <div className="overflow-x-auto my-5 not-prose">
+            <table className="w-full text-sm">
+              <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">店舗</th><th className="py-2 pr-3">ボトル・条件</th><th className="py-2 pr-3 text-right">掲示価格</th><th className="py-2 pr-3">店舗側の更新日</th><th className="py-2">出典</th></tr></thead>
+              <tbody><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">ストックラボ</td><td className="py-2 pr-3">ジョーカー モノクローム／カラー<br /><span className="text-warm-gray text-xs">—</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">850,000円〜／320,000円〜</td><td className="py-2 pr-3 whitespace-nowrap">2026-12-31</td><td className="py-2"><a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">ストックラボ</td><td className="py-2 pr-3">スペード（13種）<br /><span className="text-warm-gray text-xs">エース（1985-2006・55.7%）500,000円〜・ツー（1991-2011・55.8%）450,000円〜・スリー（2000-2007・57%）400,000円〜・フォー（2000-2010・58.6%）400,000円〜・ファイブ（2000-2008・60.5%）350,000円〜・シックス（2000-2011・58.6%）350,000円〜・セブン（1990-2012・53.8%）380,000円〜・エイト（2000-2008・58%）380,000円〜・ナイン（1990-2010・52.4%）400,000円〜・テン（1988-2006・46%）800,000円〜・ジャック（1990-2007・54%）600,000円〜・クイーン（1990-2009・53.1%）500,000円〜・キング（1986-2007・57%）500,000円〜</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">350,000〜801,000円</td><td className="py-2 pr-3 whitespace-nowrap">2026-12-31</td><td className="py-2"><a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">ストックラボ</td><td className="py-2 pr-3">ハート（13種）<br /><span className="text-warm-gray text-xs">エース（1985-2007・56%）500,000円〜・ツー（1986-2009・56.3%）550,000円〜・スリー（2000-2010・61.2%）400,000円〜・フォー（2000-2011・59.2%）400,000円〜・ファイブ（2000-2008・60%）350,000円〜・シックス（1991-2012・57.9%）350,000円〜・セブン（1990-2007・54%）350,000円〜・エイト（1991-2008・56.8%）400,000円〜・ナイン（2000-2006・46%）400,000円〜・テン（2000-2011・61%）400,000円〜・ジャック（1991-2010・56.1%）600,000円〜・クイーン（1990-2006・54%）600,000円〜・キング（1986-2009・55.4%）500,000円〜</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">350,000〜601,000円</td><td className="py-2 pr-3 whitespace-nowrap">2026-12-31</td><td className="py-2"><a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">ストックラボ</td><td className="py-2 pr-3">ダイヤ（13種）<br /><span className="text-warm-gray text-xs">エース（1986-2008・56.4%）300,000円〜・ツー（1991-2009・58.1%）350,000円〜・スリー（1988-2007・56%）650,000円〜・フォー（2000-2011・56.9%）300,000円〜・ファイブ（2000-2012・57.7%）300,000円〜・シックス（2000-2007・60%）300,000円〜・セブン（1991-2010・54.8%）350,000円〜・エイト（1991-2009・57.1%）400,000円〜・ナイン（1985-2009・58.2%）650,000円〜・テン（1990-2011・54.9%）300,000円〜・ジャック（1988-2008・56%）350,000円〜・クイーン（1985-2007・58.5%）650,000円〜・キング（1988-2006・56%）350,000円〜</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">300,000〜651,000円</td><td className="py-2 pr-3 whitespace-nowrap">2026-12-31</td><td className="py-2"><a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">ストックラボ</td><td className="py-2 pr-3">クラブ（13種）<br /><span className="text-warm-gray text-xs">エース（2000-2012・59.4%）400,000円〜・ツー（2000-2007・57%）700,000円〜・スリー（2000-2009・61.1%）320,000円〜・フォー（1991-2007・58.1%）350,000円〜・ファイブ（1991-2009・57.4%）450,000円〜・シックス（2000-2009・57.9%）450,000円〜・セブン（2000-2008・59%）450,000円〜・エイト（1988-2011・57.5%）350,000円〜・ナイン（1991-2011・57.3%）500,000円〜・テン（1990-2009・52.4%）400,000円〜・ジャック（1991-2006・56%）550,000円〜・クイーン（1988-2008・56%）450,000円〜・キング（1988-2010・58%）450,000円〜</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">320,000〜701,000円</td><td className="py-2 pr-3 whitespace-nowrap">2026-12-31</td><td className="py-2"><a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">リカスタ</td><td className="py-2 pr-3">カードシリーズ 各種<br /><span className="text-warm-gray text-xs">金額の掲示なし</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">ASK（問い合わせ）</td><td className="py-2 pr-3 whitespace-nowrap">日付表記なし</td><td className="py-2"><a href="https://www.licasta.com/item/whisky/ichiros-malt/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr><tr className="border-b border-warm-border/60"><td className="py-2 pr-3">大黒屋</td><td className="py-2 pr-3">カードシリーズ<br /><span className="text-warm-gray text-xs">価格欄の表示のまま</span></td><td className="py-2 pr-3 text-right font-bold whitespace-nowrap">買取不可</td><td className="py-2 pr-3 whitespace-nowrap">2026-12-29</td><td className="py-2"><a href="https://kaitori.e-daikoku.com/liquor/whisky/ichiros-malt/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">掲載ページ</a></td></tr></tbody>
+            </table>
+          </div>
+          
+          <p>掲示額は、ジョーカーを除く52種で 300,000〜801,000円、ジョーカーはモノクロームが 850,000〜851,000円、カラーが 320,000〜321,000円 です。同じシリーズでもカードによって2倍以上の差があるため、査定を依頼するときは、カードの種類に加えて、ラベルにある蒸溜年と瓶詰年を伝えてください。リカスタは金額を出さず問い合わせとし、大黒屋は価格欄を「買取不可」としています。金額を掲示しているのは1店だけなので、ほかの店の査定額と比べてから決めてください。</p>
 
           <h2 id="state-price">5. 状態別の業界目安（パーセンテージ）</h2>
 
@@ -204,7 +231,7 @@ export default function IchirosuCardKaitoriPage() {
           <p>イチローズモルト カードシリーズの二次流通価格を左右する主な要因は、次の4つです。</p>
 
           <ol>
-            <li><strong>需給バランスと供給制限</strong> — ノンエイジ（NV）の銘柄は供給量が限られており、需要が拡大すると価格が上昇しやすい傾向があります</li>
+            <li><strong>需給バランスと供給制限</strong> — 1985〜2000年蒸溜の銘柄は供給量が限られており、需要が拡大すると価格が上昇しやすい傾向があります</li>
             <li><strong>為替レートの影響</strong> — 円安の局面では海外の購入者の購買力が高まり、国内相場も連動して上昇する傾向があります</li>
             <li><strong>ベンチャーウイスキーの国際的評価</strong> — World Whiskies Awards、ISC等の品評会での評価は、国際的な需要に影響します</li>
             <li><strong>季節要因・贈答需要</strong> — 年末年始・お中元・お歳暮の時期に需要が高まり、相場が上昇する傾向があります</li>
@@ -248,6 +275,11 @@ export default function IchirosuCardKaitoriPage() {
           </ol>
 
           <p>疑わしい場合は、お酒の買取専門店に<strong>鑑定査定</strong>を依頼することをおすすめします。</p>
+
+          <h3 id="edition-check">イチローズモルト カードシリーズのエディションの確認方法（ラベルと箱）</h3>
+          <p>カードシリーズは54種で金額が違います。査定に出す前に、次の点を確認してください。</p>
+          <ul><li><strong>カードの絵柄と数字</strong>: ラベルのスート（スペード・ハート・ダイヤ・クラブ）と A〜K の数字。</li><li><strong>蒸溜年と瓶詰年</strong>: 例としてエース・オブ・スペードは1985年蒸溜・2006年瓶詰です。上の表の年と度数を見比べてください。</li><li><strong>ジョーカーの色</strong>: 白黒の絵柄がモノクローム（850,000円〜）、フルカラーの絵柄がカラー（320,000円〜）です。</li></ul>
+          <p>出典: <a href="https://www.stock-lab.com/osake-kaitori/whiskey/ichirosmalt/ichirosmalt-cardseries/" target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">ストックラボ</a>（2027-01-02確認）。判別できない場合は、正面・背面・キャップ・箱の写真を添えて査定を依頼してください。</p>
 
           <h2 id="partners">10. おすすめ買取業者3社の詳細レビュー</h2>
 
@@ -348,7 +380,7 @@ export default function IchirosuCardKaitoriPage() {
           <h2 id="faq">12. イチローズモルト カードシリーズに関するよくある質問</h2>
 
           <div className="space-y-3 not-prose">
-            {[{ q: 'イチローズモルト カードシリーズの市場相場はいくらですか？', a: 'イチローズモルト カードシリーズの市場相場は過去180日の落札データが20件に満たないため、市場相場の中央値は掲載していません。業者の買取査定額は各社の在庫状況・キャンペーン・状態評価により変動するため、最新の査定額は LINXAS / バイセル / 福ちゃん など各業者のページで直接ご確認ください。' }, { q: 'イチローズモルト カードシリーズを高く売るコツは？', a: '(1)外箱・冊子・カートン等の付属品を揃える、(2)未開封のまま売る、(3)複数の業者で相見積もりを取る、(4)直射日光を避けて縦置きで保管する、(5)売却の時期を年末年始・お中元の時期に合わせる、の5点が基本です。' }, { q: '開封済みのイチローズモルト カードシリーズでも買取できますか？', a: 'はい、買取の対象となる場合があります。業界一般の目安として、残量9割以上の場合は市場相場の30〜40%程度、半分以下では大幅な減額となる傾向があります（評価基準は業者により異なります）。蓋が確実に閉まっており、ラベル・付属品の状態が良好であれば、査定額が高くなる傾向があります。実際の査定額は各業者のページでご確認ください。' }, { q: 'イチローズモルト カードシリーズは箱なしでも買取してもらえますか？', a: 'はい、買取可能です。未開封・箱なし（ラベル良好）の業界一般の目安は市場相場の80〜90%程度で、完品と比べて1〜2割の減額が目安です。冊子やカートンが一部でも残っている場合は、あわせて査定に出すと評価の対象になります。減額幅は業者により異なるため、箱なしの場合は特に複数社での相見積もりをおすすめします。' }, { q: 'イチローズモルト カードシリーズに偽物・贋作はありますか？', a: '高額銘柄ほど贋作のリスクが高くなります。**ラベルの印刷品質・キャップとホログラム・液色・瓶の刻印・購入経路の信頼性**の5点で確認します。疑わしい場合は、お酒の買取に関する専門知識を持つ業者に鑑定査定をご依頼ください。' }, { q: 'イチローズモルト カードシリーズの保管方法は？', a: '(1)直射日光・蛍光灯を避ける、(2)室温15〜20℃・湿度50〜70%を保つ、(3)縦置きで保管する（横置きはコルクの劣化につながります）、(4)外箱に入れて保管する、(5)振動の少ない場所に置く、の5点が基本です。長期保有の場合は、保険への加入もご検討ください。' }, { q: 'イチローズモルト カードシリーズは税金がかかりますか？', a: '年間の売却益が50万円を超え、給与所得者の場合に他の所得と合わせて20万円を超えると、譲渡所得として確定申告が必要です。保有期間5年超の場合、長期譲渡所得として課税対象額が1/2に軽減されます。' }, { q: 'イチローズモルト カードシリーズを売る時期はいつがよいですか？', a: '需要が高まる**年末年始・お中元・お歳暮の時期**は高値の傾向があります。また、終売・休売の報道直後にプレミア価格が上昇する場合もあります。' }, { q: 'イチローズモルト カードシリーズと他の銘柄は、どちらを先に売るべきですか？', a: '市場の流動性・価格の安定性・ご自身の保有目的を踏まえてご判断ください。希少度が高い銘柄ほど長期保有でプレミア価格が付く傾向があるため、**急ぎでなければ希少銘柄は保有を続け、流通量の多い銘柄から先に売却する**方法があります。' }].map((faq) => (
+            {[{ q: 'イチローズモルト カードシリーズの市場相場はいくらですか？', a: 'イチローズモルト カードシリーズの市場相場は過去180日の落札データが20件に満たないため、市場相場の中央値は掲載していません。業者の買取査定額は各社の在庫状況・キャンペーン・状態評価により変動するため、最新の査定額は LINXAS / バイセル / 福ちゃん など各業者のページで直接ご確認ください。' }, { q: 'イチローズモルト カードシリーズを高く売るコツは？', a: '(1)外箱・冊子・カートン等の付属品を揃える、(2)未開封のまま売る、(3)複数の業者で相見積もりを取る、(4)直射日光を避けて縦置きで保管する、(5)売却の時期を年末年始・お中元の時期に合わせる、の5点が基本です。' }, { q: '開封済みのイチローズモルト カードシリーズでも買取できますか？', a: 'はい、買取の対象となる場合があります。業界一般の目安として、残量9割以上の場合は市場相場の30〜40%程度、半分以下では大幅な減額となる傾向があります（評価基準は業者により異なります）。蓋が確実に閉まっており、ラベル・付属品の状態が良好であれば、査定額が高くなる傾向があります。実際の査定額は各業者のページでご確認ください。' }, { q: 'イチローズモルト カードシリーズは箱なしでも買取してもらえますか？', a: 'はい、買取可能です。未開封・箱なし（ラベル良好）の業界一般の目安は市場相場の80〜90%程度で、完品と比べて1〜2割の減額が目安です。冊子やカートンが一部でも残っている場合は、あわせて査定に出すと評価の対象になります。減額幅は業者により異なるため、箱なしの場合は特に複数社での相見積もりをおすすめします。' }, { q: 'イチローズモルト カードシリーズに偽物・贋作はありますか？', a: '高額銘柄ほど贋作のリスクが高くなります。**ラベルの印刷品質・キャップとホログラム・液色・瓶の刻印・購入経路の信頼性**の5点で確認します。疑わしい場合は、お酒の買取に関する専門知識を持つ業者に鑑定査定をご依頼ください。' }, { q: 'イチローズモルト カードシリーズの保管方法は？', a: '(1)直射日光・蛍光灯を避ける、(2)室温15〜20℃・湿度50〜70%を保つ、(3)縦置きで保管する（横置きはコルクの劣化につながります）、(4)外箱に入れて保管する、(5)振動の少ない場所に置く、の5点が基本です。長期保有の場合は、保険への加入もご検討ください。' }, { q: 'イチローズモルト カードシリーズは税金がかかりますか？', a: '年間の売却益が50万円を超え、給与所得者の場合に他の所得と合わせて20万円を超えると、譲渡所得として確定申告が必要です。保有期間5年超の場合、長期譲渡所得として課税対象額が1/2に軽減されます。' }, { q: 'イチローズモルト カードシリーズは1本いくらで売れますか？', a: 'ストックラボの掲示（2026-12-31更新・2027-01-02確認）では、カードにより 300,000〜851,000円 です。最も高いのはジョーカー モノクローム 850,000〜851,000円、次がテン・オブ・スペード 800,000〜801,000円です。リカスタは問い合わせ、大黒屋は価格欄が「買取不可」です。' }, { q: 'カードシリーズのジョーカーは、モノクロームとカラーで買取価格が違いますか？', a: '違います。ストックラボの掲示では、モノクロームが 850,000〜851,000円、カラーが 320,000〜321,000円 です（2027-01-02確認）。本数は同店の記載でモノクロームが241本、カラーが3,690本です。' }, { q: 'イチローズモルト カードシリーズを売る時期はいつがよいですか？', a: '需要が高まる**年末年始・お中元・お歳暮の時期**は高値の傾向があります。また、終売・休売の報道直後にプレミア価格が上昇する場合もあります。' }, { q: 'イチローズモルト カードシリーズと他の銘柄は、どちらを先に売るべきですか？', a: '市場の流動性・価格の安定性・ご自身の保有目的を踏まえてご判断ください。希少度が高い銘柄ほど長期保有でプレミア価格が付く傾向があるため、**急ぎでなければ希少銘柄は保有を続け、流通量の多い銘柄から先に売却する**方法があります。' }].map((faq) => (
               <details key={faq.q} className="bg-white border border-warm-border rounded-xl overflow-hidden">
                 <summary className="flex items-center justify-between p-5 font-medium text-sm">
                   <span>{faq.q}</span>

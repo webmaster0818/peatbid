@@ -6,7 +6,7 @@ import brandsData from "@/data/brands.json";
 export const metadata: Metadata = {
   title: "【2026年最新】山崎の市場相場 — NV・12年・18年・25年・55年の Yahoo中央値",
   description:
-    "サントリー山崎の市場相場（Yahoo Auctions 過去180日落札中央値）を全グレード網羅。NV・12年・18年・25年・55年の最新数値、状態別の業界目安、業者比較リンクを掲載。",
+    "山崎の買取価格を買取店7店の掲示で年数別に比較（2027年1月2日確認）。箱ありで山崎12年19,000〜21,000円、18年85,000〜89,500円、25年790,000〜800,000円、ノンエイジ8,500〜9,800円。箱なしの価格、ヤフオク落札中央値、業者比較も掲載。",
 };
 
 type Brand = {
@@ -30,12 +30,36 @@ function formatJPY(n: number | null, sufficient: boolean): string {
   return `¥${n.toLocaleString("ja-JP")}`;
 }
 
+// 買取店の掲示価格（手書き・2027-01-02 に各店のページで確認）。取り直すときは全店まとめて。箱あり・未開封・700ml
+const STORE_CHECKED = "2027年1月2日";
+const storeRows: { href?: string; name: string; boxed: string; noBox: string; detail: string }[] = [
+  { href: "/articles/yamazaki-nv-kaitori/", name: "山崎 ノンエイジ（NV）", boxed: "8,500〜9,800円", noBox: "8,500〜9,800円",
+    detail: "ファイブニーズ 9,400円、ストックラボ 8,800〜9,800円（箱なしも同額）、LINXAS 8,800円（箱の有無で同額）、リカスタ 8,600円（箱なし 8,500円）、大黒屋 8,500円、キングラムリカー 8,500円（箱不問）" },
+  { href: "/articles/yamazaki-12-kaitori/", name: "山崎12年", boxed: "19,000〜21,000円", noBox: "18,500〜20,500円",
+    detail: "キングラムリカー 21,000円（箱なしは −500円）、LINXAS 20,000円（箱なし 19,700円）、ファイブニーズ 20,000円、ストックラボ 19,000〜20,000円（箱なしも同額）、大黒屋 19,000円（ホログラムシール有・箱なしも同額。シール無は 17,000円）、リカスタ 19,000円（箱なし 18,500円）" },
+  { href: "/articles/yamazaki-18-kaitori/", name: "山崎18年", boxed: "85,000〜89,500円", noBox: "76,000〜79,000円",
+    detail: "ファイブニーズ 89,500円（箱なし 77,000円）、ストックラボ 88,000〜89,000円（箱なし 78,000〜79,000円）、LINXAS 87,000円（箱なし 79,000円）、キングラムリカー 87,000円（箱なしは −10,000円）、リカスタ 86,000円（箱なし 78,000円）、大黒屋 85,000円（箱なし 76,000円）。ホログラムシールありの価格" },
+  { href: "/articles/yamazaki-25-kaitori/", name: "山崎25年（新型・完品）", boxed: "790,000〜800,000円", noBox: "—",
+    detail: "LINXAS 800,000円、リカスタ 800,000円、買取エリート 〜800,000円、ファイブニーズ 795,000円、ストックラボ 790,000〜791,000円、大黒屋 790,000円。旧型は LINXAS 860,000円、買取エリート 〜860,000円、リカスタ 830,000円、ストックラボ 800,000〜801,000円、大黒屋 800,000円" },
+  { href: "/articles/yamazaki-55-kaitori/", name: "山崎55年", boxed: "45,000,000円〜", noBox: "—",
+    detail: "ストックラボ 45,000,000〜45,001,000円。大黒屋は問い合わせ" },
+];
+const storeSources: [string, string, string][] = [
+  ["LINXAS", "https://linxas.shop/whiskey/", "2026-12-29 更新"],
+  ["ストックラボ", "https://www.stock-lab.com/osake-kaitori/whiskey/yamazaki/", "2026-12-31 更新"],
+  ["大黒屋", "https://kaitori.e-daikoku.com/liquor/whisky/yamazaki/", "2026-12-29 更新"],
+  ["キングラムリカー", "https://kingram-liquor.jp/price-list/", "2026-12-29 更新"],
+  ["ファイブニーズ", "https://www.sakekaitori.com/whisky/japanese_whiskey/yamazaki_brand/", "更新日の記載なし"],
+  ["リカスタ", "https://www.licasta.com/item/whisky/suntory-yamazaki/", "更新日の記載なし"],
+  ["買取エリート", "https://kaitori-off.net/liquor/whisky/yamazaki/25years", "2027-01-02 更新"],
+];
+
 function FaqSchema() {
   const faqData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "山崎の市場相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "本サイトでは Yahoo Auctions 過去180日の落札中央値（IQR外れ値除去後）を市場相場として公開しています。NV・12年・18年・25年・55年でグレードごとに大きく異なるため、各銘柄ページで最新値をご確認ください。業者の買取査定額は LINXAS / バイセル / 福ちゃん など各社ページでご確認ください。" } },
+      { "@type": "Question", name: "山崎の市場相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "買取店の掲示価格は、箱ありで 山崎ノンエイジ 8,500〜9,800円、12年 19,000〜21,000円、18年 85,000〜89,500円、25年（新型・完品）790,000〜800,000円です（2027年1月2日に各6店の掲載ページで確認）。このほか本サイトでは、Yahoo Auctions 過去180日の落札中央値（IQR外れ値除去後）を市場相場として掲載しています。" } },
       { "@type": "Question", name: "山崎12年が高騰している理由は何ですか？", acceptedAnswer: { "@type": "Answer", text: "山崎12年は2018年前後の品薄・出荷調整以降、供給が逼迫しプレミア化しました。1984年発売の日本初の本格シングルモルトという歴史的価値、国際品評会での受賞、アジア富裕層の需要拡大が評価を後押ししています。" } },
       { "@type": "Question", name: "山崎を高く売るには？", acceptedAnswer: { "@type": "Answer", text: "(1)付属品（箱・冊子・カートン）を揃える、(2)未開封のまま売る、(3)複数業者で相見積もりを取る、(4)直射日光を避け縦置きで保管、(5)購入証明・シリアルを明示、(6)需要期を狙う、(7)ウイスキー専門業者を優先、の7点が基本です。" } },
       { "@type": "Question", name: "開封済みの山崎は買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "業者によります。買取対応していても査定額は市場相場の20〜40%程度に下がるのが一般的です。コレクション・投資目的の個体は未開封維持を強く推奨します。" } },
@@ -72,7 +96,34 @@ export default function YamazakiKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">山崎の市場相場と業者比較ガイド</h1>
-          <p className="text-warm-gray text-sm mb-8">最終更新: {latestFetch}（週次自動取得）</p>
+          <p className="text-warm-gray text-sm mb-8">最終更新: 2027-01-02（落札中央値は {latestFetch} 取得・週次自動更新）</p>
+
+          <section aria-labelledby="quick-price" className="bg-white border-2 border-amber/40 rounded-xl p-5 mb-8 not-prose">
+            <h2 id="quick-price" className="text-lg font-bold text-ink mb-2">山崎の買取価格一覧（年数別・{STORE_CHECKED}確認）</h2>
+            <p className="text-sm text-ink mb-3"><strong>山崎の買取価格は、買取店の掲示（箱あり・未開封・700ml）で、12年が 19,000〜21,000円、18年が 85,000〜89,500円、25年が 790,000〜800,000円、ノンエイジが 8,500〜9,800円</strong>です（ノンエイジ・12年・18年・25年は各6店、55年は1店）。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル</th><th className="py-2 pr-3 text-right">箱あり</th><th className="py-2 text-right">箱なし</th></tr></thead>
+                <tbody>
+                  {storeRows.map((r) => (
+                    <tr key={r.name} className="border-b border-warm-border/60">
+                      <th scope="row" className="py-2 pr-3 text-left font-normal">{r.href ? <Link href={r.href} className="text-amber-dark underline hover:text-burgundy">{r.name}</Link> : r.name}</th>
+                      <td className="py-2 pr-3 text-right font-bold whitespace-nowrap">{r.boxed}</td>
+                      <td className="py-2 text-right whitespace-nowrap">{r.noBox}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="text-xs text-warm-gray leading-relaxed mt-3 space-y-1 list-disc pl-5">
+              {storeRows.map((r) => (
+                <li key={r.name}><strong>{r.name}</strong>: {r.detail}</li>
+              ))}
+            </ul>
+            <p className="text-xs text-warm-gray leading-relaxed mt-2">出典: {storeSources.map(([n, u, d], i) => (
+              <span key={n}>{i > 0 ? "・" : ""}<a href={u} target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">{n}</a>（{d}）</span>
+            ))}。掲示価格は各店の参考額で、実際の買取額はボトルの状態・付属品と査定で決まります。</p>
+          </section>
 
           <p>サントリー山崎は、1923年に誕生した日本最初の本格モルトウイスキー蒸溜所のフラッグシップ銘柄です。<strong>ジャパニーズウイスキーの代名詞</strong>として国際的評価が確立し、二次流通市場でも極めて高い価格で取引されています。</p>
 
@@ -306,7 +357,7 @@ export default function YamazakiKaitoriPage() {
           <div className="not-prose space-y-3 my-6">
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q1. 山崎の市場相場はいくらですか？</summary>
-              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">本サイト掲載のYahoo Auctions 過去180日落札中央値（IQR外れ値除去後）を、NV・12年・18年・25年・55年のグレード別に上の相場一覧で公開しています。業者の買取査定額はこの市場相場をベースに、状態・付属品・販路で調整されます。</div>
+              <div className="px-4 pb-4 text-sm text-warm-gray leading-relaxed">買取店の掲示価格は、箱ありで 山崎ノンエイジ 8,500〜9,800円、12年 19,000〜21,000円、18年 85,000〜89,500円、25年（新型・完品）790,000〜800,000円です（2027年1月2日に各6店の掲載ページで確認）。このほか本サイトでは、Yahoo Auctions 過去180日の落札中央値（IQR外れ値除去後）を市場相場として掲載しています。</div>
             </details>
             <details className="bg-white border border-warm-border rounded-lg overflow-hidden">
               <summary className="p-4 font-semibold text-sm cursor-pointer hover:bg-cream">Q2. 山崎12年が高騰している理由は何ですか？</summary>

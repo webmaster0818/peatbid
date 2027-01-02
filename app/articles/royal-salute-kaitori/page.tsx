@@ -45,9 +45,24 @@ const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
   title: `ロイヤルサルートの買取相場【2026年11月】21年 ${med("21") ?? "集計中"}｜ヤフオク落札中央値`,
-  description: `ロイヤルサルートの買取相場を、ヤフオクの落札データで掲載しています。21年（陶器ボトル・700ml）の落札中央値は${med("21") ?? "集計中"}（n=${y21?.filtered_n ?? 0}件）。1000ml・38年 ストーン・オブ・デスティニー・ポロエディションの落札額の範囲と、Pernod Ricard の公式情報もまとめています。`,
+  description: `ロイヤルサルート21年の買取価格は買取店の掲示で4,000〜4,500円（LINXAS・2027年1月2日確認）。38年は55,000円の買取実績（大黒屋）。21年（陶器ボトル・700ml）のヤフオク落札中央値は${med("21") ?? "集計中"}（n=${y21?.filtered_n ?? 0}件）。1000ml・ポロエディションの落札額の範囲も掲載。`,
   alternates: { canonical: "/articles/royal-salute-kaitori/" },
 };
+
+// 買取店の掲示価格・買取実績（手書き・2027-01-02 に各店のページで確認）
+const STORE_CHECKED = "2027年1月2日";
+const storeSources: [string, string, string][] = [
+  ["LINXAS（価格表）", "https://linxas.shop/whiskey/", "2026-12-29 更新"],
+  ["LINXAS（ロイヤルサルート21年）", "https://linxas.shop/whiskey/sea-bass-legal/royalsalute21years/", "買取実績"],
+  ["大黒屋（買取実績）", "https://kaitori.e-daikoku.com/liquor/whisky/royalsalute/ex/", "2026-12-18 までの実績"],
+];
+const storeRows: [string, string, string][] = [
+  ["21年（700ml）", "4,000〜4,500円", "LINXAS の掲示。新ボトル 4,500円・旧ボトル 4,000円（箱の有無で同額）"],
+  ["21年の買取実績", "4,000円", "LINXAS 2026年8月11日・10月14日・10月25日の3件とも 4,000円"],
+  ["38年 ストーン・オブ・デスティニーの買取実績", "55,000円", "大黒屋 2026年12月18日"],
+  ["32年 ザ・プレシャスジュエルの買取実績", "22,000円", "大黒屋 2026年12月8日"],
+  ["25年 ロイヤルウェディングの買取実績", "45,000円", "大黒屋 2023年5月26日（3年以上前の実績）"],
+];
 
 const faqs = [
   {
@@ -55,6 +70,10 @@ const faqs = [
     a: ok(y21)
       ? `当サイトの集計では、ロイヤルサルート21年（陶器ボトル・700ml）のヤフオク落札価格の中央値は${med("21")}です（n=${y21.filtered_n}件・中央の半数は${yenFmt(y21.q1 as number)}〜${yenFmt(y21.q3 as number)}・取得日 ${fetchedAt}）。落札された市場価格であり、業者の買取額はここから手数料等を引いた水準になります。`
       : "落札データの件数が20件に満たないため、中央値は掲載していません。",
+  },
+  {
+    q: "買取店でのロイヤルサルートの買取価格はいくらですか？",
+    a: "LINXAS の掲示では、21年（700ml）が新ボトル 4,500円・旧ボトル 4,000円で、箱の有無で金額は変わりません（2026-12-29 更新・2027-01-02 確認）。同店の買取実績は2026年8月〜10月の3件とも 4,000円です。大黒屋の買取実績には、38年 ストーン・オブ・デスティニー 55,000円（2026-12-18）、32年 ザ・プレシャスジュエル 22,000円（2026-12-08）があります。",
   },
   {
     q: "ボトルの色（青・赤・緑・茶）で価格は変わりますか？",
@@ -126,7 +145,28 @@ export default function RoyalSaluteKaitoriPage() {
 
         <article className="prose">
           <h1 className="font-display text-3xl md:text-4xl font-semibold mb-2 !border-none !pb-0 !mt-0">ロイヤルサルートの買取相場｜21年のヤフオク落札中央値と38年・ポロエディションの落札額</h1>
-          <p className="text-warm-gray text-sm mb-6">最終更新: {fetchedAt} / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
+          <p className="text-warm-gray text-sm mb-6">最終更新: 2027-01-02（落札データの取得日 {fetchedAt}） / 編集: <Link href="/editorial/" className={linkCls}>PeatBid編集部</Link></p>
+
+          <section aria-labelledby="quick-price" className="bg-white border-2 border-amber/40 rounded-xl p-5 mb-8 not-prose">
+            <h2 id="quick-price" className="text-lg font-bold text-ink mb-2">ロイヤルサルートの買取価格（店舗の掲示と実績・{STORE_CHECKED}確認）</h2>
+            <p className="text-sm text-ink mb-3"><strong>ロイヤルサルート21年の買取価格は、LINXAS の掲示で 4,000〜4,500円</strong>です。ヤフオクの落札中央値（{med("21") ?? "集計中"}）より低い金額です。38年は大黒屋に 55,000円 の買取実績があります。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="border-b-2 border-amber/40 text-left text-warm-gray text-xs"><th className="py-2 pr-3">ボトル</th><th className="py-2 pr-3 text-right">買取価格</th></tr></thead>
+                <tbody>
+                  {storeRows.map(([n, v, d]) => (
+                    <tr key={n} className="border-b border-warm-border/60">
+                      <th scope="row" className="py-2 pr-3 text-left font-normal">{n}<span className="block text-xs text-warm-gray">{d}</span></th>
+                      <td className="py-2 text-right font-bold whitespace-nowrap">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-warm-gray leading-relaxed mt-2">出典: {storeSources.map(([n, u, d], i) => (
+              <span key={n}>{i > 0 ? "・" : ""}<a href={u} target="_blank" rel="noopener noreferrer nofollow" className="text-amber-dark underline hover:text-burgundy">{n}</a>（{d}）</span>
+            ))}。掲示価格は各店の参考額で、実際の買取額はボトルの状態・付属品と査定で決まります。</p>
+          </section>
 
           <div className="bg-gold-bg border-2 border-amber/30 rounded-xl p-5 my-6 not-prose">
             <p className="font-bold text-ink mb-2">落札価格の概要</p>
@@ -229,6 +269,9 @@ export default function RoyalSaluteKaitoriPage() {
           <h2 id="sources">6. 出典・集計方法</h2>
           <ul className="text-sm">
             <li>Pernod Ricard「<a href={off.pernod} className={linkCls} rel="noopener" target="_blank">Royal Salute</a>」（{off.checked_at}確認）</li>
+            <li>買取店の掲示価格・買取実績：{storeSources.map(([n, u, d], i) => (
+              <span key={n}>{i > 0 ? "・" : ""}<a href={u} target="_blank" rel="noopener noreferrer nofollow" className={linkCls}>{n}</a>（{d}）</span>
+            ))}（{STORE_CHECKED}確認）</li>
             <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y21?.query}」「{y38?.query}」「{yPolo?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
