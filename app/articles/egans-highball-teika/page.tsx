@@ -2,14 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-12-25 新規（kw-expansion queue・深夜02時の回）。手書き＝週次再生成の対象外。
-// 価格はブランドの商品サイト highball-can.com/egans/ の「希望小売価格（税込）」。瓶は国分のリリース（2024/3/18）4,000円税別。落札は瓶のみ＝1本出品9件・中央値なし。
+// 2026-12-25 新規（kw-expansion queue・深夜02時の回）。
+// 2027-01-02 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。落札由来の値は data.json からの計算（20件以上／未満の両方に対応）。落札例（examples）だけは手で更新する。
+// 価格はブランドの商品サイト highball-can.com/egans/ の「希望小売価格（税込）」。瓶は国分のリリース（2024/3/18）4,000円税別。落札は瓶のみ。
 
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string) => d.replace(/-/g, "/");
 const linkCls = "text-amber-dark underline hover:text-burgundy";
-const Y = data.yahoo;
+type Agg = { label: string; fetched_at: string; end_date_from: string | null; end_date_to: string | null; filtered_n: number; median: number | null; q1: number | null; q3: number | null; min: number | null; max: number | null; insufficient: boolean };
+const Y = data.yahoo as unknown as Record<string, Agg>;
+const rangeOf = (a: Agg) => (a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : null);
+const medOf = (a: Agg) => (!a.insufficient && a.median && a.filtered_n >= 20 ? a.median : null);
+const periodOf = (a: Agg) => (a.end_date_from && a.end_date_to ? `${fmtDate(a.end_date_from)}〜${fmtDate(a.end_date_to)}` : "—");
+const bb = Y.bonders;
+const canRange = rangeOf(Y.can);
+const bbMed = medOf(bb);
+const bbRange = rangeOf(bb);
+const BOTTLE = 4400; // 発売時の希望小売価格 4,000円（税別）の税込換算
 
 export const metadata: Metadata = {
   title: "イーガンズ ハイボールの値段｜350ml 252円・500ml 329円（税込）",
@@ -145,7 +155,10 @@ export default function EgansHighballTeikaPage() {
 
           <h2 id="souba">3. ヤフオクでの落札例</h2>
           <p>
-            缶の落札は見つかりませんでした（取得日 {Y.fetched_at}）。瓶のボンダーズブレンドは、1本だけの出品が{Y.raw_n}件ありました。
+            {canRange ? `ハイボール缶の落札は${Y.can.filtered_n}件で、${canRange}でした` : "ハイボール缶の落札は見つかりませんでした"}（取得日 {fmtDate(Y.can.fetched_at)}）。
+            {bbRange
+              ? `瓶のボンダーズブレンド（700ml）の1本だけの出品は${bb.filtered_n}件で、${bbMed ? `落札額の中央値は${yenFmt(bbMed)}、範囲は${bbRange}` : `落札額は${bbRange}`}でした（終了日 ${periodOf(bb)}）。`
+              : "瓶のボンダーズブレンド（700ml）の1本だけの落札も見つかりませんでした。"}
           </p>
           <div className="table-wrapper">
             <table>
@@ -153,7 +166,7 @@ export default function EgansHighballTeikaPage() {
                 <tr><th>出品の内容</th><th>落札額</th><th>終了日</th></tr>
               </thead>
               <tbody>
-                {Y.sold.map((s, i) => (
+                {data.examples.map((s, i) => (
                   <tr key={i}>
                     <td>{s.label}</td>
                     <td>{yenFmt(s.price)}</td>
@@ -164,10 +177,14 @@ export default function EgansHighballTeikaPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {Y.fetched_at}。表の金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。件数が少ないため、中央値は出していません。
+            ※表は{fmtDate(data.examples_fetched_at)}に確認した落札の例です。金額は<strong>落札額</strong>であり、買取業者の提示額ではありません。2本以上のセットと、ラベルのキズなどの記載がある出品は除きました。中央値は20件以上ある場合だけ掲載しています。
           </p>
           <p>
-            落札額は1,100〜2,800円で、発売時の税込4,400円を下回っています。定価を超える金額で売れた例は、今回の検索では見つかりませんでした。
+            {bb.max
+              ? bb.max < BOTTLE
+                ? `今回の集計では、最も高い落札額でも${yenFmt(bb.max)}で、発売時の税込${yenFmt(BOTTLE)}を下回っています。`
+                : `今回の集計では、最も高い落札額は${yenFmt(bb.max)}で、発売時の税込${yenFmt(BOTTLE)}以上の例がありました。`
+              : `発売時の希望小売価格は、税込で${yenFmt(BOTTLE)}です。`}
           </p>
 
           <h2 id="faq">4. よくある質問</h2>
@@ -186,7 +203,7 @@ export default function EgansHighballTeikaPage() {
           <ul className="text-sm">
             <li><a href={off.site} className={linkCls} rel="noopener" target="_blank">アイリッシュウイスキー ハイボール イーガンズ 商品サイト</a>（{off.checked_at}確認）</li>
             <li>国分グループ本社 <a href={off.bottle} className={linkCls} rel="noopener" target="_blank">「イーガンズ ボンダーズブレンド」を発売</a>（PDF・2024年3月18日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {Y.fetched_at}）。タイトルを目視で確認しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fmtDate(bb.fetched_at)}・検索語「イーガンズ」）。出品タイトルの条件で絞り込み、外れ値を除いて集計しています。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">

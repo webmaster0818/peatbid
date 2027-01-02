@@ -1553,3 +1553,8 @@ N1①(強化クラスタ)の続き。①勝ちページ→スコッチ直接リ�
 - 追加（1/1 午後）：taketsuru-kaitori・yoichi-nv・miyagikyo-nv・taketsuru-pure も全店取り直し済み。taketsuru-kaitori は `STORE_CHECKED`（掲示価格）と `TREND_CHECKED`（月別グラフ・ニッカ公式の最終確認日）を分けた。バイセルの竹鶴ページは /liquor/whisky/taketsuru/ に移転。hibiki-kaitori の出典のない「業界目安」の割合の表は外し、掲示価格の差に差し替え。
 - 🔁 未実施：miyagikyo-12・miyagikyo-15 の掲示価格（大黒屋 12年 31,000→28,000円・15年 49,000→53,000円・10年 新 18,000→15,000円 を 1/1 に確認済み）、taketsuru-17・taketsuru-25・yoichi-10/20 の取り直し。
 - 定価の頁（kilkerran・longrow・springbank-15・nikka-frontier・yuza）は公式と一致＝変更なし。アサヒビール（asahibeer.co.jp）は robots.txt が 403 で、taketsuru-17-teika・miyagikyo-10-teika は照合できていない。
+
+### 2027-01-02 朝（G・tomomi-2）バランタイン12年の取り直し・週次登録3本
+- ballantines-12-kaitori（11/17→1/2）：`label_breakdown` があるため週次で計算できず止まっていた。表記別の内訳（700ml の表記なし／ゴールドシール／ブルーラベル、ロイヤルブルーの 700ml／1000ml）を独立した区分に分け、manual から slugs・computed へ移した。regex の `A & B` は `refresh-article-yahoo.py` では文字列のまま解釈されるため `(?=.*(?:A))(?=.*(?:B))` に直した（manual に残る kanosuke・royal-salute・chivas-regal-18・ardbeg-17 も同じ形なら要修正）。
+- 集計条件を変更（前回と条件差あり）：検索語 7→4 語・各6ページ（最大300件）、容量の記載がない出品を除く（`ml_required`）、700ml は「40%」の表記を必須、グラス付き・オリ有を除外。700ml 2,055→2,000円（n=126）・1000ml 2,200→2,198円（n=64）・ゴールドシール 750ml 1,950→1,923円（n=37）・ベリーオールド 2,100→2,200円（n=55）・赤青旗 5,555〜11,000円（n=17）。外れ値とした落札の例（examples）だけ手で更新。Pernod Ricard の公式ページと PR TIMES（1624.42435）は 1/2 に再確認。
+- 週次登録（data/article-yahoo-weekly.json）74→77本・computed 14→17本：ほかに egans-highball-teika（9/12 の 1,900円が漏れていたので 9→10件。価格・販売店は商品サイトと国分の PDF で確認）・johnnie-walker-speyside-origin-teika（700ml 14件 2,999〜6,158円〔6,600円は外れ値〕・1L 3件。「差は2,000円前後」を各範囲の表示に変更）。未登録の残りは16本（junenmyo-teika から）。

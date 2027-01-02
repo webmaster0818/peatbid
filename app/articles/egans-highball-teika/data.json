@@ -3,61 +3,111 @@
   "official": {
     "site": "https://highball-can.com/egans/",
     "bottle": "https://www.kokubu.co.jp/uploads/786e79ef12e14f1f80b4ef4e39251b73902d34e2.pdf",
-    "checked_at": "2026-12-25"
+    "checked_at": "2027-01-02"
   },
   "yahoo": {
-    "queries": [
-      "イーガンズ ハイボール",
-      "イーガンズ 缶 ウイスキー"
-    ],
-    "fetched_at": "2026-12-25",
-    "raw_n": 9,
-    "sold": [
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 1100,
-        "end": "2026-11-08"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 2600,
-        "end": "2026-09-25"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 1540,
-        "end": "2026-09-18"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 2800,
-        "end": "2026-09-08"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 2600,
-        "end": "2026-09-03"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 1810,
-        "end": "2026-08-29"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 2310,
-        "end": "2026-08-23"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 2033,
-        "end": "2026-07-24"
-      },
-      {
-        "label": "ボンダーズブレンド 700ml",
-        "price": 1700,
-        "end": "2026-07-12"
+    "can": {
+      "label": "ハイボール缶（350ml・500ml）",
+      "query": "イーガンズ",
+      "fetched_at": "2027-01-02",
+      "end_date_from": null,
+      "end_date_to": null,
+      "raw_n": 66,
+      "title_filtered_n": 0,
+      "filtered_n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": null,
+      "max": null,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:イーガンズ|EGAN[’'`]?S))(?=.*(?:ハイボール|highball|缶))",
+        "exclude": "ボンダーズ|コンヴィクション|フォーティ|ヴィンテージ|エンデヴ|グラス|空",
+        "flags": "i",
+        "ml": [
+          350,
+          500
+        ]
       }
-    ]
-  }
+    },
+    "bonders": {
+      "label": "瓶のボンダーズブレンド（700ml・40%）",
+      "query": "イーガンズ",
+      "fetched_at": "2027-01-02",
+      "end_date_from": "2026-07-12",
+      "end_date_to": "2026-11-08",
+      "raw_n": 66,
+      "title_filtered_n": 10,
+      "filtered_n": 10,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "min": 1100,
+      "max": 2800,
+      "insufficient": true,
+      "regex": {
+        "require": "(?=.*(?:イーガンズ|EGAN[’'`]?S))(?=.*(?:ボンダーズ|BONDER))",
+        "exclude": "難あり|ジャンク|訳あり|キズ|傷|汚れ|破れ|目減り|液面|液漏れ|開栓済|開封済|グラス|空[瓶箱]|ハイボール",
+        "flags": "i",
+        "ml": [
+          700
+        ],
+        "ml_required": true
+      }
+    }
+  },
+  "examples_fetched_at": "2027-01-02",
+  "examples": [
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 1100,
+      "end": "2026-11-08"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 2600,
+      "end": "2026-09-25"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 1540,
+      "end": "2026-09-18"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 1900,
+      "end": "2026-09-12"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 2800,
+      "end": "2026-09-08"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 2600,
+      "end": "2026-09-03"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 1810,
+      "end": "2026-08-29"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 2310,
+      "end": "2026-08-23"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 2033,
+      "end": "2026-07-24"
+    },
+    {
+      "label": "ボンダーズブレンド 700ml",
+      "price": 1700,
+      "end": "2026-07-12"
+    }
+  ]
 }

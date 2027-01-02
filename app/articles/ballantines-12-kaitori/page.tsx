@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import data from "./data.json";
 
-// 2026-11-17 新規「バランタイン 12年 買取」受け皿（kw-expansion・手書き＝週次再生成の対象外）。
-// ⚠️ 価格はこのディレクトリの data.json（ヤフオク落札の実測値）のみ。出品タイトルを目視で確認した出品だけで集計。
-//    fetch-yahoo-medians.py と同じ closedsearch・extract_items・JUNK_RE・ML_RE・iqr_filter・n>=20 の規則（スクリプト本体は未変更）。
-//    区分は出品タイトルの表記（容量・ゴールドシール・ベリーオールド・赤青の旗／紋章・ロイヤルブルー・ピュアモルト）で分けた。
-//    17年・21年・30年・ファイネスト・グレンバーギー等の別ボトル、2本以上のセット、ミニ、ラベル・箱の傷み等の表記がある出品は除外。
+// 2026-11-17 新規「バランタイン 12年 買取」受け皿（kw-expansion・手書き）。
+// 2027-01-02 ヤフオクを取り直し、週次の対象（scripts/refresh-article-yahoo.py・computed）に登録。表記別の内訳（label_breakdown）は独立した区分に分けた。
+//    落札由来の値・区分どうしの比較はすべて data.json からの計算（20件以上／未満の両方に対応）。外れ値とした落札の例（examples）だけは手で更新する。
+//    区分は出品タイトルの表記（容量・度数・ゴールドシール・ベリーオールド・赤青の旗／紋章・ロイヤルブルー・ピュアモルト）で分けた。
+//    17年・21年・30年・ファイネスト・グレンバーギー等の別ボトル、2本以上のセット、ミニ、グラス付き、ラベル・箱の傷み等の表記、容量の記載がない出品は除外。
 // 製品・ブランドの情報は Pernod Ricard 公式のブランドページと、サントリーの PR TIMES リリース（2026/10/6）のみ。
 // ballantines.com・suntory.co.jp は 403 のため使っていない。日本の希望小売価格・国内の容量は公式で確認できないため書かない。
 
@@ -26,10 +26,8 @@ type Agg = {
   max: number | null;
   insufficient: boolean;
 };
-type Breakdown = Record<string, { n: number; min: number; max: number; median: number | null }>;
-type WithBd = Agg & { label_breakdown?: Breakdown };
 
-const Y = data.yahoo as unknown as Record<string, WithBd>;
+const Y = data.yahoo as unknown as Record<string, Agg>;
 const off = data.official;
 const yenFmt = (v: number) => `${v.toLocaleString("ja-JP")}円`;
 const fmtDate = (d: string | null) => (d ? d.replace(/-/g, "/") : "—");
@@ -37,21 +35,25 @@ const ok = (a: Agg | undefined): a is Agg => !!a && !a.insufficient && typeof a.
 const med = (k: string) => (ok(Y[k]) ? yenFmt(Y[k].median as number) : null);
 const range = (a: { min: number | null; max: number | null } | undefined) =>
   a && a.min && a.max ? (a.min === a.max ? yenFmt(a.min) : `${yenFmt(a.min)}〜${yenFmt(a.max)}`) : "—";
+// 「中央値2,000円（n=100件）」／20件未満は「範囲…（n=9件・20件未満のため中央値なし）」
+const sumOf = (k: string) => {
+  const a = Y[k];
+  if (!a || !a.filtered_n) return "落札なし";
+  const m = med(k);
+  return m ? `中央値${m}（n=${a.filtered_n}件・範囲 ${range(a)}）` : `範囲 ${range(a)}（n=${a.filtered_n}件・20件未満のため中央値なし）`;
+};
 const y700 = Y["12-700"];
-const yGs = Y["12-goldseal-750"];
-const yVo = Y["12-veryold-750"];
-const yAka = Y["12-akaao"];
 const y1000 = Y["12-1000"];
-const yRb = Y["royal-blue"];
-const yPm = Y["pure-malt"];
-const bd700 = y700?.label_breakdown;
-const bdRb = yRb?.label_breakdown;
-const fetchedAt = y700?.fetched_at ?? "2026-11-17";
+// 700ml・750ml・1000ml の主な区分の中央値の幅
+const mainMeds = ["12-700", "12-goldseal-750", "12-veryold-750", "12-1000"].filter((k) => ok(Y[k])).map((k) => Y[k].median as number);
+const medLo = Math.min(...mainMeds);
+const medHi = Math.max(...mainMeds);
+const fetchedAt = y700?.fetched_at ?? "2027-01-02";
 
 const linkCls = "text-amber-dark underline hover:text-burgundy";
 
 export const metadata: Metadata = {
-  title: `バランタイン12年の買取相場【2026年11月】700ml ${med("12-700") ?? "集計中"}・1000ml ${med("12-1000") ?? "集計中"}｜ヤフオク落札中央値`,
+  title: `バランタイン12年の買取相場【2027年1月】700ml ${med("12-700") ?? "集計中"}・1000ml ${med("12-1000") ?? "集計中"}｜ヤフオク落札中央値`,
   description: `バランタイン12年の買取相場を、ヤフオクの落札データで掲載しています。700ml・40%の落札中央値は${med("12-700") ?? "集計中"}（n=${y700?.filtered_n ?? 0}件）、1000mlは${med("12-1000") ?? "集計中"}。ゴールドシール・ベリーオールドなど表記別の落札額と公式情報もまとめています。`,
   alternates: { canonical: "/articles/ballantines-12-kaitori/" },
 };
@@ -65,17 +67,17 @@ const faqs = [
   },
   {
     q: "ゴールドシールやベリーオールドは高く売れますか？",
-    a: `750ml・43%のゴールドシールは中央値${med("12-goldseal-750") ?? "（20件未満）"}（n=${yGs?.filtered_n ?? 0}件）、ベリーオールド（750ml・760ml）は中央値${med("12-veryold-750") ?? "（20件未満）"}（n=${yVo?.filtered_n ?? 0}件）で、700mlの出品と大きな差はありませんでした。ただし、ベリーオールドのうち出品タイトルに「赤青旗」「赤青紋章」などと書かれた出品は${yAka?.filtered_n ?? 0}件が${range(yAka)}で落札されており、高い価格帯です。`,
+    a: `750mlのゴールドシールは${sumOf("12-goldseal-750")}、ベリーオールド（750ml・760ml）は${sumOf("12-veryold-750")}でした。700ml・40%の出品は${sumOf("12-700")}です。ベリーオールドのうち、出品タイトルに「赤青旗」「赤青紋章」などと書かれた出品は${sumOf("12-akaao")}でした。`,
   },
   {
     q: "1000mlのバランタイン12年はいくらですか？",
     a: ok(y1000)
-      ? `1000mlの出品は${y1000.filtered_n}件で、落札中央値は${med("12-1000")}でした（中央の半数は${yenFmt(y1000.q1 as number)}〜${yenFmt(y1000.q3 as number)}）。大半はタイトルに「ゴールドシール」とある出品です。`
+      ? `1000mlの出品は${y1000.filtered_n}件で、落札中央値は${med("12-1000")}でした（中央の半数は${yenFmt(y1000.q1 as number)}〜${yenFmt(y1000.q3 as number)}）。「ゴールドシール」「ベリーオールド」の表記がある出品も含みます。`
       : `1000mlの出品は${Y["12-1000"]?.filtered_n ?? 0}件・${range(Y["12-1000"])}でした。件数が20件に満たないため、中央値は出していません。`,
   },
   {
     q: "ロイヤルブルーやピュアモルトの12年も売れますか？",
-    a: `出品タイトルに「ロイヤルブルー」とある12年は${yRb?.filtered_n ?? 0}件で${range(yRb)}、「ピュアモルト」の12年（700ml）は${yPm?.filtered_n ?? 0}件で${range(yPm)}でした。いずれも20件に満たないため、中央値は出していません。700ml・40%の出品より高い価格で落札された例が多く見られました。`,
+    a: `出品タイトルに「ロイヤルブルー」とある12年は、700mlが${sumOf("royal-blue-700")}、1000mlが${sumOf("royal-blue-1000")}でした。「ピュアモルト」の12年（700ml）は${sumOf("pure-malt")}です。比較として、700ml・40%の12年は${sumOf("12-700")}です。`,
   },
   {
     q: "バランタイン12年の定価はいくらですか？",
@@ -117,15 +119,16 @@ const rows: { key: string; name: string; spec: string }[] = [
   { key: "12-goldseal-750", name: "12年 ゴールドシール", spec: "750ml" },
   { key: "12-veryold-750", name: "12年 ベリーオールド", spec: "750ml・760ml" },
   { key: "12-akaao", name: "12年「赤青旗」「赤青紋章」等の表記", spec: "750ml・760ml" },
-  { key: "royal-blue", name: "12年 ロイヤルブルー", spec: "700ml・1000ml" },
+  { key: "royal-blue-700", name: "12年 ロイヤルブルー", spec: "700ml" },
+  { key: "royal-blue-1000", name: "12年 ロイヤルブルー", spec: "1000ml" },
   { key: "pure-malt", name: "12年 ピュアモルト", spec: "700ml" },
 ];
 
-const bdLabel700: Record<string, string> = {
-  plain: "「ゴールドシール」「ブルーラベル」のどちらの表記もない出品",
-  goldseal: "「ゴールドシール」表記",
-  bluelabel: "「ブルーラベル」表記",
-};
+const label700: { key: string; name: string }[] = [
+  { key: "700-plain", name: "「ゴールドシール」「ブルーラベル」のどちらの表記もない出品" },
+  { key: "700-goldseal", name: "「ゴールドシール」表記" },
+  { key: "700-bluelabel", name: "「ブルーラベル」表記" },
+];
 
 export default function Ballantines12KaitoriPage() {
   return (
@@ -150,8 +153,8 @@ export default function Ballantines12KaitoriPage() {
             <p className="font-bold text-ink mb-2">落札価格の概要</p>
             <ul className="text-sm text-ink/80 space-y-1 list-disc pl-5">
               {ok(y700) && <li><strong>12年（700ml・40%）</strong>のヤフオク落札中央値は<strong>{med("12-700")}</strong>です（n={y700.filtered_n}件・中央の半数は{yenFmt(y700.q1 as number)}〜{yenFmt(y700.q3 as number)}）。</li>}
-              {ok(y1000) && <li><strong>1000ml</strong>は中央値<strong>{med("12-1000")}</strong>（n={y1000.filtered_n}件）、750ml・43%の<strong>ゴールドシール</strong>は{med("12-goldseal-750") ?? "20件未満"}、<strong>ベリーオールド</strong>は{med("12-veryold-750") ?? "20件未満"}でした。</li>}
-              <li>出品タイトルに<strong>「赤青旗」「赤青紋章」</strong>などとあるベリーオールドは{yAka?.filtered_n ?? 0}件が<strong>{range(yAka)}</strong>で落札されており、ほかの12年より高い価格帯です。</li>
+              {ok(y1000) && <li><strong>1000ml</strong>は中央値<strong>{med("12-1000")}</strong>（n={y1000.filtered_n}件）、750mlの<strong>ゴールドシール</strong>は{med("12-goldseal-750") ?? "20件未満"}、<strong>ベリーオールド</strong>は{med("12-veryold-750") ?? "20件未満"}でした。</li>}
+              <li>出品タイトルに<strong>「赤青旗」「赤青紋章」</strong>などとある750ml・760mlの出品は、<strong>{sumOf("12-akaao")}</strong>でした。</li>
               <li>掲載額は<strong>落札された市場価格</strong>です。業者の買取額はここから手数料等を引いた水準になります。</li>
             </ul>
           </div>
@@ -167,9 +170,9 @@ export default function Ballantines12KaitoriPage() {
 
           <h2 id="current-price">1. 落札価格の中央値</h2>
           <p>
-            ヤフオクの落札済みオークションを7つの検索語（「バランタイン 12年」「バランタイン 12年 ゴールドシール」「バランタイン 12年 ベリーオールド」など）で検索し、重複を除いた{y700?.raw_n}件の出品タイトルを1件ずつ確認しました。
+            ヤフオクの落札済みオークションを4つの検索語（「バランタイン 12年 700ml」「バランタイン 12年 ゴールドシール」「バランタイン 12年 ベリーオールド」「バランタイン 12年 1000ml」）で検索し、重複を除いた{y700?.raw_n}件の出品タイトルを、条件で絞り込みました。
             容量（700ml・750ml／760ml・1000ml）と、タイトルに書かれたラベルの表記で区分を分けています。
-            17年・30年・ファイネストなどの他のボトルが含まれる出品、2本以上のセット、ミニボトル、「難あり」やラベル・箱の傷みの記載がある出品は除きました。
+            17年・30年・ファイネストなどの他のボトルが含まれる出品、2本以上のセット、ミニボトル、グラス付き、容量の記載がない出品、「難あり」やラベル・箱の傷みの記載がある出品は除きました。
             IQR（四分位範囲の1.5倍）で外れ値を除いた中央値です。<strong>件数（n）が20件未満の区分は中央値を掲載していません。</strong>
           </p>
           <div className="table-wrapper">
@@ -195,47 +198,48 @@ export default function Ballantines12KaitoriPage() {
             </table>
           </div>
           <p className="text-xs text-warm-gray">
-            ※取得日 {fetchedAt}。検索1回あたり最大150件のため、区分ごとに集計期間が異なります（終了日の範囲を参照）。
+            ※取得日 {fetchedAt}。検索語ごとに最大300件を集計しているため、区分ごとに集計期間が異なります（終了日の範囲を参照）。
             これは<strong>落札された市場価格</strong>であり、買取業者の提示額ではありません。
           </p>
           <p>
-            700ml・750ml・1000mlの中央値はいずれも2,000円前後で、容量やラベル表記による差は数百円の範囲でした。
-            一方で、出品タイトルに「1970年代流通品」「赤青紋章」などと書かれた古いボトルは、別の価格帯で落札されています（次の節）。
+            {mainMeds.length >= 2 && `700ml（40%）、750mlのゴールドシール、ベリーオールド、1000mlのうち、中央値を掲載している${mainMeds.length}区分の中央値は${yenFmt(medLo)}〜${yenFmt(medHi)}で、差は${yenFmt(medHi - medLo)}です。`}
+            出品タイトルに「赤青旗」「赤青紋章」などと書かれた出品は、別の区分で集計しています（次の節）。
           </p>
 
           <h2 id="label">2. ラベル表記別の落札額</h2>
           <p>12年（700ml・40%）の出品は、タイトルの表記で次のように分かれていました。</p>
-          {bd700 && (
-            <ul>
-              {(["plain", "goldseal", "bluelabel"] as const).map((g) =>
-                bd700[g] ? (
-                  <li key={g}>
-                    <strong>{bdLabel700[g]}</strong>: {bd700[g].n}件・{range(bd700[g])}
-                    {bd700[g].median ? `（中央値 ${yenFmt(bd700[g].median as number)}）` : "（20件未満のため中央値なし）"}
-                  </li>
-                ) : null
-              )}
-            </ul>
-          )}
           <ul>
-            <li>
-              <strong>ベリーオールド（750ml・760ml）</strong>: 「赤青旗」「赤青紋章」などの表記がない出品は{yVo?.filtered_n ?? 0}件・{range(yVo)}（中央値 {med("12-veryold-750") ?? "20件未満"}）でした。
-              外れ値として除いた出品の中には、760mlで4,785円〜8,500円の落札が6件ありました。
-            </li>
-            <li>
-              <strong>「赤青旗」「赤青紋章」「青赤紋章」などの表記</strong>: {yAka?.title_filtered_n ?? 0}件のうち外れ値を除いた{yAka?.filtered_n ?? 0}件が{range(yAka)}でした。
-              タイトルに「1970年代流通品」と書かれた出品も含まれます。このほか、13,200円・12,300円の落札が各1件ありました（外れ値として除外）。
-            </li>
-            <li>
-              <strong>ロイヤルブルー</strong>: {bdRb?.["1000ml"] ? `1000mlが${bdRb["1000ml"].n}件・${range(bdRb["1000ml"])}` : ""}
-              {bdRb?.["700ml"] ? `、700mlが${bdRb["700ml"].n}件・${range(bdRb["700ml"])}` : ""}でした。
-            </li>
-            <li>
-              <strong>ピュアモルト 12年（700ml）</strong>: {yPm?.filtered_n ?? 0}件・{range(yPm)}でした。ブレンデッドの12年とは別の商品として出品されています。
-            </li>
+            {label700.map((l) => (
+              <li key={l.key}><strong>{l.name}</strong>: {sumOf(l.key)}</li>
+            ))}
           </ul>
+          <p className="text-xs text-warm-gray">※外れ値は区分ごとに除いているため、件数の合計は700ml全体の件数と一致しないことがあります。</p>
+          <p>そのほかの表記の落札額は次のとおりです。</p>
+          <ul>
+            <li><strong>ベリーオールド（750ml・760ml）</strong>: 「赤青旗」「赤青紋章」などの表記がない出品は、{sumOf("12-veryold-750")}でした。</li>
+            <li><strong>「赤青旗」「赤青紋章」「青赤紋章」などの表記（750ml・760ml）</strong>: {sumOf("12-akaao")}でした。タイトルに「1970年代流通品」と書かれた出品も含まれます。</li>
+            <li><strong>ロイヤルブルー</strong>: 700mlは{sumOf("royal-blue-700")}、1000mlは{sumOf("royal-blue-1000")}でした。</li>
+            <li><strong>ピュアモルト 12年（700ml）</strong>: {sumOf("pure-malt")}でした。ブレンデッドの12年とは別の商品として出品されています。</li>
+          </ul>
+          <p>760mlの出品には、外れ値として集計から除いた高額の落札もありました（{fmtDate(data.examples_fetched_at)}に確認した例）。</p>
+          <div className="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>出品タイトルの表記</th><th>落札額</th><th>終了日</th></tr>
+              </thead>
+              <tbody>
+                {data.examples.map((s) => (
+                  <tr key={`${s.end}-${s.price}`}>
+                    <td>{s.label}</td>
+                    <td>{yenFmt(s.price)}</td>
+                    <td>{fmtDate(s.end)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
           <p>
-            タイトルに「特級」と書かれた出品は10件で、ほとんどがベリーオールドでした。
+            タイトルに「特級」と書かれた出品もあり、{fmtDate(data.examples_fetched_at)}の集計では、その多くがベリーオールドでした。
             「ゴールドシール」「ベリーオールド」「赤青旗」「ロイヤルブルー」「ピュアモルト」はいずれも出品タイトルの表記で、Pernod Ricard の公式ページには記載がありません。
             ボトルの年代は、出品者の記載以外に確認できる情報がないため、当サイトでは判断していません。
           </p>
@@ -244,7 +248,7 @@ export default function Ballantines12KaitoriPage() {
           <ul>
             <li><strong>味わい</strong>: Pernod Ricard の公式ページでは、「Ballantine&apos;s 12 Year Old」は蜂蜜のような甘さに、オークとバニラの香りが調和したウイスキーと紹介されています。</li>
             <li><strong>原材料</strong>: スコッチウイスキー（穀物とモルトの蒸留液、水）、着色料としてカラメル（plain caramel）と記載されています。栄養成分は、アルコール度数40%と43%の2通りで掲載されています。</li>
-            <li><strong>ブランド</strong>: 欧州で1位のスコッチウイスキーと紹介されています。スペイサイド、ハイランド、アイラ、ローランドのシングルモルトとグレーンウイスキーをブレンドしており、歴史は1827年にさかのぼります。2005年から Pernod Ricard グループのブランドです。</li>
+            <li><strong>ブランド</strong>: 欧州で第1位のスコッチウイスキーと紹介されています。スペイサイド、ハイランド、アイラ、ローランドのシングルモルトとグレーンウイスキーをブレンドしており、歴史は1827年にさかのぼります。2005年から Pernod Ricard グループのブランドです。</li>
             <li><strong>日本での販売</strong>: サントリーは2026年10月6日に「バランタイン シングルモルト グレンバーギー 16年」「同 21年」を11月4日から全国で数量限定発売すると発表しています。同じリリースでは、バランタインをハイランド、ローランド、スペイサイド、アイラの4つの地方のモルト原酒とグレーン原酒を使用したブレンデッドウイスキーと説明しています。</li>
           </ul>
           <p className="text-xs text-warm-gray">
@@ -276,7 +280,7 @@ export default function Ballantines12KaitoriPage() {
           <ul className="text-sm">
             <li>Pernod Ricard「<a href={off.pernod} className={linkCls} rel="noopener" target="_blank">Ballantine&apos;s</a>」（{off.checked_at}確認・英語）</li>
             <li>サントリー「<a href={off.suntory_prtimes} className={linkCls} rel="noopener" target="_blank">「バランタイン シングルモルト」２種 数量限定新発売</a>」（PR TIMES・2026年10月6日・{off.checked_at}確認）</li>
-            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y700?.query}」。タイトルを目視で確認し、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
+            <li>ヤフオク 落札済みオークション検索（取得日 {fetchedAt}）。検索語「{y700?.query}」。出品タイトルの条件で絞り込み、IQR外れ値除去後の中央値を算出。n&lt;20の区分は中央値を出しません。詳しくは<Link href="/methodology/" className={linkCls}>集計方法</Link>をご覧ください。</li>
           </ul>
 
           <div className="bg-cream/40 border border-amber/30 rounded-2xl p-6 my-10 not-prose">
